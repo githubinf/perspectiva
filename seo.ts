@@ -1,5 +1,6 @@
 import { ALL_BOOKS, FEATURED_BOOKS } from './constants.tsx';
 import { BookCategory, BookItem } from './types.ts';
+import { getBlogPageMeta } from './blog/blogSeo.ts';
 
 export interface PageMeta {
   path: string;
@@ -45,6 +46,12 @@ export const getPageMeta = (rawPath: string): PageMeta => {
   let path = rawPath.split('?')[0].split('#')[0];
   if (!path.startsWith('/')) path = '/' + path;
   if (!path.endsWith('/')) path = path + '/';
+
+  // 0. Blog editorial (módulo independiente)
+  const blogMeta = getBlogPageMeta(path);
+  if (blogMeta) {
+    return blogMeta;
+  }
 
   // 1. Home
   if (path === '/') {

@@ -6,6 +6,12 @@ import App from './App.tsx';
 import { CANONICAL_URLS, HTML_SITEMAP_PATH, LEGAL_PATHS } from './constants.tsx';
 import { getPageMeta, PageMeta } from './seo.ts';
 import { generateSitemapXml, getIndexableSitemapUrls } from './sitemap.ts';
+import { getBlogPrerenderPaths } from './blog/blogSitemap.ts';
+import {
+  getValidBlogPaginationPaths,
+  getValidStaticBlogRoutePaths,
+  loadBlogRouteInitialData,
+} from './blog/blogRoutes.ts';
 
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 const TEMPLATE_FILE = path.join(DIST_DIR, 'index.html');
@@ -20,7 +26,7 @@ function escapeHtml(str: string): string {
     .replace(/>/g, '&gt;');
 }
 
-function injectMetaAndContent(templateHtml: string, appHtml: string, meta: PageMeta): string {
+export function injectMetaAndContent(templateHtml: string, appHtml: string, meta: PageMeta): string {
   let html = templateHtml;
 
   // 1. Inject Title
@@ -182,6 +188,39 @@ export async function prerender() {
     const utilityFilePath = path.join(utilityDir, 'index.html');
     fs.writeFileSync(utilityFilePath, utilityHtml, 'utf-8');
     console.log(`  ✓ Prerenderizado auxiliar (noindex, follow): ${utilityPath} -> dist/${path.relative(DIST_DIR, utilityFilePath)}`);
+  }
+
+  // Prerender editorial blog routes with full SSR initialData.
+  // - Published indexable routes come from `getBlogPrerenderPaths()`.
+  // - Empty portada/categories and valid pagination (`n >= 2`) render real HTML with `noindex, follow` (NOT in sitemap.xml).
+  // - Drafts, `in_review`, `archived`, and `/blog/admin/` are NEVER prerendered.
+  const indexableBlogPaths = new Set(getBlogPrerenderPaths());
+  const allBlogPrerenderPaths = Array.from(
+    new Set([
+      ...indexableBlogPaths,
+      ...getValidStaticBlogRoutePaths(),
+      ...getValidBlogPaginationPaths(),
+    ])
+  );
+
+  for (const blogPath of allBlogPrerenderPaths) {
+    if (blogPath === '/blog/admin/' || blogPath.startsWith('/blog/admin/')) continue;
+    const blogMeta = getPageMeta(blogPath);
+    const blogInitialData = await loadBlogRouteInitialData(blogPath);
+    const blogAppHtml = ReactDOMServer.renderToString(
+      React.createElement(App, { initialPath: blogPath, blogInitialData })
+    );
+    const blogHtml = injectMetaAndContent(rawTemplate, blogAppHtml, blogMeta);
+    const cleanSubdir = blogPath.replace(/^\//, '').replace(/\/$/, '');
+    const blogDir = path.join(DIST_DIR, cleanSubdir);
+    fs.mkdirSync(blogDir, { recursive: true });
+    const blogFilePath = path.join(blogDir, 'index.html');
+    fs.writeFileSync(blogFilePath, blogHtml, 'utf-8');
+    const stats = fs.statSync(blogFilePath);
+    const robotsLabel = blogMeta.robotsContent || (blogMeta.noindex ? 'noindex, nofollow' : 'index, follow');
+    console.log(
+      `  ✓ Prerenderizado blog (${robotsLabel}): ${blogPath} -> dist/${path.relative(DIST_DIR, blogFilePath)} (${Math.round((stats.size / 1024) * 10) / 10} KB)`
+    );
   }
 
   // Also Prerender 404 page (dist/404.html)

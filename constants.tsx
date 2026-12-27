@@ -6,6 +6,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Sistemas', href: '/sistemas-digitales/' },
   { label: 'Sobre la editorial', href: '/sobre-fg-perspectiva/' },
   { label: 'Contacto', href: '/contacto/' },
+  { label: 'Blog', href: '/blog/' },
 ];
 
 export const LEGAL_PATHS: string[] = [
@@ -2078,6 +2079,7 @@ export const RESERVED_ROOT_SLUGS = new Set<string>([
   'sistemas-digitales',
   'sobre-fg-perspectiva',
   'contacto',
+  'blog',
   '404',
   'sitemap.xml',
   'robots.txt',

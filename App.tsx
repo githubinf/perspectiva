@@ -42,10 +42,13 @@ import PrivacyPolicyView from './components/views/PrivacyPolicyView.tsx';
 import CookiesPolicyView from './components/views/CookiesPolicyView.tsx';
 import HtmlSitemapView from './components/views/HtmlSitemapView.tsx';
 import NotFoundView from './components/views/NotFoundView.tsx';
+import BlogRouter from './components/views/blog/BlogRouter.tsx';
 import SeoHead from './components/SeoHead.tsx';
 import BackToTopButton from './components/BackToTopButton.tsx';
 
-const AppContent: React.FC = () => {
+import type { BlogRouteInitialData } from './blog/blogRoutes.ts';
+
+const AppContent: React.FC<{ blogInitialData?: BlogRouteInitialData }> = ({ blogInitialData }) => {
   const { currentPath, matchedCategory, matchedBook } = useRouter();
 
   if (currentPath === '/') {
@@ -208,19 +211,24 @@ const AppContent: React.FC = () => {
     return <BookDetailView book={matchedBook} />;
   }
 
+  if (currentPath === '/blog/' || currentPath.startsWith('/blog/')) {
+    return <BlogRouter initialData={blogInitialData} />;
+  }
+
   return <NotFoundView />;
 };
 
 export interface AppProps {
   initialPath?: string;
+  blogInitialData?: import('./blog/blogRoutes.ts').BlogRouteInitialData;
 }
 
-const App: React.FC<AppProps> = ({ initialPath }) => {
+const App: React.FC<AppProps> = ({ initialPath, blogInitialData }) => {
   return (
     <RouterProvider initialPath={initialPath}>
       <SeoHead />
       <Layout>
-        <AppContent />
+        <AppContent blogInitialData={blogInitialData} />
       </Layout>
       <BackToTopButton />
     </RouterProvider>

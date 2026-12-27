@@ -1,5 +1,6 @@
 import { ALL_BOOKS, CANONICAL_URLS, FEATURED_BOOKS, HTML_SITEMAP_PATH, LEGAL_PATHS, NAV_ITEMS } from './constants.tsx';
 import { getPageMeta } from './seo.ts';
+import { getBlogSitemapUrls } from './blog/blogSitemap.ts';
 
 export const SITE_BASE_URL = 'https://fgperspectiva.vercel.app';
 
@@ -122,6 +123,11 @@ export function getIndexableSitemapUrls(): string[] {
   // 5. Otras páginas públicas declaradas en la configuración canónica
   for (const canonicalUrl of CANONICAL_URLS) {
     addCandidate(canonicalUrl);
+  }
+
+  // 6. URLs editoriales publicadas e indexables del blog (excluye borradores, revisión, archivados y categorías vacías)
+  for (const blogUrl of getBlogSitemapUrls()) {
+    addCandidate(blogUrl);
   }
 
   // Validación estricta de indexabilidad SEO real y URL canónica definitiva

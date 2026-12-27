@@ -1,0 +1,310 @@
+import { isArticlePublished, type BlogArticle, type BlogArticleSummary } from '../types.ts';
+
+/**
+ * Lazy loader registry mapping article slugs to independent dynamic imports.
+ * Keeps article bodies out of the main application bundle as the catalog grows to 120+ articles.
+ */
+export const BLOG_ARTICLE_LOADERS: Readonly<Record<string, () => Promise<BlogArticle>>> = {
+  'piloto-arquitectura-de-un-proyecto-digital': () =>
+    import('./pilots/pilot-estrategia-001.ts').then((m) => m.default),
+  'piloto-organizacion-editorial-de-un-blog-tematico': () =>
+    import('./pilots/pilot-contenidos-001.ts').then((m) => m.default),
+  'piloto-principios-de-desarrollo-de-audiencias': () =>
+    import('./pilots/pilot-marketing-001.ts').then((m) => m.default),
+  'piloto-criterios-para-evaluar-modelos-de-monetizacion': () =>
+    import('./pilots/pilot-monetizacion-001.ts').then((m) => m.default),
+  'piloto-flujo-de-revision-humana-con-ia': () =>
+    import('./pilots/pilot-ia-001.ts').then((m) => m.default),
+  'piloto-habitos-de-enfoque-para-proyectos-digitales': () =>
+    import('./pilots/pilot-emprendimiento-001.ts').then((m) => m.default),
+  'como-disenar-un-proyecto-digital-desde-cero': () =>
+    import('./estrategia/art-estrategia-001.ts').then((m) => m.default),
+};
+
+/**
+ * Lightweight metadata index for all registered editorial articles (excluding body content).
+ * All 6 Stage-1 pilot entries are intentionally `status: 'draft'` with `publishedAt: null`.
+ * Public selectors strictly filter with `isArticlePublished()`.
+ */
+export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
+  {
+    id: 'pilot-estrategia-001',
+    slug: 'piloto-arquitectura-de-un-proyecto-digital',
+    path: '/blog/articulo/piloto-arquitectura-de-un-proyecto-digital/',
+    categoryId: 'cat-estrategia-arquitectura-digital',
+    categorySlug: 'estrategia-y-arquitectura-digital',
+    title: '[Piloto] Arquitectura básica de un proyecto digital sostenible',
+    subtitle: 'Borrador técnico de prueba para validar la categoría Estrategia y arquitectura digital.',
+    excerpt:
+      'Artículo piloto en estado borrador para comprobar el esquema editorial, la relación de categoría y la carga modular de contenido.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'draft',
+    createdAt: '2026-12-27T00:00:00Z',
+    updatedAt: '2026-12-27T00:00:00Z',
+    publishedAt: null,
+    reviewedAt: null,
+    reviewedBy: null,
+    readingTimeMinutes: 4,
+    tags: ['arquitectura digital', 'planificación', 'borrador piloto'],
+    featured: false,
+    relatedArticleSlugs: [],
+    aiAssisted: false,
+    seo: {
+      title: 'Piloto: arquitectura de un proyecto digital | FG Perspectiva',
+      description:
+        'Borrador piloto interno para validar la estructura de artículos de la categoría Estrategia y arquitectura digital.',
+    },
+  },
+  {
+    id: 'pilot-contenidos-001',
+    slug: 'piloto-organizacion-editorial-de-un-blog-tematico',
+    path: '/blog/articulo/piloto-organizacion-editorial-de-un-blog-tematico/',
+    categoryId: 'cat-contenidos-blogging-seo',
+    categorySlug: 'contenidos-blogging-y-seo',
+    title: '[Piloto] Organización editorial de un blog temático orientado a SEO',
+    subtitle: 'Borrador técnico de prueba para validar la categoría Contenidos, blogging y SEO.',
+    excerpt:
+      'Artículo piloto en estado borrador para verificar metadatos SEO, jerarquía de encabezados y filtrado estricto de publicaciones.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'draft',
+    createdAt: '2026-12-27T00:00:00Z',
+    updatedAt: '2026-12-27T00:00:00Z',
+    publishedAt: null,
+    reviewedAt: null,
+    reviewedBy: null,
+    readingTimeMinutes: 3,
+    tags: ['seo', 'blogging', 'borrador piloto'],
+    featured: false,
+    relatedArticleSlugs: [],
+    aiAssisted: false,
+    seo: {
+      title: 'Piloto: organización editorial de un blog | FG Perspectiva',
+      description:
+        'Borrador piloto interno para validar la categoría Contenidos, blogging y SEO dentro del núcleo editorial.',
+    },
+  },
+  {
+    id: 'pilot-marketing-001',
+    slug: 'piloto-principios-de-desarrollo-de-audiencias',
+    path: '/blog/articulo/piloto-principios-de-desarrollo-de-audiencias/',
+    categoryId: 'cat-marketing-desarrollo-audiencias',
+    categorySlug: 'marketing-y-desarrollo-de-audiencias',
+    title: '[Piloto] Principios para construir una audiencia editorial propia',
+    subtitle: 'Borrador técnico de prueba para validar la categoría Marketing y desarrollo de audiencias.',
+    excerpt:
+      'Artículo piloto en estado borrador para probar la búsqueda interna, etiquetas y exclusión del sitemap público.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'draft',
+    createdAt: '2026-12-27T00:00:00Z',
+    updatedAt: '2026-12-27T00:00:00Z',
+    publishedAt: null,
+    reviewedAt: null,
+    reviewedBy: null,
+    readingTimeMinutes: 3,
+    tags: ['audiencias', 'marketing digital', 'borrador piloto'],
+    featured: false,
+    relatedArticleSlugs: [],
+    aiAssisted: false,
+    seo: {
+      title: 'Piloto: desarrollo de audiencias | FG Perspectiva',
+      description:
+        'Borrador piloto interno para comprobar la estructura editorial de Marketing y desarrollo de audiencias.',
+    },
+  },
+  {
+    id: 'pilot-monetizacion-001',
+    slug: 'piloto-criterios-para-evaluar-modelos-de-monetizacion',
+    path: '/blog/articulo/piloto-criterios-para-evaluar-modelos-de-monetizacion/',
+    categoryId: 'cat-modelos-negocio-monetizacion',
+    categorySlug: 'modelos-de-negocio-y-monetizacion',
+    title: '[Piloto] Criterios para evaluar modelos de monetización digital',
+    subtitle: 'Borrador técnico de prueba para validar la categoría Modelos de negocio y monetización.',
+    excerpt:
+      'Artículo piloto en estado borrador diseñado para validar el repositorio desacoplado y las reglas de validación de artículos.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'draft',
+    createdAt: '2026-12-27T00:00:00Z',
+    updatedAt: '2026-12-27T00:00:00Z',
+    publishedAt: null,
+    reviewedAt: null,
+    reviewedBy: null,
+    readingTimeMinutes: 4,
+    tags: ['monetización', 'modelos de negocio', 'borrador piloto'],
+    featured: false,
+    relatedArticleSlugs: [],
+    aiAssisted: false,
+    seo: {
+      title: 'Piloto: modelos de monetización digital | FG Perspectiva',
+      description:
+        'Borrador piloto interno para comprobar la estructura editorial de Modelos de negocio y monetización.',
+    },
+  },
+  {
+    id: 'pilot-ia-001',
+    slug: 'piloto-flujo-de-revision-humana-con-ia',
+    path: '/blog/articulo/piloto-flujo-de-revision-humana-con-ia/',
+    categoryId: 'cat-ia-productividad',
+    categorySlug: 'inteligencia-artificial-y-productividad',
+    title: '[Piloto] Flujo de revisión humana para borradores asistidos con IA',
+    subtitle: 'Borrador técnico de prueba para validar la categoría Inteligencia artificial y productividad.',
+    excerpt:
+      'Artículo piloto en estado borrador que verifica el bloqueo de publicación automática para contenidos marcados con asistencia de IA.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'draft',
+    createdAt: '2026-12-27T00:00:00Z',
+    updatedAt: '2026-12-27T00:00:00Z',
+    publishedAt: null,
+    reviewedAt: null,
+    reviewedBy: null,
+    readingTimeMinutes: 3,
+    tags: ['inteligencia artificial', 'productividad', 'borrador piloto'],
+    featured: false,
+    relatedArticleSlugs: [],
+    aiAssisted: true,
+    seo: {
+      title: 'Piloto: revisión humana de borradores IA | FG Perspectiva',
+      description:
+        'Borrador piloto interno para comprobar la guardia de revisión humana en artículos con asistencia de inteligencia artificial.',
+    },
+  },
+  {
+    id: 'pilot-emprendimiento-001',
+    slug: 'piloto-habitos-de-enfoque-para-proyectos-digitales',
+    path: '/blog/articulo/piloto-habitos-de-enfoque-para-proyectos-digitales/',
+    categoryId: 'cat-emprendimiento-desarrollo-personal',
+    categorySlug: 'emprendimiento-y-desarrollo-personal',
+    title: '[Piloto] Hábitos de enfoque para proyectos digitales independientes',
+    subtitle: 'Borrador técnico de prueba para validar la categoría Emprendimiento y desarrollo personal.',
+    excerpt:
+      'Artículo piloto en estado borrador para completar la verificación de las seis categorías editoriales independientes.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'draft',
+    createdAt: '2026-12-27T00:00:00Z',
+    updatedAt: '2026-12-27T00:00:00Z',
+    publishedAt: null,
+    reviewedAt: null,
+    reviewedBy: null,
+    readingTimeMinutes: 3,
+    tags: ['emprendimiento', 'enfoque', 'borrador piloto'],
+    featured: false,
+    relatedArticleSlugs: [],
+    aiAssisted: false,
+    seo: {
+      title: 'Piloto: hábitos de enfoque digital | FG Perspectiva',
+      description:
+        'Borrador piloto interno para comprobar la estructura editorial de Emprendimiento y desarrollo personal.',
+    },
+  },
+  {
+    id: 'art-estrategia-001',
+    slug: 'como-disenar-un-proyecto-digital-desde-cero',
+    path: '/blog/articulo/como-disenar-un-proyecto-digital-desde-cero/',
+    categoryId: 'cat-estrategia-arquitectura-digital',
+    categorySlug: 'estrategia-y-arquitectura-digital',
+    title: 'Cómo diseñar un proyecto digital desde cero: de la idea a una estructura viable',
+    subtitle:
+      'Antes de elegir dominio, herramientas o calendario de publicación, conviene responder cinco decisiones que convierten una intuición en un activo operable.',
+    excerpt:
+      'Un marco en cinco decisiones para transformar una idea amplia en una estructura digital coherente, operable y preparada para crecer sin dispersión.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'published',
+    createdAt: '2026-12-27T21:09:05Z',
+    updatedAt: '2026-12-27T21:17:53Z',
+    publishedAt: '2026-12-27T21:17:53Z',
+    reviewedAt: '2026-12-27T21:17:53Z',
+    reviewedBy: 'Editor FG Perspectiva',
+    readingTimeMinutes: 8,
+    tags: [
+      'estrategia digital',
+      'diseño de proyectos digitales',
+      'arquitectura digital',
+      'planificación',
+      'activos digitales',
+    ],
+    featured: false,
+    coverImage: {
+      url: '/images/blog/como-disenar-un-proyecto-digital-desde-cero.jpg',
+      alt: 'Composición arquitectónica minimalista con bloques modulares en verde bosque y madera conectados por varillas de latón sobre planos translúcidos, representando cómo estructurar un proyecto digital desde cero',
+      width: 1376,
+      height: 768,
+      caption: 'De piezas sueltas a una estructura conectada: diseño por capas de un proyecto digital.',
+    },
+    relatedArticleSlugs: [],
+    aiAssisted: true,
+    seo: {
+      title: 'Cómo diseñar un proyecto digital desde cero | FG Perspectiva',
+      description:
+        'Aprende a diseñar un proyecto digital desde cero con un marco práctico en capas: problema, activo central, audiencia y arquitectura mínima viable.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/como-disenar-un-proyecto-digital-desde-cero.jpg',
+      ogImageAlt:
+        'Estructura modular de bloques conectados sobre planos arquitectónicos representando el diseño de un proyecto digital',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/como-disenar-un-proyecto-digital-desde-cero.jpg',
+      twitterImageAlt:
+        'Estructura modular de bloques conectados sobre planos arquitectónicos representando el diseño de un proyecto digital',
+    },
+  },
+];
+
+export const BLOG_INDEX_BY_SLUG: Readonly<Record<string, BlogArticleSummary>> =
+  Object.fromEntries(BLOG_ARTICLE_INDEX.map((entry) => [entry.slug, entry]));
+
+/**
+ * Returns strictly published article summaries, sorted newest publishedAt first.
+ */
+export function getPublishedArticleSummariesSync(): BlogArticleSummary[] {
+  return BLOG_ARTICLE_INDEX.filter(isArticlePublished).sort((a, b) => {
+    const tA = a.publishedAt ? Date.parse(a.publishedAt) : 0;
+    const tB = b.publishedAt ? Date.parse(b.publishedAt) : 0;
+    return tB - tA;
+  });
+}
+
+export function getPublishedArticleSummaryBySlugSync(slug: string): BlogArticleSummary | null {
+  const summary = BLOG_INDEX_BY_SLUG[slug];
+  return summary && isArticlePublished(summary) ? summary : null;
+}
+
+export function getPublishedCategoryCountsSync(): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const summary of getPublishedArticleSummariesSync()) {
+    counts[summary.categorySlug] = (counts[summary.categorySlug] || 0) + 1;
+  }
+  return counts;
+}

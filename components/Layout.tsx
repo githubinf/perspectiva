@@ -56,7 +56,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                     <li><Link href="/sistemas-digitales/" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Sistemas</Link></li>
                     <li><Link href="/sobre-fg-perspectiva/" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Sobre nosotros</Link></li>
                     <li><Link href="/contacto/" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Contacto</Link></li>
-                    <li><a href="https://despertarindomable.blogspot.com/" target="_blank" rel="noopener noreferrer nofollow" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Blog</a></li>
+                    <li><Link href="/blog/" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Blog</Link></li>
                     <li><a href="https://afiliados-fgperspectiva.vercel.app/" target="_blank" rel="noopener noreferrer nofollow" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Afiliados</a></li>
                     <li><Link href="/mapa-del-sitio/" className="text-slate-300 hover:text-white transition-colors py-0.5 block">Mapa del sitio</Link></li>
                   </ul>

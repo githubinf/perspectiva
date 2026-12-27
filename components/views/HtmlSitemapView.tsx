@@ -3,9 +3,16 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from '../../router.tsx';
 import Breadcrumbs from '../Breadcrumbs.tsx';
 import { getHtmlSitemapData } from '../../htmlSitemap.ts';
+import { blogIndexQueries } from '../../blog/blogRepository.ts';
+import { BLOG_URL_BASE } from '../../blog/types.ts';
 
 const HtmlSitemapView: React.FC = () => {
   const { mainPages, categories } = useMemo(() => getHtmlSitemapData(), []);
+  const blogCategories = useMemo(() => blogIndexQueries.getCategories(), []);
+  const publishedBlogArticles = useMemo(
+    () => blogIndexQueries.getPublishedSummaries(),
+    []
+  );
 
   return (
     <div className="pt-28 bg-white text-[#1b1b1b]">
@@ -121,6 +128,97 @@ const HtmlSitemapView: React.FC = () => {
                   </ul>
                 </section>
               ))}
+            </div>
+          </section>
+
+          {/* D. Blog editorial (taxonomía independiente de la Biblioteca) */}
+          <section aria-labelledby="sitemap-blog">
+            <div className="pb-6 border-b border-[#dae7df] mb-10">
+              <h2
+                id="sitemap-blog"
+                className="text-[24px] sm:text-[28px] lg:text-[30px] font-bold font-serif text-[#174532] leading-[1.25] tracking-[-0.01em] mb-4"
+              >
+                Blog editorial
+              </h2>
+              <p className="text-[17px] sm:text-[18px] lg:text-[19px] text-[#1b1b1b]/80 font-normal leading-[1.65] max-w-[66ch]">
+                Accede al espacio editorial de FG Perspectiva y explora sus seis áreas temáticas independientes sobre estrategia digital, contenidos, SEO, marketing, monetización, inteligencia artificial y desarrollo personal.
+              </p>
+            </div>
+
+            <nav aria-label="Portada del blog" className="mb-10">
+              <ul className="divide-y divide-[#dae7df]/65 border-t border-b border-[#dae7df]/65">
+                <li>
+                  <Link
+                    href={BLOG_URL_BASE}
+                    className="group flex items-center justify-between gap-4 min-h-[48px] py-3.5 px-3 -mx-3 text-[17px] lg:text-[18px] font-medium leading-[1.5] text-[#174532] hover:text-[#1f513a] hover:bg-[#dae7df]/20 rounded-xs transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#174532]"
+                  >
+                    <span className="group-hover:underline underline-offset-4 decoration-[#4db380]/70">
+                      Portada del blog
+                    </span>
+                    <ArrowRight
+                      className="w-4 h-4 text-[#4db380] shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                </li>
+              </ul>
+            </nav>
+
+            <div className="space-y-10 md:space-y-12">
+              {blogCategories.map((blogCat, idx) => {
+                const categoryArticles = publishedBlogArticles.filter(
+                  (article) => article.categorySlug === blogCat.slug
+                );
+
+                return (
+                  <section
+                    key={blogCat.id}
+                    aria-labelledby={`sitemap-blog-cat-${blogCat.slug}`}
+                    className={idx === 0 ? 'pt-0' : 'pt-8 border-t border-[#dae7df]'}
+                  >
+                    <h3
+                      id={`sitemap-blog-cat-${blogCat.slug}`}
+                      className="text-[20px] sm:text-[22px] lg:text-[23px] font-bold font-serif text-[#174532] leading-[1.3]"
+                    >
+                      <Link
+                        href={blogCat.path}
+                        className="group inline-flex items-baseline gap-3 text-[#174532] hover:text-[#1f513a] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#174532] rounded-xs"
+                      >
+                        <span className="text-[13px] font-sans font-semibold tracking-[0.12em] text-[#4db380] tabular-nums shrink-0">
+                          {String(blogCat.order).padStart(2, '0')}
+                        </span>
+                        <span className="group-hover:underline underline-offset-4 decoration-[#4db380]/75">
+                          {blogCat.name}
+                        </span>
+                        <ArrowRight
+                          className="w-4 h-4 text-[#4db380] self-center shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </Link>
+                    </h3>
+                    <p className="text-[15.5px] lg:text-[16px] leading-[1.6] text-[#1b1b1b]/75 mt-2 max-w-[65ch]">
+                      {blogCat.description}
+                    </p>
+
+                    {categoryArticles.length > 0 && (
+                      <ul className="mt-4 divide-y divide-[#dae7df]/55 border-t border-b border-[#dae7df]/55">
+                        {categoryArticles.map((article) => (
+                          <li key={article.id}>
+                            <Link
+                              href={article.path}
+                              className="group flex items-center min-h-[46px] py-3 px-3 -mx-3 text-[16px] lg:text-[17px] font-medium leading-[1.5] text-[#174532] hover:text-[#1f513a] hover:bg-[#dae7df]/18 rounded-xs transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#174532]"
+                            >
+                              <span className="underline decoration-[#4db380]/50 underline-offset-[5px] group-hover:decoration-[#174532] transition-colors">
+                                {article.title}
+                              </span>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </section>
+                );
+              })}
             </div>
           </section>
         </div>
