@@ -21,6 +21,8 @@ export const BLOG_ARTICLE_LOADERS: Readonly<Record<string, () => Promise<BlogArt
     import('./estrategia/art-estrategia-001.ts').then((m) => m.default),
   'estrategia-de-contenidos-para-un-blog-desde-cero': () =>
     import('./contenidos/art-contenidos-001.ts').then((m) => m.default),
+  'que-es-el-marketing-digital': () =>
+    import('./marketing/art-marketing-001.ts').then((m) => m.default),
 };
 
 /**
@@ -335,6 +337,64 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
         'https://fgperspectiva.vercel.app/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
       twitterImageAlt:
         'Tres pilares editoriales en verde bosque, salvia y nogal conectados con tarjetas de contenido sobre mesa de lino',
+    },
+  },
+  {
+    id: 'art-marketing-001',
+    slug: 'que-es-el-marketing-digital',
+    path: '/blog/articulo/que-es-el-marketing-digital/',
+    categoryId: 'cat-marketing-desarrollo-audiencias',
+    categorySlug: 'marketing-y-desarrollo-de-audiencias',
+    title: 'Qué es el marketing digital y cómo funciona dentro de un proyecto online',
+    subtitle:
+      'Más allá de las redes sociales y la publicidad, es el sistema que conecta un activo propio con las personas adecuadas y sostiene una relación a lo largo del tiempo.',
+    excerpt:
+      'Una guía práctica para entender el marketing digital como sistema: sus cuatro funciones, el equilibrio entre medios propios, ganados y pagados, y cómo empezar con orden.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'published',
+    createdAt: '2026-12-27T21:40:54Z',
+    updatedAt: '2026-12-27T21:47:12Z',
+    publishedAt: '2026-12-27T21:47:12Z',
+    reviewedAt: '2026-12-27T21:47:12Z',
+    reviewedBy: 'Editor FG Perspectiva',
+    readingTimeMinutes: 8,
+    tags: [
+      'marketing digital',
+      'desarrollo de audiencias',
+      'canales digitales',
+      'medios propios',
+      'captación',
+    ],
+    featured: false,
+    coverImage: {
+      url: '/images/blog/que-es-el-marketing-digital.jpg',
+      alt: 'Tres canales curvos en color salvia y marfil con esferas de latón y nogal convergiendo hacia un cuenco central de cerámica verde bosque sobre mesa de piedra travertino, representando cómo los medios propios, ganados y pagados alimentan un proyecto digital',
+      width: 1376,
+      height: 768,
+      caption: 'Canales distintos que convergen hacia un activo propio y una relación duradera.',
+    },
+    relatedArticleSlugs: [
+      'como-disenar-un-proyecto-digital-desde-cero',
+      'estrategia-de-contenidos-para-un-blog-desde-cero',
+    ],
+    aiAssisted: true,
+    seo: {
+      title: 'Qué es el marketing digital y cómo funciona | FG Perspectiva',
+      description:
+        'Comprende qué es el marketing digital, sus cuatro funciones clave, la diferencia entre medios propios, ganados y pagados, y cómo aplicarlo en un proyecto online.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/que-es-el-marketing-digital.jpg',
+      ogImageAlt:
+        'Tres vías en tono salvia y marfil convergiendo en un recipiente central verde bosque representando el ecosistema del marketing digital',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/que-es-el-marketing-digital.jpg',
+      twitterImageAlt:
+        'Tres vías en tono salvia y marfil convergiendo en un recipiente central verde bosque representando el ecosistema del marketing digital',
     },
   },
 ];
