@@ -23,6 +23,8 @@ export const BLOG_ARTICLE_LOADERS: Readonly<Record<string, () => Promise<BlogArt
     import('./contenidos/art-contenidos-001.ts').then((m) => m.default),
   'que-es-el-marketing-digital': () =>
     import('./marketing/art-marketing-001.ts').then((m) => m.default),
+  'modelos-de-negocio-online': () =>
+    import('./monetizacion/art-monetizacion-001.ts').then((m) => m.default),
 };
 
 /**
@@ -395,6 +397,64 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
         'https://fgperspectiva.vercel.app/images/blog/que-es-el-marketing-digital.jpg',
       twitterImageAlt:
         'Tres vías en tono salvia y marfil convergiendo en un recipiente central verde bosque representando el ecosistema del marketing digital',
+    },
+  },
+  {
+    id: 'art-monetizacion-001',
+    slug: 'modelos-de-negocio-online',
+    path: '/blog/articulo/modelos-de-negocio-online/',
+    categoryId: 'cat-modelos-negocio-monetizacion',
+    categorySlug: 'modelos-de-negocio-y-monetizacion',
+    title: 'Qué modelos de negocio online existen y cómo funcionan sus principales diferencias',
+    subtitle:
+      'Más allá de las listas rápidas de ideas para monetizar, elegir un modelo supone decidir qué valor entregas, cómo entra el ingreso y cuánto control conservas sobre el proyecto.',
+    excerpt:
+      'Mapa práctico de los siete principales modelos de negocio online comparados según margen, escalabilidad, audiencia necesaria y nivel de autonomía operativa.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    },
+    status: 'published',
+    createdAt: '2026-12-29T11:24:50Z',
+    updatedAt: '2026-12-29T11:36:28Z',
+    publishedAt: '2026-12-29T11:36:28Z',
+    reviewedAt: '2026-12-29T11:36:28Z',
+    reviewedBy: 'Editor FG Perspectiva',
+    readingTimeMinutes: 9,
+    tags: [
+      'modelos de negocio online',
+      'monetización digital',
+      'infoproductos',
+      'afiliación',
+      'ingresos recurrentes',
+    ],
+    featured: false,
+    coverImage: {
+      url: '/images/blog/modelos-de-negocio-online.jpg',
+      alt: 'Balanza minimalista de latón satinado sobre cilindro de nogal equilibrando un bloque verde bosque frente a discos de cerámica salvia y un cilindro de latón sobre roble claro, representando la comparación y las contrapartidas entre distintos modelos de negocio online',
+      width: 1376,
+      height: 768,
+      caption: 'Equilibrio entre valor entregado, recurrencia, margen y autonomía en cada modelo digital.',
+    },
+    relatedArticleSlugs: [
+      'como-disenar-un-proyecto-digital-desde-cero',
+      'que-es-el-marketing-digital',
+    ],
+    aiAssisted: true,
+    seo: {
+      title: 'Modelos de negocio online: tipos y diferencias | FG Perspectiva',
+      description:
+        'Conoce los principales modelos de negocio online, sus diferencias de margen, escalabilidad y autonomía, y cómo elegir uno realista para tu proyecto digital.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/modelos-de-negocio-online.jpg',
+      ogImageAlt:
+        'Balanza arquitectónica de latón y nogal equilibrando formas en verde bosque y salvia representando modelos de negocio online',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/modelos-de-negocio-online.jpg',
+      twitterImageAlt:
+        'Balanza arquitectónica de latón y nogal equilibrando formas en verde bosque y salvia representando modelos de negocio online',
     },
   },
 ];
