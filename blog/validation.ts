@@ -1,6 +1,7 @@
 import {
   BLOG_ARTICLE_STATUSES,
   isArticlePublished,
+  isSafeInternalInlineHref,
   type BlogArticle,
   type BlogArticleStatus,
   type BlogArticleSummary,
@@ -303,6 +304,71 @@ export function validateBlogArticle(article: BlogArticle): BlogValidationResult 
             code: 'EMPTY_LIST_BLOCK',
             field: `content[${index}]`,
             message: 'Los bloques de lista deben incluir al menos un elemento.',
+            articleId: article.id,
+          });
+        }
+      } else if (block.type === 'paragraph') {
+        if (Array.isArray(block.segments)) {
+          if (block.segments.length === 0) {
+            issues.push({
+              level: 'error',
+              code: 'EMPTY_PARAGRAPH_SEGMENTS',
+              field: `content[${index}].segments`,
+              message: 'Si se define "segments" en un párrafo, debe incluir al menos un fragmento.',
+              articleId: article.id,
+            });
+          } else {
+            let combinedLength = 0;
+            block.segments.forEach((seg, segIndex) => {
+              if (seg.type === 'text') {
+                combinedLength += seg.text.trim().length;
+              } else if (seg.type === 'link') {
+                combinedLength += seg.anchorText.trim().length;
+                if (!seg.id.trim()) {
+                  issues.push({
+                    level: 'error',
+                    code: 'EMPTY_INLINE_LINK_ID',
+                    field: `content[${index}].segments[${segIndex}].id`,
+                    message: 'Cada enlace contextual requiere un id estable no vacío.',
+                    articleId: article.id,
+                  });
+                }
+                if (!seg.anchorText.trim()) {
+                  issues.push({
+                    level: 'error',
+                    code: 'EMPTY_INLINE_LINK_ANCHOR',
+                    field: `content[${index}].segments[${segIndex}].anchorText`,
+                    message: 'El texto de anclaje del enlace contextual no puede estar vacío.',
+                    articleId: article.id,
+                  });
+                }
+                if (!isSafeInternalInlineHref(seg.targetPath)) {
+                  issues.push({
+                    level: 'error',
+                    code: 'UNSAFE_INLINE_LINK_TARGET',
+                    field: `content[${index}].segments[${segIndex}].targetPath`,
+                    message: `Ruta interna insegura o inválida en enlace contextual: "${seg.targetPath}".`,
+                    articleId: article.id,
+                  });
+                }
+              }
+            });
+            if (combinedLength === 0) {
+              issues.push({
+                level: 'error',
+                code: 'EMPTY_TEXT_BLOCK',
+                field: `content[${index}]`,
+                message: 'El párrafo con segmentos no puede carecer de contenido textual.',
+                articleId: article.id,
+              });
+            }
+          }
+        } else if (!block.text.trim()) {
+          issues.push({
+            level: 'error',
+            code: 'EMPTY_TEXT_BLOCK',
+            field: `content[${index}]`,
+            message: `El bloque de tipo "${block.type}" no puede estar vacío.`,
             articleId: article.id,
           });
         }

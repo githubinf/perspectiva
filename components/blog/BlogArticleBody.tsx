@@ -1,5 +1,10 @@
 import React from 'react';
-import type { BlogContentBlock } from '../../blog/types.ts';
+import {
+  getParagraphPlainText,
+  isSafeInternalInlineHref,
+  type BlogContentBlock,
+} from '../../blog/types.ts';
+import { Link, normalizePath } from '../../router.tsx';
 import BlogMediaFrame from './BlogMediaFrame.tsx';
 
 interface BlogArticleBodyProps {
@@ -23,7 +28,10 @@ const BlogArticleBody: React.FC<BlogArticleBodyProps> = ({ blocks }) => {
     <div className="space-y-6 text-[16.5px] sm:text-[17.5px] leading-[1.78] text-[#1b1b1b]/88 max-w-[68ch]">
       {blocks.map((block, index) => {
         if (block.type === 'paragraph') {
-          const isOpening = index === firstParagraphIndex && block.text.length > 80;
+          const plainText = getParagraphPlainText(block);
+          const isOpening = index === firstParagraphIndex && plainText.length > 80;
+          const hasSegments = Array.isArray(block.segments) && block.segments.length > 0;
+
           return (
             <p
               key={`p-${index}`}
@@ -33,7 +41,37 @@ const BlogArticleBody: React.FC<BlogArticleBodyProps> = ({ blocks }) => {
                   : undefined
               }
             >
-              {block.text}
+              {hasSegments
+                ? block.segments!.map((segment, segIdx) => {
+                    if (segment.type === 'text') {
+                      return <React.Fragment key={`t-${index}-${segIdx}`}>{segment.text}</React.Fragment>;
+                    }
+
+                    const anchor = segment.anchorText;
+                    if (!anchor || !anchor.trim()) {
+                      return null;
+                    }
+
+                    // Salvaguarda en renderizado: nunca emitir <a> con URL insegura o externa.
+                    if (!isSafeInternalInlineHref(segment.targetPath)) {
+                      return <React.Fragment key={`fb-${index}-${segIdx}`}>{anchor}</React.Fragment>;
+                    }
+
+                    const safeHref = normalizePath(segment.targetPath);
+                    return (
+                      <Link
+                        key={`lnk-${segment.id || `${index}-${segIdx}`}`}
+                        href={safeHref}
+                        aria-label={segment.ariaLabel}
+                        data-inline-link-id={segment.id}
+                        data-inline-relation={segment.relationType || 'editorial_contextual'}
+                        className="text-[#174532] font-medium underline decoration-[#4db380]/75 underline-offset-[3px] hover:decoration-[#174532] hover:bg-[#dae7df]/35 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#174532] focus-visible:ring-offset-2 rounded-[2px]"
+                      >
+                        {anchor}
+                      </Link>
+                    );
+                  })
+                : block.text}
             </p>
           );
         }
