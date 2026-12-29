@@ -119,5 +119,28 @@ export {
   type ValidateInlineLinksContext,
 } from './inlineLinksValidator.ts';
 
-
-
+export {
+  assertCanProceedToDrafting,
+  assertCanProceedToPublishPrep,
+  assertCanPublish,
+  buildAuditDigestFromResult,
+  buildInventorySnapshot,
+  createInitialWorkflowState,
+  executeEditorialPreflightForWorkflow,
+  getWorkflowStage,
+  loadAuditSummaryIfPresent,
+  recordDraftApproval,
+  recordPreflightApproval,
+  recordPublishAuthorization,
+  validateDraftArticlePackage,
+  type ArticleStructureIssue,
+  type AuditSummaryDigest,
+  type DraftArticleValidationReport,
+  type EditorialWorkflowState,
+  type GateCheckResult,
+  type HumanApprovalRecord,
+  type InventorySnapshot,
+  type InventorySnapshotArticleSummary,
+  type WorkflowPreflightPackage,
+  type WorkflowStage,
+} from './aiStudioAdapter.ts';
