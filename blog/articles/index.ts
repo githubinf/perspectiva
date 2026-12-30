@@ -43,31 +43,54 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     path: '/blog/articulo/piloto-arquitectura-de-un-proyecto-digital/',
     categoryId: 'cat-estrategia-arquitectura-digital',
     categorySlug: 'estrategia-y-arquitectura-digital',
-    title: '[Piloto] Arquitectura básica de un proyecto digital sostenible',
-    subtitle: 'Borrador técnico de prueba para validar la categoría Estrategia y arquitectura digital.',
+    title:
+      'Arquitectura básica de un proyecto digital sostenible: piezas, capas y criterios para crecer sin rehacerlo',
+    subtitle:
+      'Cómo organizar capas, taxonomías, URLs estables y mantenimiento operativo para que un proyecto ya diseñado pueda crecer con orden y sin deuda estructural.',
     excerpt:
-      'Artículo piloto en estado borrador para comprobar el esquema editorial, la relación de categoría y la carga modular de contenido.',
+      'Un marco práctico en cuatro capas para sostener la arquitectura viva de un proyecto digital: identidad, información, activos y operación, con criterios claros para escalar sin reconstruir la base.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
-    status: 'draft',
+    status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-27T00:00:00Z',
-    publishedAt: null,
-    reviewedAt: null,
-    reviewedBy: null,
-    readingTimeMinutes: 4,
-    tags: ['arquitectura digital', 'planificación', 'borrador piloto'],
+    updatedAt: '2026-12-30T13:35:51Z',
+    publishedAt: '2026-12-30T13:35:51Z',
+    reviewedAt: '2026-12-30T13:33:05Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 9,
+    tags: [
+      'arquitectura digital',
+      'arquitectura de la información',
+      'sostenibilidad digital',
+      'taxonomía editorial',
+      'gestión de proyectos',
+    ],
     featured: false,
-    relatedArticleSlugs: [],
-    aiAssisted: false,
+    coverImage: {
+      url: '/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
+      alt: 'Maqueta arquitectónica minimalista en cuatro capas horizontales de piedra verde bosque, cristal esmerilado salvia, nogal con dos bandejas separadas y alabastro sostenidas por varillas de latón, representando la arquitectura sostenible de un proyecto digital',
+      width: 1376,
+      height: 768,
+      caption: 'Cuatro capas alineadas y separadas: base estable para crecer sin rehacer la estructura.',
+    },
+    relatedArticleSlugs: ['modelos-de-negocio-online'],
+    aiAssisted: true,
     seo: {
-      title: 'Piloto: arquitectura de un proyecto digital | FG Perspectiva',
+      title: 'Arquitectura de un proyecto digital sostenible | FG Perspectiva',
       description:
-        'Borrador piloto interno para validar la estructura de artículos de la categoría Estrategia y arquitectura digital.',
+        'Conoce las cuatro capas, taxonomías, URLs estables y criterios de mantenimiento que sostienen un proyecto digital sin rehacer su base al crecer.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
+      ogImageAlt:
+        'Maqueta arquitectónica minimalista en cuatro capas sostenidas por varillas de latón representando la arquitectura sostenible de un proyecto digital',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
+      twitterImageAlt:
+        'Maqueta arquitectónica minimalista en cuatro capas sostenidas por varillas de latón representando la arquitectura sostenible de un proyecto digital',
     },
   },
   {
