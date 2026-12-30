@@ -25,6 +25,8 @@ export const BLOG_ARTICLE_LOADERS: Readonly<Record<string, () => Promise<BlogArt
     import('./marketing/art-marketing-001.ts').then((m) => m.default),
   'modelos-de-negocio-online': () =>
     import('./monetizacion/art-monetizacion-001.ts').then((m) => m.default),
+  'que-es-la-inteligencia-artificial-generativa': () =>
+    import('./ia/art-ia-001.ts').then((m) => m.default),
 };
 
 /**
@@ -455,6 +457,65 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
         'https://fgperspectiva.vercel.app/images/blog/modelos-de-negocio-online.jpg',
       twitterImageAlt:
         'Balanza arquitectónica de latón y nogal equilibrando formas en verde bosque y salvia representando modelos de negocio online',
+    },
+  },
+  {
+    id: 'art-ia-001',
+    slug: 'que-es-la-inteligencia-artificial-generativa',
+    path: '/blog/articulo/que-es-la-inteligencia-artificial-generativa/',
+    categoryId: 'cat-ia-productividad',
+    categorySlug: 'inteligencia-artificial-y-productividad',
+    title: 'Qué es la inteligencia artificial generativa y cómo está transformando el trabajo digital',
+    subtitle:
+      'Una guía clara para entender qué hay detrás de los modelos generativos, dónde aportan valor real en los flujos de trabajo y por qué el criterio humano sigue marcando la diferencia.',
+    excerpt:
+      'Explicación accesible y rigurosa sobre qué es la inteligencia artificial generativa, cómo funciona, sus usos en el trabajo digital, sus límites y un flujo de revisión humana en cuatro pasos.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: '/sobre-fg-perspectiva/',
+    },
+    status: 'published',
+    createdAt: '2026-12-30T11:51:41.500Z',
+    updatedAt: '2026-12-30T12:02:00.000Z',
+    publishedAt: '2026-12-30T11:58:12.759Z',
+    reviewedAt: '2026-12-30T11:56:33.888Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 8,
+    tags: [
+      'inteligencia artificial generativa',
+      'IA generativa',
+      'trabajo digital',
+      'productividad con IA',
+      'flujos de trabajo',
+      'revisión humana',
+    ],
+    featured: false,
+    coverImage: {
+      url: '/images/blog/que-es-la-inteligencia-artificial-generativa.jpg',
+      alt: 'Composición arquitectónica minimalista con un prisma de vidrio esmerilado y varillas de latón sobre una base de nogal junto a un cubo verde bosque, discos de cerámica salvia y losetas de piedra marfil sobre mesa de roble claro, representando la síntesis generativa ordenada con criterio humano',
+      width: 1376,
+      height: 768,
+      caption: 'De patrones generados a una estructura ordenada: síntesis asistida y criterio humano en el trabajo digital.',
+    },
+    relatedArticleSlugs: [
+      'como-disenar-un-proyecto-digital-desde-cero',
+      'estrategia-de-contenidos-para-un-blog-desde-cero',
+    ],
+    aiAssisted: true,
+    seo: {
+      title: 'Qué es la IA generativa y su impacto digital | FG Perspectiva',
+      description:
+        'Descubre qué es la inteligencia artificial generativa, cómo funciona en términos claros, sus usos en el trabajo digital y por qué exige revisión humana.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/que-es-la-inteligencia-artificial-generativa.jpg',
+      ogImageAlt:
+        'Prisma de vidrio esmerilado, latón y piezas geométricas en verde bosque, salvia y marfil sobre base de nogal representando la inteligencia artificial generativa',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/que-es-la-inteligencia-artificial-generativa.jpg',
+      twitterImageAlt:
+        'Prisma de vidrio esmerilado, latón y piezas geométricas en verde bosque, salvia y marfil sobre base de nogal representando la inteligencia artificial generativa',
     },
   },
 ];
