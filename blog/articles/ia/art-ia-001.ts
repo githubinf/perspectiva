@@ -93,6 +93,24 @@ const article: BlogArticle = {
     {
       type: 'paragraph',
       text: 'Estas tres categorías no se sustituyen unas a otras: suelen complementarse. Un flujo de trabajo digital bien diseñado combina reglas deterministas para tareas exactas, modelos predictivos para priorizar datos y sistemas generativos donde aporta valor explorar, redactar o estructurar información.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Estas tres categorías no se sustituyen unas a otras: suelen complementarse. ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-ia-sistemas-01',
+          anchorText: 'Un flujo de trabajo digital bien diseñado',
+          targetPath: '/sistemas-digitales/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir a Sistemas Digitales: cómo conectar conocimientos, procesos y activos en una estructura coherente',
+        },
+        {
+          type: 'text',
+          text: ' combina reglas deterministas para tareas exactas, modelos predictivos para priorizar datos y sistemas generativos donde aporta valor explorar, redactar o estructurar información.',
+        },
+      ],
     },
     {
       type: 'heading',
