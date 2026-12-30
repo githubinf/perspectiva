@@ -27,6 +27,8 @@ export const BLOG_ARTICLE_LOADERS: Readonly<Record<string, () => Promise<BlogArt
     import('./monetizacion/art-monetizacion-001.ts').then((m) => m.default),
   'que-es-la-inteligencia-artificial-generativa': () =>
     import('./ia/art-ia-001.ts').then((m) => m.default),
+  'mentalidad-emprendedora-sin-formulas-de-exito': () =>
+    import('./emprendimiento/art-emprendimiento-001.ts').then((m) => m.default),
 };
 
 /**
@@ -516,6 +518,66 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
         'https://fgperspectiva.vercel.app/images/blog/que-es-la-inteligencia-artificial-generativa.jpg',
       twitterImageAlt:
         'Prisma de vidrio esmerilado, latón y piezas geométricas en verde bosque, salvia y marfil sobre base de nogal representando la inteligencia artificial generativa',
+    },
+  },
+  {
+    id: 'art-emprendimiento-001',
+    slug: 'mentalidad-emprendedora-sin-formulas-de-exito',
+    path: '/blog/articulo/mentalidad-emprendedora-sin-formulas-de-exito/',
+    categoryId: 'cat-emprendimiento-desarrollo-personal',
+    categorySlug: 'emprendimiento-y-desarrollo-personal',
+    title: 'Cómo desarrollar una mentalidad emprendedora sin depender de fórmulas de éxito',
+    subtitle:
+      'Más allá de las rutinas virales y las promesas rápidas, emprender con solidez consiste en cultivar criterio propio, calibrar el riesgo y avanzar con hábitos que puedas sostener en el tiempo.',
+    excerpt:
+      'Análisis práctico sobre qué sostiene una mentalidad emprendedora realista —apoyado en los marcos EntreComp y de efectuación— para tomar mejores decisiones sin caer en recetas universales.',
+    author: {
+      id: 'francisco-gonzalez',
+      name: 'Francisco González',
+      role: 'Editor y autor en FG Perspectiva',
+      url: '/sobre-fg-perspectiva/',
+    },
+    status: 'published',
+    createdAt: '2026-12-30T12:14:00.000Z',
+    updatedAt: '2026-12-30T12:18:02.887Z',
+    publishedAt: '2026-12-30T12:18:02.887Z',
+    reviewedAt: '2026-12-30T12:16:00.034Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 9,
+    tags: [
+      'mentalidad emprendedora',
+      'pensamiento emprendedor',
+      'desarrollo personal para emprendedores',
+      'solopreneur',
+      'toma de decisiones',
+      'hábitos sostenibles',
+      'autonomía profesional',
+    ],
+    featured: false,
+    coverImage: {
+      url: '/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
+      alt: 'Composición minimalista sobre mesa de roble claro con un canto de travertino, una cuña de nogal y bloques progresivos de piedra marfil, cerámica salvia y piedra verde bosque alineados junto a una varilla vertical de latón satinado, representando una mentalidad emprendedora construida con criterio propio',
+      width: 1376,
+      height: 768,
+      caption: 'Partir de los medios disponibles y avanzar con pasos deliberados frente a las recetas universales.',
+    },
+    relatedArticleSlugs: [
+      'como-disenar-un-proyecto-digital-desde-cero',
+      'modelos-de-negocio-online',
+    ],
+    aiAssisted: true,
+    seo: {
+      title: 'Mentalidad emprendedora sin fórmulas de éxito | FG Perspectiva',
+      description:
+        'Descubre qué sostiene una mentalidad emprendedora realista, por qué fallan las recetas universales y cómo cultivar criterio y hábitos sostenibles.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
+      ogImageAlt:
+        'Bloques arquitectónicos en nogal, marfil, salvia y verde bosque junto a una varilla de latón representando la mentalidad emprendedora',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
+      twitterImageAlt:
+        'Bloques arquitectónicos en nogal, marfil, salvia y verde bosque junto a una varilla de latón representando la mentalidad emprendedora',
     },
   },
 ];
