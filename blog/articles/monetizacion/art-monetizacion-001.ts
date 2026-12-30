@@ -15,7 +15,7 @@ const article: BlogArticle = {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
     role: 'Editor y autor en FG Perspectiva',
-    url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    url: '/sobre-fg-perspectiva/',
   },
   status: 'published',
   createdAt: '2026-12-29T11:24:50Z',
@@ -136,6 +136,24 @@ const article: BlogArticle = {
     {
       type: 'paragraph',
       text: 'En el marketing de afiliados —y en variantes como el CPA, donde se remunera una acción cualificada concreta— el proyecto recomienda productos o servicios de terceros y cobra una comisión cuando la operación se confirma. No obliga a crear producto propio ni a gestionar envíos o soporte posventa.',
+      segments: [
+        {
+          type: 'text',
+          text: 'En el ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-monetizacion-afiliados-01',
+          anchorText: 'marketing de afiliados',
+          targetPath: '/dominando-el-marketing-de-afiliados/',
+          relationType: 'commercial_bridge',
+          ariaLabel: 'Ir al libro Dominando el marketing de afiliados en la Biblioteca de FG Perspectiva',
+        },
+        {
+          type: 'text',
+          text: ' —y en variantes como el CPA, donde se remunera una acción cualificada concreta— el proyecto recomienda productos o servicios de terceros y cobra una comisión cuando la operación se confirma. No obliga a crear producto propio ni a gestionar envíos o soporte posventa.',
+        },
+      ],
     },
     {
       type: 'paragraph',
@@ -263,7 +281,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Una progresión habitual en proyectos digitales independientes consiste en empezar cerca del cliente (servicios o contenido especializado), documentar aprendizajes reales y convertir después esos procesos en activos más escalables, como libros, guías, plantillas o recomendaciones seleccionadas.',
+      text: 'Una progresión habitual cuando se trabaja con mentalidad emprendedora y criterio realista consiste en empezar cerca del cliente (servicios o contenido especializado), documentar aprendizajes reales y convertir después esos procesos en activos más escalables, como libros, guías, plantillas o recomendaciones seleccionadas.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Una progresión habitual cuando se trabaja con ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-monetizacion-emprendimiento-01',
+          anchorText: 'mentalidad emprendedora y criterio realista',
+          targetPath: '/blog/articulo/mentalidad-emprendedora-sin-formulas-de-exito/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Cómo desarrollar una mentalidad emprendedora sin depender de fórmulas de éxito',
+        },
+        {
+          type: 'text',
+          text: ' consiste en empezar cerca del cliente (servicios o contenido especializado), documentar aprendizajes reales y convertir después esos procesos en activos más escalables, como libros, guías, plantillas o recomendaciones seleccionadas.',
+        },
+      ],
     },
     {
       type: 'heading',
