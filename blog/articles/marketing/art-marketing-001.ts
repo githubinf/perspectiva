@@ -15,7 +15,7 @@ const article: BlogArticle = {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
     role: 'Editor y autor en FG Perspectiva',
-    url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    url: '/sobre-fg-perspectiva/',
   },
   status: 'published',
   createdAt: '2026-12-27T21:40:54Z',
@@ -74,7 +74,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'El marketing digital abarca las estrategias y acciones destinadas a comprender a una audiencia en entornos conectados, comunicar una propuesta de valor relevante, atraer visitas cualificadas y acompañar a esas personas hacia una decisión concreta —leer un recurso, suscribirse, solicitar información o adquirir un producto o servicio—.',
+      text: 'El marketing digital abarca las estrategias y acciones destinadas a comprender a una audiencia en entornos conectados, comunicar una propuesta de valor relevante, atraer visitas cualificadas y acompañar a esas personas hacia una decisión concreta —leer un recurso, suscribirse, solicitar información o adquirir un producto o servicio dentro de un modelo de negocio online definido—.',
+      segments: [
+        {
+          type: 'text',
+          text: 'El marketing digital abarca las estrategias y acciones destinadas a comprender a una audiencia en entornos conectados, comunicar una propuesta de valor relevante, atraer visitas cualificadas y acompañar a esas personas hacia una decisión concreta —leer un recurso, suscribirse, solicitar información o adquirir un producto o servicio dentro de ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-marketing-monetizacion-01',
+          anchorText: 'un modelo de negocio online definido',
+          targetPath: '/blog/articulo/modelos-de-negocio-online/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Qué modelos de negocio online existen y cómo funcionan sus principales diferencias',
+        },
+        {
+          type: 'text',
+          text: '—.',
+        },
+      ],
     },
     {
       type: 'paragraph',
@@ -130,7 +148,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Para que ocurra sin fricciones innecesarias, la acción propuesta debe guardar proporción con el nivel de confianza previo. Pedir un correo electrónico a cambio de una newsletter clara resulta razonable tras una lectura útil; exigir una compra de alto precio al primer clic suele fallar.',
+      text: 'Para que ocurra sin fricciones innecesarias, la acción propuesta debe guardar proporción con el nivel de confianza previo. Pedir un correo electrónico a cambio de una newsletter clara resulta razonable tras una lectura útil; exigir una compra de alto precio al primer clic suele fallar. Para profundizar en esta vía directa de relación con la audiencia, puedes consultar Dominando el Arte del Email Marketing, en la biblioteca de FG Perspectiva.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Para que ocurra sin fricciones innecesarias, la acción propuesta debe guardar proporción con el nivel de confianza previo. Pedir un correo electrónico a cambio de una newsletter clara resulta razonable tras una lectura útil; exigir una compra de alto precio al primer clic suele fallar. Para profundizar en esta vía directa de relación con la audiencia, puedes consultar ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-marketing-emailbook-01',
+          anchorText: 'Dominando el Arte del Email Marketing',
+          targetPath: '/dominando-el-arte-del-email-marketing/',
+          relationType: 'commercial_bridge',
+          ariaLabel: 'Ir al libro Dominando el Arte del Email Marketing en la Biblioteca de FG Perspectiva',
+        },
+        {
+          type: 'text',
+          text: ', en la biblioteca de FG Perspectiva.',
+        },
+      ],
     },
     {
       type: 'heading',
