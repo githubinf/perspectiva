@@ -15,7 +15,7 @@ const article: BlogArticle = {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
     role: 'Editor y autor en FG Perspectiva',
-    url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    url: '/sobre-fg-perspectiva/',
   },
   status: 'published',
   createdAt: '2026-12-27T21:09:05Z',
@@ -39,7 +39,7 @@ const article: BlogArticle = {
     height: 768,
     caption: 'De piezas sueltas a una estructura conectada: diseño por capas de un proyecto digital.',
   },
-  relatedArticleSlugs: [],
+  relatedArticleSlugs: ['que-es-el-marketing-digital'],
   aiAssisted: true,
   seo: {
     title: 'Cómo diseñar un proyecto digital desde cero | FG Perspectiva',
@@ -110,6 +110,24 @@ const article: BlogArticle = {
     {
       type: 'paragraph',
       text: 'Conviene diferenciar tres formas de arrancar una iniciativa online. La improvisación táctica consiste en reaccionar a cada ocurrencia sobre la marcha y produce piezas desconectadas. La planificación rígida intenta prever cada detalle a dos años vista y se rompe al primer contacto con lectores reales. El diseño estructural ocupa el punto intermedio: establece una arquitectura coherente y ligera, suficientemente clara para guiar decisiones diarias y suficientemente flexible para evolucionar con evidencia.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Conviene diferenciar tres formas de arrancar una iniciativa online. La improvisación táctica consiste en reaccionar a cada ocurrencia sobre la marcha y produce piezas desconectadas. La planificación rígida intenta prever cada detalle a dos años vista y se rompe al primer contacto con lectores reales. El diseño estructural ocupa el punto intermedio: establece una ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-estrategia-sistemas-01',
+          anchorText: 'arquitectura coherente y ligera',
+          targetPath: '/sistemas-digitales/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir a Sistemas Digitales: cómo conectar conocimientos, procesos y activos en una estructura coherente',
+        },
+        {
+          type: 'text',
+          text: ', suficientemente clara para guiar decisiones diarias y suficientemente flexible para evolucionar con evidencia.',
+        },
+      ],
     },
     {
       type: 'quote',
@@ -162,6 +180,24 @@ const article: BlogArticle = {
     {
       type: 'paragraph',
       text: 'Todo proyecto digital necesita un núcleo propio donde el trabajo realizado se conserve y gane valor acumulativo. Puede ser un sitio web con un blog organizado por áreas temáticas, una biblioteca de guías prácticas, un catálogo de recursos o una combinación sobria de ambos.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Todo proyecto digital necesita un núcleo propio donde el trabajo realizado se conserve y gane valor acumulativo. Puede ser un sitio web con ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-estrategia-contenidos-01',
+          anchorText: 'un blog organizado por áreas temáticas',
+          targetPath: '/blog/articulo/estrategia-de-contenidos-para-un-blog-desde-cero/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Cómo crear una estrategia de contenidos para un blog desde cero',
+        },
+        {
+          type: 'text',
+          text: ', una biblioteca de guías prácticas, un catálogo de recursos o una combinación sobria de ambos.',
+        },
+      ],
     },
     {
       type: 'paragraph',
@@ -193,7 +229,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Integrar esta pregunta desde el diseño evita callejones sin salida, como construir durante meses un tipo de tráfico que luego no guarda relación con ninguna oferta, servicio, infoproducto o recomendación coherente.',
+      text: 'Integrar esta pregunta desde el diseño evita callejones sin salida, como construir durante meses un tipo de tráfico que luego no guarda relación con un modelo de negocio online coherente —ya sea un servicio, un infoproducto o una recomendación seleccionada—.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Integrar esta pregunta desde el diseño evita callejones sin salida, como construir durante meses un tipo de tráfico que luego no guarda relación con ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-estrategia-monetizacion-01',
+          anchorText: 'un modelo de negocio online coherente',
+          targetPath: '/blog/articulo/modelos-de-negocio-online/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Qué modelos de negocio online existen y cómo funcionan sus principales diferencias',
+        },
+        {
+          type: 'text',
+          text: ' —ya sea un servicio, un infoproducto o una recomendación seleccionada—.',
+        },
+      ],
     },
     {
       type: 'heading',

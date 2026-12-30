@@ -250,7 +250,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
     status: 'published',
     createdAt: '2026-12-27T21:09:05Z',
@@ -274,7 +274,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
       height: 768,
       caption: 'De piezas sueltas a una estructura conectada: diseño por capas de un proyecto digital.',
     },
-    relatedArticleSlugs: [],
+    relatedArticleSlugs: ['que-es-el-marketing-digital'],
     aiAssisted: true,
     seo: {
       title: 'Cómo diseñar un proyecto digital desde cero | FG Perspectiva',
