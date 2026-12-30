@@ -305,7 +305,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
     status: 'published',
     createdAt: '2026-12-27T21:25:45Z',

@@ -15,7 +15,7 @@ const article: BlogArticle = {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
     role: 'Editor y autor en FG Perspectiva',
-    url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+    url: '/sobre-fg-perspectiva/',
   },
   status: 'published',
   createdAt: '2026-12-27T21:25:45Z',
@@ -105,6 +105,24 @@ const article: BlogArticle = {
     {
       type: 'paragraph',
       text: 'Si el blog busca atraer tráfico cualificado hacia recursos propios, los artículos deben resolver dudas prácticas que conecten de forma natural con esos recursos. Si funciona como espacio de criterio editorial, conviene priorizar profundidad, marcos explicativos y análisis duraderos antes que noticias efímeras que caducan a las dos semanas.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Si el blog busca ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-contenidos-marketing-01',
+          anchorText: 'atraer tráfico cualificado',
+          targetPath: '/blog/articulo/que-es-el-marketing-digital/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Qué es el marketing digital y cómo funciona dentro de un proyecto online',
+        },
+        {
+          type: 'text',
+          text: ' hacia recursos propios, los artículos deben resolver dudas prácticas que conecten de forma natural con esos recursos. Si funciona como espacio de criterio editorial, conviene priorizar profundidad, marcos explicativos y análisis duraderos antes que noticias efímeras que caducan a las dos semanas.',
+        },
+      ],
     },
     {
       type: 'heading',
@@ -253,7 +271,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Separar la producción en etapas evita bloquearse frente a la pantalla en blanco y mantiene un estándar homogéneo en todo el archivo:',
+      text: 'Separar la producción en etapas —incluso cuando se utiliza inteligencia artificial generativa con revisión humana para esquemas o borradores de trabajo— evita bloquearse frente a la pantalla en blanco y mantiene un estándar homogéneo en todo el archivo:',
+      segments: [
+        {
+          type: 'text',
+          text: 'Separar la producción en etapas —incluso cuando se utiliza ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-contenidos-ia-01',
+          anchorText: 'inteligencia artificial generativa con revisión humana',
+          targetPath: '/blog/articulo/que-es-la-inteligencia-artificial-generativa/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Qué es la inteligencia artificial generativa y cómo está transformando el trabajo digital',
+        },
+        {
+          type: 'text',
+          text: ' para esquemas o borradores de trabajo— evita bloquearse frente a la pantalla en blanco y mantiene un estándar homogéneo en todo el archivo:',
+        },
+      ],
     },
     {
       type: 'list',
@@ -278,7 +314,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Por eso conviene mantener un inventario sencillo —aunque sea una hoja de cálculo o el propio índice del repositorio— con título, URL, pilar, intención principal, palabra clave hipótesis y fecha de última revisión. Antes de aprobar un tema nuevo, basta consultar ese listado para detectar posibles canibalizaciones.',
+      text: 'Por eso conviene mantener un inventario sencillo —aunque sea una hoja de cálculo o el propio índice del repositorio— con título, URL, pilar, intención principal, palabra clave hipótesis y fecha de última revisión. Antes de aprobar un tema nuevo, basta consultar ese listado para detectar posibles canibalizaciones. Si quieres profundizar en la configuración técnica, editorial y de posicionamiento de un blog, puedes apoyarte en Cómo crear un Blog optimizado, dentro de la biblioteca de FG Perspectiva.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Por eso conviene mantener un inventario sencillo —aunque sea una hoja de cálculo o el propio índice del repositorio— con título, URL, pilar, intención principal, palabra clave hipótesis y fecha de última revisión. Antes de aprobar un tema nuevo, basta consultar ese listado para detectar posibles canibalizaciones. Si quieres profundizar en la configuración técnica, editorial y de posicionamiento de un blog, puedes apoyarte en ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-contenidos-blogbook-01',
+          anchorText: 'Cómo crear un Blog optimizado',
+          targetPath: '/como-crear-un-blog-optimizado/',
+          relationType: 'commercial_bridge',
+          ariaLabel: 'Ir al libro Cómo crear un Blog optimizado en la Biblioteca de FG Perspectiva',
+        },
+        {
+          type: 'text',
+          text: ', dentro de la biblioteca de FG Perspectiva.',
+        },
+      ],
     },
     {
       type: 'list',
