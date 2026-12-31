@@ -3,6 +3,7 @@ import Hero from '../Hero.tsx';
 import Manifesto from '../Manifesto.tsx';
 import Features from '../Features.tsx';
 import HomeSystems from '../HomeSystems.tsx';
+import HomeBlogSection from '../HomeBlogSection.tsx';
 import HomeAbout from '../HomeAbout.tsx';
 import FooterCTA from '../FooterCTA.tsx';
 import { FEATURED_BOOKS, ALL_BOOKS } from '../../constants.tsx';
@@ -203,6 +204,9 @@ const HomeView: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Random-rotating published blog articles section */}
+      <HomeBlogSection />
 
       {/* Systems Section exclusive to Home */}
       <HomeSystems />
