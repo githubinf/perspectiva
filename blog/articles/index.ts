@@ -211,31 +211,55 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     path: '/blog/articulo/piloto-criterios-para-evaluar-modelos-de-monetizacion/',
     categoryId: 'cat-modelos-negocio-monetizacion',
     categorySlug: 'modelos-de-negocio-y-monetizacion',
-    title: '[Piloto] Criterios para evaluar modelos de monetización digital',
-    subtitle: 'Borrador técnico de prueba para validar la categoría Modelos de negocio y monetización.',
+    title:
+      'Criterios para evaluar modelos de monetización digital: marco práctico de análisis',
+    subtitle:
+      'Una guía para auditar margen real, esfuerzo previo, dependencia externa y capacidad de validación antes de comprometer meses de trabajo en una vía de ingresos.',
     excerpt:
-      'Artículo piloto en estado borrador diseñado para validar el repositorio desacoplado y las reglas de validación de artículos.',
+      'Marco práctico de ocho criterios y una matriz ponderada ilustrativa para evaluar la viabilidad real de un modelo de monetización digital antes de invertir tiempo o presupuesto.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
-    status: 'draft',
+    status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-27T00:00:00Z',
-    publishedAt: null,
-    reviewedAt: null,
-    reviewedBy: null,
-    readingTimeMinutes: 4,
-    tags: ['monetización', 'modelos de negocio', 'borrador piloto'],
+    updatedAt: '2026-12-31T12:07:40Z',
+    publishedAt: '2026-12-31T12:07:40Z',
+    reviewedAt: '2026-12-31T12:06:02Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 9,
+    tags: [
+      'monetización digital',
+      'evaluación de modelos de negocio',
+      'margen neto',
+      'viabilidad económica',
+      'economía unitaria',
+      'riesgo de plataforma',
+    ],
     featured: false,
-    relatedArticleSlugs: [],
-    aiAssisted: false,
+    coverImage: {
+      url: '/images/blog/piloto-criterios-para-evaluar-modelos-de-monetizacion.jpg',
+      alt: 'Bandeja cerámica en verde bosque mate dividida en compartimentos con bloques de nogal, piedra travertino y cerámica salvia de distintas alturas junto a un calibrador y tres pesas de latón satinado sobre mesa de roble claro, representando la evaluación ponderada de modelos de monetización digital',
+      width: 1376,
+      height: 768,
+      caption: 'Ponderación, margen neto y criterio objetivo antes de comprometer recursos.',
+    },
+    relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
+    aiAssisted: true,
     seo: {
-      title: 'Piloto: modelos de monetización digital | FG Perspectiva',
+      title: 'Criterios para evaluar monetización digital | FG Perspectiva',
       description:
-        'Borrador piloto interno para comprobar la estructura editorial de Modelos de negocio y monetización.',
+        'Aprende qué criterios aplicar para evaluar modelos de monetización digital: margen neto, coste marginal, retención, dependencia externa y validación ligera.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-criterios-para-evaluar-modelos-de-monetizacion.jpg',
+      ogImageAlt:
+        'Bandeja cerámica verde bosque con bloques de nogal, travertino y salvia junto a un calibrador y pesas de latón representando la evaluación de monetización digital',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-criterios-para-evaluar-modelos-de-monetizacion.jpg',
+      twitterImageAlt:
+        'Bandeja cerámica verde bosque con bloques de nogal, travertino y salvia junto a un calibrador y pesas de latón representando la evaluación de monetización digital',
     },
   },
   {
