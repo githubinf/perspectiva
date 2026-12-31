@@ -325,31 +325,55 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     path: '/blog/articulo/piloto-habitos-de-enfoque-para-proyectos-digitales/',
     categoryId: 'cat-emprendimiento-desarrollo-personal',
     categorySlug: 'emprendimiento-y-desarrollo-personal',
-    title: '[Piloto] Hábitos de enfoque para proyectos digitales independientes',
-    subtitle: 'Borrador técnico de prueba para validar la categoría Emprendimiento y desarrollo personal.',
+    title:
+      'Hábitos de enfoque para proyectos digitales independientes: cómo proteger la atención y la energía',
+    subtitle:
+      'Más allá de las rutinas rígidas de productividad, avanzar en solitario exige reducir el cambio de contexto, acotar frentes abiertos y sostener bloques de concentración real.',
     excerpt:
-      'Artículo piloto en estado borrador para completar la verificación de las seis categorías editoriales independientes.',
+      'Guía práctica de hábitos de enfoque para emprendedores independientes basada en evidencia sobre residuo de atención, costes de multitarea e interrupciones digitales.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
-    status: 'draft',
+    status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-27T00:00:00Z',
-    publishedAt: null,
-    reviewedAt: null,
-    reviewedBy: null,
-    readingTimeMinutes: 3,
-    tags: ['emprendimiento', 'enfoque', 'borrador piloto'],
+    updatedAt: '2026-12-31T12:34:05Z',
+    publishedAt: '2026-12-31T12:34:05Z',
+    reviewedAt: '2026-12-31T12:30:55Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 9,
+    tags: [
+      'hábitos de enfoque',
+      'gestión de la atención',
+      'emprendimiento independiente',
+      'solopreneur',
+      'trabajo profundo',
+      'desarrollo personal',
+    ],
     featured: false,
-    relatedArticleSlugs: [],
-    aiAssisted: false,
+    coverImage: {
+      url: '/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
+      alt: 'Cuaderno de lino salvia cerrado con lápiz de nogal, reloj de arena de latón satinado y cubo verde bosque mate sobre mesa de roble claro bajo luz matinal, separados por una franja de travertino de tres pequeños guijarros desenfocados al fondo, representando hábitos de enfoque y protección de la atención',
+      width: 1376,
+      height: 768,
+      caption: 'Proteger un único bloque de atención real dejando las distracciones fuera del espacio de trabajo.',
+    },
+    relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
+    aiAssisted: true,
     seo: {
-      title: 'Piloto: hábitos de enfoque digital | FG Perspectiva',
+      title: 'Hábitos de enfoque para proyectos digitales | FG Perspectiva',
       description:
-        'Borrador piloto interno para comprobar la estructura editorial de Emprendimiento y desarrollo personal.',
+        'Aprende hábitos de enfoque sostenibles para proyectos digitales independientes: reduce el residuo de atención, limita frentes abiertos y protege tu energía.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
+      ogImageAlt:
+        'Cuaderno de lino salvia, lápiz de nogal, reloj de arena de latón y cubo verde bosque separados de distracciones por una franja de travertino',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
+      twitterImageAlt:
+        'Cuaderno de lino salvia, lápiz de nogal, reloj de arena de latón y cubo verde bosque separados de distracciones por una franja de travertino',
     },
   },
   {
