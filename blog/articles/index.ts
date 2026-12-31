@@ -268,31 +268,55 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     path: '/blog/articulo/piloto-flujo-de-revision-humana-con-ia/',
     categoryId: 'cat-ia-productividad',
     categorySlug: 'inteligencia-artificial-y-productividad',
-    title: '[Piloto] Flujo de revisión humana para borradores asistidos con IA',
-    subtitle: 'Borrador técnico de prueba para validar la categoría Inteligencia artificial y productividad.',
+    title:
+      'Flujo de revisión humana para borradores asistidos con IA: protocolo de control y calidad',
+    subtitle:
+      'Un procedimiento operativo en cuatro compuertas para verificar datos, evitar el sesgo de automatización y mantener trazabilidad editorial antes de publicar cualquier texto asistido.',
     excerpt:
-      'Artículo piloto en estado borrador que verifica el bloqueo de publicación automática para contenidos marcados con asistencia de IA.',
+      'Protocolo práctico de revisión humana para borradores asistidos con IA: cuatro compuertas de control, criterios de rechazo, lista de verificación y gestión ordenada de estados editoriales.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
-    status: 'draft',
+    status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-27T00:00:00Z',
-    publishedAt: null,
-    reviewedAt: null,
-    reviewedBy: null,
-    readingTimeMinutes: 3,
-    tags: ['inteligencia artificial', 'productividad', 'borrador piloto'],
+    updatedAt: '2026-12-31T12:19:02Z',
+    publishedAt: '2026-12-31T12:19:02Z',
+    reviewedAt: '2026-12-31T12:17:35Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 9,
+    tags: [
+      'revisión humana',
+      'inteligencia artificial',
+      'productividad con IA',
+      'flujos de trabajo',
+      'control editorial',
+      'verificación factual',
+    ],
     featured: false,
-    relatedArticleSlugs: [],
+    coverImage: {
+      url: '/images/blog/piloto-flujo-de-revision-humana-con-ia.jpg',
+      alt: 'Cuatro losetas de piedra travertino marfil separadas por divisores de nogal sobre mesa de roble claro, acompañadas por una lupa de latón satinado, un bolígrafo metálico sobre reposapiés de nogal, un cilindro verde bosque mate y una ficha cerámica salvia, representando cuatro compuertas de revisión humana para borradores asistidos con IA',
+      width: 1376,
+      height: 768,
+      caption: 'Cuatro compuertas de inspección, edición y aprobación humana antes de publicar.',
+    },
+    relatedArticleSlugs: ['estrategia-de-contenidos-para-un-blog-desde-cero'],
     aiAssisted: true,
     seo: {
-      title: 'Piloto: revisión humana de borradores IA | FG Perspectiva',
+      title: 'Revisión humana para borradores con IA | FG Perspectiva',
       description:
-        'Borrador piloto interno para comprobar la guardia de revisión humana en artículos con asistencia de inteligencia artificial.',
+        'Aplica un flujo de revisión humana en cuatro compuertas para borradores asistidos con IA: verificación factual, criterios de rechazo y trazabilidad.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-flujo-de-revision-humana-con-ia.jpg',
+      ogImageAlt:
+        'Cuatro losetas de travertino con divisores de nogal, lupa de latón y sello verde bosque representando cuatro compuertas de revisión humana para IA',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-flujo-de-revision-humana-con-ia.jpg',
+      twitterImageAlt:
+        'Cuatro losetas de travertino con divisores de nogal, lupa de latón y sello verde bosque representando cuatro compuertas de revisión humana para IA',
     },
   },
   {
