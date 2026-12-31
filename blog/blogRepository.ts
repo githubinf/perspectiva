@@ -49,6 +49,38 @@ function normalizeTag(tag: string): string {
     .trim();
 }
 
+const MAX_EDITORIAL_DESTINATIONS = 4;
+const STRUCTURAL_EXEMPT_AUTHOR_PATH = '/sobre-fg-perspectiva/';
+
+function normalizeInternalPath(rawPath: string): string {
+  const withoutQueryOrHash = rawPath.trim().split(/[?#]/)[0] ?? '';
+  if (!withoutQueryOrHash) return '';
+  const withLeadingSlash = withoutQueryOrHash.startsWith('/')
+    ? withoutQueryOrHash
+    : `/${withoutQueryOrHash}`;
+  const collapsed = withLeadingSlash.replace(/\/{2,}/g, '/').toLowerCase();
+  return collapsed === '/' ? '/' : collapsed.endsWith('/') ? collapsed : `${collapsed}/`;
+}
+
+function extractEditorialInlinePaths(article: BlogArticle): Set<string> {
+  const inlinePaths = new Set<string>();
+  const selfPath = normalizeInternalPath(article.path);
+
+  for (const block of article.content) {
+    if (block.type !== 'paragraph' || !Array.isArray(block.segments)) continue;
+    for (const segment of block.segments) {
+      if (segment.type !== 'link') continue;
+      const normalized = normalizeInternalPath(segment.targetPath);
+      if (!normalized) continue;
+      if (normalized === STRUCTURAL_EXEMPT_AUTHOR_PATH) continue;
+      if (normalized === selfPath) continue;
+      inlinePaths.add(normalized);
+    }
+  }
+
+  return inlinePaths;
+}
+
 /**
  * Default repository backed by structured TypeScript modules in `/blog/articles/`.
  * Strictly enforces publication state on every public read method.
@@ -113,27 +145,45 @@ export class StaticFileBlogRepository implements BlogRepository {
     const current = getPublishedArticleSummaryBySlugSync(slug);
     if (!current || limit <= 0) return [];
 
-    const published = getPublishedArticleSummariesSync().filter((a) => a.slug !== slug);
+    // Load only the current article body to account for editorial inline links
+    // without pulling other article bodies or `internal-links/` into the client bundle.
+    const currentArticle = await this.getPublishedArticleBySlug(slug);
+    if (!currentArticle) return [];
+
+    const inlineTargets = extractEditorialInlinePaths(currentArticle);
+    const remainingBudget = Math.max(0, MAX_EDITORIAL_DESTINATIONS - inlineTargets.size);
+    const effectiveLimit = Math.min(Math.floor(limit), remainingBudget);
+    if (effectiveLimit <= 0) return [];
+
+    const published = getPublishedArticleSummariesSync().filter(
+      (a) => a.slug !== slug && isArticlePublished(a)
+    );
     const bySlug = new Map(published.map((a) => [a.slug, a]));
     const related: BlogArticleSummary[] = [];
     const seen = new Set<string>();
 
-    // 1. Explicitly curated related articles (only if published)
-    for (const relSlug of current.relatedArticleSlugs) {
+    const canSelect = (candidate: BlogArticleSummary): boolean => {
+      if (seen.has(candidate.slug)) return false;
+      const candidatePath = normalizeInternalPath(candidate.path);
+      return !inlineTargets.has(candidatePath);
+    };
+
+    // 1. Explicitly curated related articles (only if published, eligible, and not inline-linked)
+    for (const relSlug of currentArticle.relatedArticleSlugs) {
       const candidate = bySlug.get(relSlug);
-      if (candidate && !seen.has(candidate.slug)) {
+      if (candidate && canSelect(candidate)) {
         related.push(candidate);
         seen.add(candidate.slug);
-        if (related.length >= limit) return related;
+        if (related.length >= effectiveLimit) return related;
       }
     }
 
-    // 2. Fallback to same category, prioritizing shared tags
-    const currentTags = new Set(current.tags.map(normalizeTag));
+    // 2. Fallback to same category, prioritizing shared tags (only while budget remains)
+    const currentTags = new Set(currentArticle.tags.map(normalizeTag));
     const candidates = published
-      .filter((a) => !seen.has(a.slug))
+      .filter(canSelect)
       .map((a) => {
-        const sameCategory = a.categorySlug === current.categorySlug ? 10 : 0;
+        const sameCategory = a.categorySlug === currentArticle.categorySlug ? 10 : 0;
         const sharedTags = a.tags.reduce(
           (acc, tag) => acc + (currentTags.has(normalizeTag(tag)) ? 1 : 0),
           0
@@ -144,8 +194,10 @@ export class StaticFileBlogRepository implements BlogRepository {
       .sort((a, b) => b.score - a.score);
 
     for (const entry of candidates) {
+      if (!canSelect(entry.article)) continue;
       related.push(entry.article);
-      if (related.length >= limit) break;
+      seen.add(entry.article.slug);
+      if (related.length >= effectiveLimit) break;
     }
 
     return related;

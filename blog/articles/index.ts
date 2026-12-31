@@ -99,31 +99,54 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     path: '/blog/articulo/piloto-organizacion-editorial-de-un-blog-tematico/',
     categoryId: 'cat-contenidos-blogging-seo',
     categorySlug: 'contenidos-blogging-y-seo',
-    title: '[Piloto] Organización editorial de un blog temático orientado a SEO',
-    subtitle: 'Borrador técnico de prueba para validar la categoría Contenidos, blogging y SEO.',
+    title:
+      'Organización editorial de un blog temático orientado a SEO: taxonomías, clústeres y mantenimiento del archivo',
+    subtitle:
+      'Cómo ordenar jerarquías, categorías, etiquetas, URLs, enlazado interno y actualizaciones para que un blog en marcha crezca con coherencia y sin canibalización.',
     excerpt:
-      'Artículo piloto en estado borrador para verificar metadatos SEO, jerarquía de encabezados y filtrado estricto de publicaciones.',
+      'Una guía operativa de blogging y SEO editorial para estructurar clústeres temáticos, separar categorías y etiquetas, evitar solapamientos y gobernar el mantenimiento de un archivo en crecimiento.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
-    status: 'draft',
+    status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-27T00:00:00Z',
-    publishedAt: null,
-    reviewedAt: null,
-    reviewedBy: null,
-    readingTimeMinutes: 3,
-    tags: ['seo', 'blogging', 'borrador piloto'],
+    updatedAt: '2026-12-30T13:51:46Z',
+    publishedAt: '2026-12-30T13:51:46Z',
+    reviewedAt: '2026-12-30T13:49:14Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 9,
+    tags: [
+      'organización editorial',
+      'blogging',
+      'seo',
+      'taxonomía editorial',
+      'clústeres temáticos',
+    ],
     featured: false,
-    relatedArticleSlugs: [],
-    aiAssisted: false,
+    coverImage: {
+      url: '/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
+      alt: 'Fichero editorial artesanal de madera de nogal con fichas crema y separadores en verde bosque, salvia y latón junto a pequeños bloques ordenados sobre mesa de lino, representando la organización editorial de un blog temático',
+      width: 1376,
+      height: 768,
+      caption: 'Taxonomía, separadores y archivo ordenado: base operativa de un blog temático orientado a SEO.',
+    },
+    relatedArticleSlugs: ['estrategia-de-contenidos-para-un-blog-desde-cero'],
+    aiAssisted: true,
     seo: {
-      title: 'Piloto: organización editorial de un blog | FG Perspectiva',
+      title: 'Organización editorial de un blog temático | FG Perspectiva',
       description:
-        'Borrador piloto interno para validar la categoría Contenidos, blogging y SEO dentro del núcleo editorial.',
+        'Aprende a organizar un blog temático orientado a SEO: clústeres, categorías y etiquetas, URLs limpias, enlazado interno y actualización del archivo.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
+      ogImageAlt:
+        'Fichero editorial de nogal con fichas crema y separadores en verde bosque, salvia y latón representando la organización de un blog temático',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
+      twitterImageAlt:
+        'Fichero editorial de nogal con fichas crema y separadores en verde bosque, salvia y latón representando la organización de un blog temático',
     },
   },
   {
@@ -132,31 +155,54 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     path: '/blog/articulo/piloto-principios-de-desarrollo-de-audiencias/',
     categoryId: 'cat-marketing-desarrollo-audiencias',
     categorySlug: 'marketing-y-desarrollo-de-audiencias',
-    title: '[Piloto] Principios para construir una audiencia editorial propia',
-    subtitle: 'Borrador técnico de prueba para validar la categoría Marketing y desarrollo de audiencias.',
+    title:
+      'Principios para construir una audiencia editorial propia: confianza, continuidad y relación directa',
+    subtitle:
+      'Por qué los seguidores en plataformas ajenas no sustituyen a una comunidad de lectores recurrentes y qué criterios sostienen una relación editorial duradera.',
     excerpt:
-      'Artículo piloto en estado borrador para probar la búsqueda interna, etiquetas y exclusión del sitemap público.',
+      'Una guía práctica sobre cómo pasar de visitas ocasionales a una audiencia editorial propia mediante intereses reales, continuidad temática, rutas claras de lectura y suscripción directa con permiso.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
       role: 'Editor y autor en FG Perspectiva',
-      url: 'https://fgperspectiva.vercel.app/sobre-fg-perspectiva/',
+      url: '/sobre-fg-perspectiva/',
     },
-    status: 'draft',
+    status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-27T00:00:00Z',
-    publishedAt: null,
-    reviewedAt: null,
-    reviewedBy: null,
-    readingTimeMinutes: 3,
-    tags: ['audiencias', 'marketing digital', 'borrador piloto'],
+    updatedAt: '2026-12-31T11:44:03Z',
+    publishedAt: '2026-12-31T11:44:03Z',
+    reviewedAt: '2026-12-31T11:42:08Z',
+    reviewedBy: 'fjgjavier@gmail.com',
+    readingTimeMinutes: 8,
+    tags: [
+      'audiencia editorial propia',
+      'desarrollo de audiencias',
+      'marketing digital',
+      'fidelización de lectores',
+      'boletín editorial',
+    ],
     featured: false,
-    relatedArticleSlugs: [],
-    aiAssisted: false,
+    coverImage: {
+      url: '/images/blog/piloto-principios-de-desarrollo-de-audiencias.jpg',
+      alt: 'Bandeja cerámica en verde bosque mate con sobres crema sellados con lacre salvia liso y cuenco de nogal con esferas y abrecartas de latón sobre mesa de travertino, representando una audiencia editorial propia y la relación directa con el lector',
+      width: 1376,
+      height: 768,
+      caption: 'Relación directa, permiso y continuidad: base de una audiencia editorial propia.',
+    },
+    relatedArticleSlugs: ['que-es-el-marketing-digital'],
+    aiAssisted: true,
     seo: {
-      title: 'Piloto: desarrollo de audiencias | FG Perspectiva',
+      title: 'Audiencia editorial propia: principios clave | FG Perspectiva',
       description:
-        'Borrador piloto interno para comprobar la estructura editorial de Marketing y desarrollo de audiencias.',
+        'Aprende los principios para construir una audiencia editorial propia: confianza, continuidad temática, navegación clara y suscripción directa.',
+      ogImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-principios-de-desarrollo-de-audiencias.jpg',
+      ogImageAlt:
+        'Bandeja cerámica verde bosque con sobres crema sellados en lacre salvia y cuenco de nogal con abrecartas de latón representando una audiencia editorial propia',
+      twitterImage:
+        'https://fgperspectiva.vercel.app/images/blog/piloto-principios-de-desarrollo-de-audiencias.jpg',
+      twitterImageAlt:
+        'Bandeja cerámica verde bosque con sobres crema sellados en lacre salvia y cuenco de nogal con abrecartas de latón representando una audiencia editorial propia',
     },
   },
   {
