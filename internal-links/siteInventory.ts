@@ -27,7 +27,7 @@ import {
   type SiteInventoryResult,
 } from './types.ts';
 
-const INVENTORY_AUDIT_DATE = '2026-12-29';
+const INVENTORY_AUDIT_DATE = '2026-12-31';
 
 const MAIN_PAGE_IDS: Readonly<Record<string, { id: string; type: InternalPageType; section: string; parentId: string | null; priority: ArchitecturalPriority }>> = {
   '/': {

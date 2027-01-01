@@ -33,7 +33,7 @@ export const BLOG_ARTICLE_LOADERS: Readonly<Record<string, () => Promise<BlogArt
 
 /**
  * Lightweight metadata index for all registered editorial articles (excluding body content).
- * All 6 Stage-1 pilot entries are intentionally `status: 'draft'` with `publishedAt: null`.
+ * All 12 registered entries (6 original articles + 6 published pilots) are currently `status: 'published'`.
  * Public selectors strictly filter with `isArticlePublished()`.
  */
 export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
@@ -60,7 +60,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-30T13:35:51Z',
     publishedAt: '2026-12-30T13:35:51Z',
     reviewedAt: '2026-12-30T13:33:05Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 9,
     tags: [
       'arquitectura digital',
@@ -80,7 +80,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     relatedArticleSlugs: ['modelos-de-negocio-online'],
     aiAssisted: true,
     seo: {
-      title: 'Arquitectura de un proyecto digital sostenible | FG Perspectiva',
+      title: 'Arquitectura de un proyecto digital | FG Perspectiva',
       description:
         'Conoce las cuatro capas, taxonomías, URLs estables y criterios de mantenimiento que sostienen un proyecto digital sin rehacer su base al crecer.',
       ogImage:
@@ -104,7 +104,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     subtitle:
       'Cómo ordenar jerarquías, categorías, etiquetas, URLs, enlazado interno y actualizaciones para que un blog en marcha crezca con coherencia y sin canibalización.',
     excerpt:
-      'Una guía operativa de blogging y SEO editorial para estructurar clústeres temáticos, separar categorías y etiquetas, evitar solapamientos y gobernar el mantenimiento de un archivo en crecimiento.',
+      'Guía operativa para diferenciar categorías, etiquetas y clústeres temáticos, evitar solapamientos y mantener un archivo editorial con criterios claros de actualización, fusión y revisión periódica.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
@@ -113,11 +113,11 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     },
     status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-30T13:51:46Z',
+    updatedAt: '2027-01-01T04:45:00Z',
     publishedAt: '2026-12-30T13:51:46Z',
     reviewedAt: '2026-12-30T13:49:14Z',
-    reviewedBy: 'fjgjavier@gmail.com',
-    readingTimeMinutes: 9,
+    reviewedBy: 'Editor FG Perspectiva',
+    readingTimeMinutes: 12,
     tags: [
       'organización editorial',
       'blogging',
@@ -128,7 +128,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     featured: false,
     coverImage: {
       url: '/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
-      alt: 'Fichero editorial artesanal de madera de nogal con fichas crema y separadores en verde bosque, salvia y latón junto a pequeños bloques ordenados sobre mesa de lino, representando la organización editorial de un blog temático',
+      alt: 'Fichero de nogal con fichas crema y separadores verdes y de latón sobre mesa de lino, junto a tres montones de notas.',
       width: 1376,
       height: 768,
       caption: 'Taxonomía, separadores y archivo ordenado: base operativa de un blog temático orientado a SEO.',
@@ -136,17 +136,17 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     relatedArticleSlugs: ['estrategia-de-contenidos-para-un-blog-desde-cero'],
     aiAssisted: true,
     seo: {
-      title: 'Organización editorial de un blog temático | FG Perspectiva',
+      title: 'Organización editorial de un blog SEO | FG Perspectiva',
       description:
-        'Aprende a organizar un blog temático orientado a SEO: clústeres, categorías y etiquetas, URLs limpias, enlazado interno y actualización del archivo.',
+        'Guía práctica para organizar un blog temático SEO: clústeres, categorías frente a etiquetas, URLs limpias, enlazado interno y mantenimiento del archivo.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
       ogImageAlt:
-        'Fichero editorial de nogal con fichas crema y separadores en verde bosque, salvia y latón representando la organización de un blog temático',
+        'Fichero de nogal con fichas crema y separadores verdes y de latón sobre mesa de lino, junto a tres montones de notas.',
       twitterImage:
         'https://fgperspectiva.vercel.app/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
       twitterImageAlt:
-        'Fichero editorial de nogal con fichas crema y separadores en verde bosque, salvia y latón representando la organización de un blog temático',
+        'Fichero de nogal con fichas crema y separadores verdes y de latón sobre mesa de lino, junto a tres montones de notas.',
     },
   },
   {
@@ -172,7 +172,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-31T11:44:03Z',
     publishedAt: '2026-12-31T11:44:03Z',
     reviewedAt: '2026-12-31T11:42:08Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 8,
     tags: [
       'audiencia editorial propia',
@@ -192,7 +192,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     relatedArticleSlugs: ['que-es-el-marketing-digital'],
     aiAssisted: true,
     seo: {
-      title: 'Audiencia editorial propia: principios clave | FG Perspectiva',
+      title: 'Audiencia editorial propia: principios | FG Perspectiva',
       description:
         'Aprende los principios para construir una audiencia editorial propia: confianza, continuidad temática, navegación clara y suscripción directa.',
       ogImage:
@@ -228,7 +228,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-31T12:07:40Z',
     publishedAt: '2026-12-31T12:07:40Z',
     reviewedAt: '2026-12-31T12:06:02Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 9,
     tags: [
       'monetización digital',
@@ -285,7 +285,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-31T12:19:02Z',
     publishedAt: '2026-12-31T12:19:02Z',
     reviewedAt: '2026-12-31T12:17:35Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 9,
     tags: [
       'revisión humana',
@@ -342,7 +342,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-31T12:34:05Z',
     publishedAt: '2026-12-31T12:34:05Z',
     reviewedAt: '2026-12-31T12:30:55Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 9,
     tags: [
       'hábitos de enfoque',
@@ -473,7 +473,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
     aiAssisted: true,
     seo: {
-      title: 'Estrategia de contenidos para un blog desde cero | FG Perspectiva',
+      title: 'Estrategia de contenidos para un blog | FG Perspectiva',
       description:
         'Aprende a crear una estrategia de contenidos para un blog desde cero: pilares temáticos, intención de búsqueda, calendario realista y control de calidad.',
       ogImage:
@@ -533,7 +533,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     seo: {
       title: 'Qué es el marketing digital y cómo funciona | FG Perspectiva',
       description:
-        'Comprende qué es el marketing digital, sus cuatro funciones clave, la diferencia entre medios propios, ganados y pagados, y cómo aplicarlo en un proyecto online.',
+        'Comprende qué es el marketing digital, sus cuatro funciones clave, la diferencia entre medios propios, ganados y pagados, y cómo empezar en tu proyecto.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/que-es-el-marketing-digital.jpg',
       ogImageAlt:
@@ -589,7 +589,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     ],
     aiAssisted: true,
     seo: {
-      title: 'Modelos de negocio online: tipos y diferencias | FG Perspectiva',
+      title: 'Modelos de negocio online: tipos y guía | FG Perspectiva',
       description:
         'Conoce los principales modelos de negocio online, sus diferencias de margen, escalabilidad y autonomía, y cómo elegir uno realista para tu proyecto digital.',
       ogImage:
@@ -624,7 +624,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-30T12:02:00.000Z',
     publishedAt: '2026-12-30T11:58:12.759Z',
     reviewedAt: '2026-12-30T11:56:33.888Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 8,
     tags: [
       'inteligencia artificial generativa',
@@ -648,7 +648,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     ],
     aiAssisted: true,
     seo: {
-      title: 'Qué es la IA generativa y su impacto digital | FG Perspectiva',
+      title: 'Qué es la IA generativa en el trabajo | FG Perspectiva',
       description:
         'Descubre qué es la inteligencia artificial generativa, cómo funciona en términos claros, sus usos en el trabajo digital y por qué exige revisión humana.',
       ogImage:
@@ -683,7 +683,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     updatedAt: '2026-12-30T12:18:02.887Z',
     publishedAt: '2026-12-30T12:18:02.887Z',
     reviewedAt: '2026-12-30T12:16:00.034Z',
-    reviewedBy: 'fjgjavier@gmail.com',
+    reviewedBy: 'Editor FG Perspectiva',
     readingTimeMinutes: 9,
     tags: [
       'mentalidad emprendedora',
@@ -708,7 +708,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     ],
     aiAssisted: true,
     seo: {
-      title: 'Mentalidad emprendedora sin fórmulas de éxito | FG Perspectiva',
+      title: 'Mentalidad emprendedora sin fórmulas | FG Perspectiva',
       description:
         'Descubre qué sostiene una mentalidad emprendedora realista, por qué fallan las recetas universales y cómo cultivar criterio y hábitos sostenibles.',
       ogImage:

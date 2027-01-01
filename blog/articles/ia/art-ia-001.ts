@@ -22,7 +22,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-30T12:02:00.000Z',
   publishedAt: '2026-12-30T11:58:12.759Z',
   reviewedAt: '2026-12-30T11:56:33.888Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 8,
   tags: [
     'inteligencia artificial generativa',
@@ -46,7 +46,7 @@ const article: BlogArticle = {
   ],
   aiAssisted: true,
   seo: {
-    title: 'Qué es la IA generativa y su impacto digital | FG Perspectiva',
+    title: 'Qué es la IA generativa en el trabajo | FG Perspectiva',
     description:
       'Descubre qué es la inteligencia artificial generativa, cómo funciona en términos claros, sus usos en el trabajo digital y por qué exige revisión humana.',
     ogImage:

@@ -45,7 +45,7 @@ const article: BlogArticle = {
   ],
   aiAssisted: true,
   seo: {
-    title: 'Modelos de negocio online: tipos y diferencias | FG Perspectiva',
+    title: 'Modelos de negocio online: tipos y guía | FG Perspectiva',
     description:
       'Conoce los principales modelos de negocio online, sus diferencias de margen, escalabilidad y autonomía, y cómo elegir uno realista para tu proyecto digital.',
     ogImage:

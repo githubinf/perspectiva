@@ -11,7 +11,7 @@ const article: BlogArticle = {
   subtitle:
     'Cómo ordenar jerarquías, categorías, etiquetas, URLs, enlazado interno y actualizaciones para que un blog en marcha crezca con coherencia y sin canibalización.',
   excerpt:
-    'Una guía operativa de blogging y SEO editorial para estructurar clústeres temáticos, separar categorías y etiquetas, evitar solapamientos y gobernar el mantenimiento de un archivo en crecimiento.',
+    'Guía operativa para diferenciar categorías, etiquetas y clústeres temáticos, evitar solapamientos y mantener un archivo editorial con criterios claros de actualización, fusión y revisión periódica.',
   author: {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
@@ -20,11 +20,11 @@ const article: BlogArticle = {
   },
   status: 'published',
   createdAt: '2026-12-27T00:00:00Z',
-  updatedAt: '2026-12-30T13:51:46Z',
+  updatedAt: '2027-01-01T04:45:00Z',
   publishedAt: '2026-12-30T13:51:46Z',
   reviewedAt: '2026-12-30T13:49:14Z',
-  reviewedBy: 'fjgjavier@gmail.com',
-  readingTimeMinutes: 9,
+  reviewedBy: 'Editor FG Perspectiva',
+  readingTimeMinutes: 12,
   tags: [
     'organización editorial',
     'blogging',
@@ -35,7 +35,7 @@ const article: BlogArticle = {
   featured: false,
   coverImage: {
     url: '/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
-    alt: 'Fichero editorial artesanal de madera de nogal con fichas crema y separadores en verde bosque, salvia y latón junto a pequeños bloques ordenados sobre mesa de lino, representando la organización editorial de un blog temático',
+    alt: 'Fichero de nogal con fichas crema y separadores verdes y de latón sobre mesa de lino, junto a tres montones de notas.',
     width: 1376,
     height: 768,
     caption: 'Taxonomía, separadores y archivo ordenado: base operativa de un blog temático orientado a SEO.',
@@ -43,30 +43,30 @@ const article: BlogArticle = {
   relatedArticleSlugs: ['estrategia-de-contenidos-para-un-blog-desde-cero'],
   aiAssisted: true,
   seo: {
-    title: 'Organización editorial de un blog temático | FG Perspectiva',
+    title: 'Organización editorial de un blog SEO | FG Perspectiva',
     description:
-      'Aprende a organizar un blog temático orientado a SEO: clústeres, categorías y etiquetas, URLs limpias, enlazado interno y actualización del archivo.',
+      'Guía práctica para organizar un blog temático SEO: clústeres, categorías frente a etiquetas, URLs limpias, enlazado interno y mantenimiento del archivo.',
     ogImage:
       'https://fgperspectiva.vercel.app/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
     ogImageAlt:
-      'Fichero editorial de nogal con fichas crema y separadores en verde bosque, salvia y latón representando la organización de un blog temático',
+      'Fichero de nogal con fichas crema y separadores verdes y de latón sobre mesa de lino, junto a tres montones de notas.',
     twitterImage:
       'https://fgperspectiva.vercel.app/images/blog/piloto-organizacion-editorial-de-un-blog-tematico.jpg',
     twitterImageAlt:
-      'Fichero editorial de nogal con fichas crema y separadores en verde bosque, salvia y latón representando la organización de un blog temático',
+      'Fichero de nogal con fichas crema y separadores verdes y de latón sobre mesa de lino, junto a tres montones de notas.',
   },
   content: [
     {
       type: 'paragraph',
-      text: 'En los primeros meses de un blog casi todo el esfuerzo se concentra en publicar con regularidad. El problema aparece cuando el archivo cruza la barrera de la primera veintena de artículos: empiezan a convivir textos parecidos que compiten entre sí, categorías demasiado amplias, etiquetas duplicadas en singular y plural, y guías antiguas que dejan de enlazar a las piezas nuevas.',
+      text: 'En los primeros meses de un blog casi todo el esfuerzo se concentra en publicar con regularidad. El desorden suele aparecer al superar la primera veintena de artículos: conviven textos parecidos que compiten entre sí, categorías demasiado amplias, etiquetas duplicadas y guías antiguas que dejan de enlazar a las piezas nuevas.',
     },
     {
       type: 'paragraph',
-      text: 'Mientras la estrategia inicial define qué temas merece la pena cubrir y la arquitectura básica de un proyecto digital sostenible ordena las capas generales del sitio, la organización editorial se ocupa específicamente del blog como sistema vivo: cómo se clasifican las entradas, cómo se relacionan mediante enlaces internos y qué criterios mantienen legible y útil el archivo tanto para el lector como para los buscadores.',
+      text: 'La estrategia inicial define qué temas merece la pena cubrir y la arquitectura básica de un proyecto digital sostenible ordena las capas generales del sitio. La organización editorial se ocupa del blog como sistema vivo: cómo se clasifican las entradas, cómo se conectan mediante enlaces internos y qué reglas mantienen legible y útil el archivo para lectores y buscadores.',
       segments: [
         {
           type: 'text',
-          text: 'Mientras la estrategia inicial define qué temas merece la pena cubrir y la ',
+          text: 'La estrategia inicial define qué temas merece la pena cubrir y la ',
         },
         {
           type: 'link',
@@ -77,7 +77,7 @@ const article: BlogArticle = {
         },
         {
           type: 'text',
-          text: ' ordena las capas generales del sitio, la organización editorial se ocupa específicamente del blog como sistema vivo: cómo se clasifican las entradas, cómo se relacionan mediante enlaces internos y qué criterios mantienen legible y útil el archivo tanto para el lector como para los buscadores.',
+          text: ' ordena las capas generales del sitio. La organización editorial se ocupa del blog como sistema vivo: cómo se clasifican las entradas, cómo se conectan mediante enlaces internos y qué reglas mantienen legible y útil el archivo para lectores y buscadores.',
         },
       ],
     },
@@ -89,7 +89,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Organizar un blog no consiste en acumular plugins de SEO ni en diseñar menús complicados. Consiste en establecer reglas claras para responder cuatro preguntas cada vez que entra o se revisa un artículo: a qué bloque temático pertenece, qué intención concreta resuelve sin duplicar otra entrada, desde qué páginas debe descubrirse y qué ocurre con él cuando su contenido envejece.',
+      text: 'Organizar un blog no consiste en acumular complementos técnicos ni en diseñar menús complejos. Consiste en aplicar cuatro preguntas claras cada vez que entra o se revisa un artículo: a qué bloque pertenece, qué intención resuelve sin duplicar otra entrada, desde qué páginas debe descubrirse y qué ocurre cuando su contenido envejece.',
     },
     {
       type: 'quote',
@@ -98,7 +98,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Un archivo ordenado reduce la fricción de lectura, evita publicar dos veces la misma respuesta con distinto titular y facilita que el conocimiento acumulado se convierta en una biblioteca consultable. Desde la perspectiva de posicionamiento, esa claridad también ayuda a que cada URL represente una intención reconocible y bien enlazada dentro del conjunto.',
+      text: 'Un archivo ordenado reduce la fricción de lectura y evita responder dos veces a la misma consulta con distinto titular. Así el conocimiento acumulado pasa de ser un listado cronológico a convertirse en una biblioteca consultable. Cada URL representa entonces una intención clara y bien conectada dentro del conjunto.',
     },
     {
       type: 'heading',
@@ -108,20 +108,44 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Tratar todas las entradas con el mismo peso convierte el blog en una sucesión cronológica donde lo más valioso se hunde en cuanto se publican artículos nuevos. El modelo de clústeres temáticos resuelve esa pérdida de visibilidad agrupando los contenidos alrededor de una pregunta central y varias preguntas específicas.',
+      text: 'Tratar todas las entradas con el mismo peso convierte el blog en un flujo cronológico donde lo más valioso se hunde al publicar novedades. El modelo de clústeres evita esa pérdida agrupando los contenidos alrededor de una pregunta central y varias preguntas específicas.',
     },
     {
       type: 'list',
       style: 'unordered',
       items: [
-        'Artículos pilar: guías troncales que abordan un tema amplio con visión de conjunto y enlazan de forma ordenada hacia los desarrollos específicos.',
-        'Guías de desarrollo: piezas complementarias que profundizan en una parte concreta del pilar —un proceso, una taxonomía, un criterio técnico o una práctica operativa— sin repetir su introducción ni competir por la misma intención.',
-        'Piezas de apoyo o respuesta puntual: artículos acotados a dudas concretas, comparaciones razonadas o procedimientos específicos que refuerzan el conjunto y devuelven contexto hacia su guía principal.',
+        'Artículos pilar: guías troncales que tratan un tema amplio con visión de conjunto y enlazan de forma ordenada hacia los desarrollos específicos.',
+        'Guías de desarrollo: piezas complementarias que profundizan en una parte concreta del pilar —un proceso, una taxonomía o una práctica operativa— sin repetir su introducción ni competir por la misma intención.',
+        'Piezas de apoyo: artículos acotados a dudas concretas, comparaciones razonadas o procedimientos breves que refuerzan el conjunto y devuelven contexto hacia su guía principal.',
       ],
     },
     {
       type: 'paragraph',
-      text: 'La regla práctica para evitar exceso de niveles es sencilla: no abras un clúster nuevo mientras no tengas capacidad real de respaldarlo con varias piezas distintas y complementarias. Un tema tratado una sola vez encaja mejor dentro de una categoría existente como artículo puntual hasta comprobar si justifica más profundidad.',
+      text: 'Una regla útil para evitar jerarquías artificiales es no abrir un clúster nuevo sin capacidad real de sostenerlo con varias piezas distintas. Un tema tratado una sola vez encaja mejor dentro de una categoría existente como entrada puntual hasta confirmar si justifica más profundidad.',
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'ejemplo-practico-cluster-editorial',
+      text: 'Ejemplo práctico de clúster editorial',
+    },
+    {
+      type: 'paragraph',
+      text: 'A modo de ejemplo genérico —ajeno al catálogo real de FG Perspectiva—, imaginemos un blog dedicado a la gestión del conocimiento personal que quiere estructurar un clúster sobre toma de notas:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Contenido pilar: «Cómo organizar un sistema personal de notas digitales». Ofrece el mapa completo de captura, clasificación, consulta y revisión sin entrar en cada detalle técnico.',
+        'Contenido complementario 1: «Carpetas o etiquetas en un archivo de notas: cómo elegir según tu uso». Profundiza únicamente en el criterio de clasificación.',
+        'Contenido complementario 2: «Cómo realizar una revisión semanal de notas pendientes». Detalla un procedimiento práctico de limpieza y priorización.',
+        'Contenido complementario 3: «Cómo archivar proyectos terminados sin perder referencias útiles». Resuelve qué conservar, cómo nombrarlo y cómo recuperarlo más adelante.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'La lógica de enlazado es sencilla y bidireccional: el pilar enlaza hacia cada pieza complementaria en el apartado donde resume esa tarea. A su vez, cada guía complementaria devuelve un enlace contextual hacia el pilar y, solo cuando ayuda a completar el recorrido del lector, conecta con una guía hermana.',
     },
     {
       type: 'heading',
@@ -131,7 +155,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La taxonomía editorial suele deteriorarse por dos excesos opuestos: crear demasiadas categorías casi vacías o multiplicar etiquetas sin criterio hasta que cada entrada tiene su propia etiqueta irrepetible. Separar la función de cada elemento devuelve orden al sistema.',
+      text: 'La taxonomía editorial suele deteriorarse por dos excesos opuestos: crear demasiadas categorías casi vacías o multiplicar etiquetas sin criterio hasta que cada entrada tiene una propia. Separar la función de cada elemento devuelve orden al sistema.',
     },
     {
       type: 'heading',
@@ -141,17 +165,44 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Las categorías representan las grandes áreas estables del blog y actúan como índice principal de lectura. Conviene que sean pocas, mutuamente excluyentes y reconocibles por su nombre sin necesidad de explicaciones adicionales. En la práctica, cada artículo debería pertenecer a una única categoría principal para no diluir el árbol temático ni generar listados repetidos.',
+      text: 'Las categorías representan las grandes áreas estables del blog y actúan como índice principal de lectura. Conviene que sean pocas, mutuamente excluyentes y reconocibles por su nombre. En la práctica, asignar cada entrada a una única categoría principal evita diluir el árbol temático y repetir listados.',
     },
     {
       type: 'heading',
       level: 3,
       id: 'funcion-de-etiquetas',
-      text: 'Etiquetas: precisión transversal con límite estricto',
+      text: 'Etiquetas: precisión transversal y criterio de noindex',
     },
     {
       type: 'paragraph',
-      text: 'Las etiquetas sirven para conectar transversalmente conceptos que aparecen en distintas categorías —por ejemplo, «taxonomía editorial» o «enlazado interno»—. No deberían usarse como sinónimos de la categoría ni inventarse para un solo artículo. Si una plataforma genera páginas de archivo indexables por cada etiqueta, conviene revisar cuáles aportan navegación real y cuáles solo crean listados delgados o casi vacíos.',
+      text: 'Las etiquetas conectan conceptos transversales presentes en distintas categorías, como «taxonomía editorial» o «enlazado interno». No deben funcionar como sinónimos de la categoría ni crearse para un único artículo.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Cuando un gestor de contenidos genera páginas públicas de archivo para cada etiqueta, es habitual que muchas queden con una sola entrada o con contenido casi idéntico a la categoría. En esos casos concretos puede tener sentido aplicar la directiva noindex a las páginas de archivo o etiquetas de escaso valor, o directamente no publicar URLs independientes para ellas. No se trata de ocultar contenido útil, sino de evitar que el buscador dedique atención a listados pobres que no responden a una búsqueda real.',
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'diferencias-categorias-etiquetas-clusteres',
+      text: 'Diferencias prácticas entre categorías, etiquetas y clústeres',
+    },
+    {
+      type: 'paragraph',
+      text: 'Aunque suelen confundirse, estos tres mecanismos cumplen papeles complementarios dentro de un blog temático:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Categorías — Función: dividir el blog en grandes temas estables y fáciles de navegar desde el menú o el índice principal. Relación: enmarcan a los artículos y suelen alojar uno o varios clústeres. Error a evitar: abrir una categoría nueva cada vez que aparece un subtema o asignar la misma entrada a varias categorías por costumbre.',
+        'Etiquetas — Función: agrupar matices o conceptos transversales que cruzan varias categorías sin alterar la jerarquía principal. Relación: complementan el descubrimiento interno dentro de una biblioteca amplia. Error a evitar: duplicar nombres de categoría, crear variantes en singular y plural o indexar páginas de etiqueta vacías o con un solo artículo.',
+        'Clústeres temáticos — Función: organizar contenidos alrededor de una intención de búsqueda principal (pilar) y sus subtemas relacionados mediante enlaces internos. Relación: pueden vivir dentro de una categoría o apoyarse en ella para dar profundidad temática real. Error a evitar: redactar varias piezas parecidas sin diferenciar su enfoque ni enlazarlas entre sí de forma coherente.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'En conjunto, la categoría responde a en qué área del blog está el lector; el clúster ordena qué recorrido de lectura necesita para comprender un tema; y la etiqueta señala atributos concretos compartidos entre piezas distintas.',
     },
     {
       type: 'heading',
@@ -161,11 +212,11 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Una URL editorial clara es breve, descriptiva, estable y consistente en su formato: minúsculas, guiones para separar palabras y ausencia de fechas innecesarias cuando el tema es atemporal. Además, conviene cuidar las señales técnicas cuando existen rutas parecidas o duplicadas.',
+      text: 'Una URL editorial clara es breve, descriptiva y estable. Conviene usar minúsculas, guiones para separar palabras y evitar fechas innecesarias en temas atemporales.',
     },
     {
       type: 'paragraph',
-      text: 'En su documentación sobre consolidación de URLs duplicadas, Google Search Central explica que la canonicalización permite indicar qué versión debe considerarse principal mediante etiquetas rel="canonical" (incluidas las autorreferenciales), redirecciones permanentes 301 cuando se retira o unifica una dirección, y un sitemap que liste únicamente URLs canónicas. Mantener coherencia entre estas señales evita contradicciones que fragmenten la lectura del sitio.',
+      text: 'En su documentación sobre consolidación de URLs duplicadas, Google Search Central explica que la canonicalización señala qué versión debe considerarse principal. Para lograrlo se combinan etiquetas rel="canonical" (incluidas las autorreferenciales), redirecciones permanentes 301 cuando se retira o unifica una dirección, y un sitemap que liste solo URLs canónicas. La coherencia entre estas señales evita contradicciones al rastrear el sitio.',
     },
     {
       type: 'heading',
@@ -175,19 +226,19 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La canibalización editorial ocurre cuando dos o más entradas del mismo blog responden prácticamente a la misma intención de búsqueda con argumentos equivalentes. No siempre implica un texto copiado: basta con dos guías introductorias redactadas en momentos distintos con títulos parecidos. Antes de aprobar un tema nuevo, conviene contrastar su ángulo con el catálogo publicado para decidir si procede crear una pieza independiente, ampliar una existente o dividir un tema demasiado amplio.',
+      text: 'La canibalización editorial aparece cuando dos o más entradas responden prácticamente a la misma intención con argumentos equivalentes. No exige texto copiado: bastan dos guías introductorias publicadas en fechas distintas con títulos parecidos. Antes de aprobar un tema nuevo, conviene contrastar su ángulo con el archivo existente para decidir si procede crear una pieza nueva, ampliar una publicada o dividir un tema demasiado amplio.',
     },
     {
       type: 'paragraph',
-      text: 'Una vez diferenciada la función de cada artículo, el enlazado interno actúa como el tejido que une el archivo. La guía oficial de Google Search Central sobre prácticas recomendadas de enlaces subraya tres principios esenciales: utilizar enlaces HTML estándar rastreables con atributo href, redactar textos de anclaje concisos y descriptivos (evitando fórmulas genéricas como «haz clic aquí» o «leer más» y evitando la sobreoptimización de palabras clave), y conectar las páginas relevantes de manera contextual para no dejar contenidos huérfanos.',
+      text: 'Una vez definida la función de cada artículo, el enlazado interno une el archivo. La guía de Google Search Central sobre prácticas recomendadas de enlaces destaca tres principios básicos. Primero, emplear enlaces HTML estándar rastreables con atributo href. Segundo, redactar textos de anclaje concisos y descriptivos, evitando fórmulas genéricas como «haz clic aquí» o la repetición forzada de palabras clave. Tercero, conectar páginas relevantes de forma contextual para evitar contenidos huérfanos.',
     },
     {
       type: 'paragraph',
-      text: 'En un blog temático, aplicar esos principios con sobriedad significa enlazar solo cuando el destino amplía o contextualiza de verdad la frase que está leyendo la persona. Por ejemplo, vincular la higiene editorial con un enfoque de marketing digital orientado a audiencias ayuda a entender por qué un blog organizado no persigue visitas aisladas, sino lectores recurrentes que encuentran fácilmente el siguiente paso lógico.',
+      text: 'Aplicar esos principios con sobriedad significa enlazar solo cuando el destino amplía de verdad la idea que se está leyendo. Por ejemplo, vincular la higiene editorial con un enfoque de marketing digital orientado a audiencias muestra por qué un blog organizado busca lectores recurrentes que encuentran el siguiente paso lógico, no visitas aisladas.',
       segments: [
         {
           type: 'text',
-          text: 'En un blog temático, aplicar esos principios con sobriedad significa enlazar solo cuando el destino amplía o contextualiza de verdad la frase que está leyendo la persona. Por ejemplo, vincular la higiene editorial con un enfoque de ',
+          text: 'Aplicar esos principios con sobriedad significa enlazar solo cuando el destino amplía de verdad la idea que se está leyendo. Por ejemplo, vincular la higiene editorial con un enfoque de ',
         },
         {
           type: 'link',
@@ -198,14 +249,14 @@ const article: BlogArticle = {
         },
         {
           type: 'text',
-          text: ' ayuda a entender por qué un blog organizado no persigue visitas aisladas, sino lectores recurrentes que encuentran fácilmente el siguiente paso lógico.',
+          text: ' muestra por qué un blog organizado busca lectores recurrentes que encuentran el siguiente paso lógico, no visitas aisladas.',
         },
       ],
     },
     {
       type: 'callout',
       title: 'Regla de disciplina en el enlazado',
-      text: 'Es preferible incorporar entre dos y cuatro destinos editoriales bien justificados que saturar cada párrafo de enlaces repetidos. Además, evitar duplicar exactamente la misma URL entre el cuerpo del texto y el bloque de artículos relacionados mejora la claridad y aprovecha mejor cada espacio de recomendación.',
+      text: 'Es preferible incorporar entre dos y cuatro destinos editoriales bien justificados que saturar cada párrafo de enlaces repetidos. Evitar duplicar exactamente la misma URL entre el cuerpo del texto y el bloque de artículos relacionados mejora la claridad y aprovecha mejor cada recomendación.',
     },
     {
       type: 'heading',
@@ -215,25 +266,74 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Un blog sostenible no se mide únicamente por cuántas piezas publica, sino por la calidad global que mantiene con el paso del tiempo. La documentación de Google Search Central sobre creación de contenido útil, fiable y pensado para las personas insiste en priorizar el esfuerzo editorial genuino, la profundidad, la originalidad y la transparencia de autoría frente a la producción masiva pensada solo para captar clics.',
+      text: 'Un blog sostenible no se mide solo por cuántas piezas publica, sino por la calidad global que conserva con el tiempo. La documentación de Google Search Central sobre contenido útil y fiable insiste en priorizar el rigor editorial, la profundidad, la originalidad y la autoría transparente frente a la producción masiva pensada únicamente para captar clics.',
     },
     {
       type: 'paragraph',
-      text: 'Para sostener ese estándar en la práctica, resulta útil gobernar cada entrada mediante cuatro estados claros y una decisión periódica de mantenimiento:',
+      text: 'Para sostener ese estándar resulta útil gobernar cada entrada mediante cuatro estados claros:',
     },
     {
       type: 'list',
       style: 'ordered',
       items: [
         'Borrador (draft): pieza en investigación o redacción, estrictamente fuera del sitemap, de las categorías públicas y del enlazado interno.',
-        'En revisión (in_review): texto, metadatos, enlaces e imagen preparados para control editorial y técnico antes de autorizar su salida.',
+        'En revisión (in_review): texto, metadatos, enlaces e imagen preparados para control editorial y técnico antes de autorizar su publicación.',
         'Publicado (published): contenido aprobado con fecha ISO válida, autoría clara y URL canónica accesible en el índice del blog.',
-        'Archivado (archived): pieza retirada o superada cuyo contenido ya no aporta valor independiente; si existe un reemplazo equivalente, se consolida mediante redirección 301 en lugar de dejarla abandonada.',
+        'Archivado (archived): pieza retirada o superada que ya no aporta valor independiente dentro del catálogo activo.',
+      ],
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'decidir-que-hacer-con-un-articulo-existente',
+      text: 'Cómo decidir qué hacer con un artículo existente',
+    },
+    {
+      type: 'paragraph',
+      text: 'Al revisar entradas ya publicadas conviene evitar dos extremos: reescribir todo por inercia o borrar URLs sin análisis. Según el estado real del texto y la vigencia de su intención, la decisión suele encajar en una de estas cinco opciones:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Mantener: la intención sigue vigente, el enfoque es claro, los enlaces funcionan y la información no ha quedado obsoleta. No requiere cambios artificiales ni alterar su fecha de actualización.',
+        'Actualizar: el tema y la estructura siguen siendo válidos, pero conviene corregir datos desfasados, referencias, capturas, ejemplos o criterios que hayan evolucionado.',
+        'Ampliar: el artículo responde bien a una parte del problema, pero deja huecos evidentes frente a lo que el lector necesita para completar la tarea. Conviene sumar apartados prácticos sin añadir relleno.',
+        'Fusionar: dos o más artículos resuelven la misma intención de búsqueda con argumentos equivalentes y se reparten relevancia o enlaces. Se consolida el contenido útil en la URL más sólida y clara.',
+        'Retirar o redirigir: la pieza ha perdido vigencia o no tiene sentido editorial independiente. Si existe un reemplazo equivalente y útil para el lector, se evalúa una redirección 301 hacia esa página; si no lo hay, puede retirarse de forma limpia.',
       ],
     },
     {
       type: 'paragraph',
-      text: 'Cuando un artículo publicado empieza a quedar desfasado, no hace falta reescribirlo por rutina ni borrarlo a la ligera. Conviene elegir entre tres acciones: actualizarlo si la intención sigue vigente pero han cambiado datos o prácticas; fusionarlo con una pieza más completa si duplica otra intención; o mantenerlo intacto si sigue respondiendo con rigor a una pregunta estable.',
+      text: 'Una redirección 301 es una decisión técnica que debe estar justificada por equivalencia real de contenido, revisión de enlaces internos y externos y análisis de tráfico o visibilidad previa. No debe aplicarse de forma automática solo porque dos artículos compartan palabras o tengan un parentesco temático superficial.',
+    },
+    {
+      type: 'heading',
+      level: 2,
+      id: 'mantenimiento-periodico-checklist',
+      text: 'Mantenimiento periódico: lista de comprobación del archivo',
+    },
+    {
+      type: 'paragraph',
+      text: 'Una revisión sistemática evita que los pequeños desajustes se acumulen con el paso de los meses. La siguiente lista de comprobación sirve como guía práctica para auditar un blog en marcha:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Coherencia de categorías: comprobar que cada entrada está en la categoría adecuada y que ninguna área queda vacía o excesivamente dispersa.',
+        'Utilidad de las etiquetas: depurar duplicados, variantes innecesarias o etiquetas creadas para un solo artículo que no facilitan la navegación.',
+        'Solapamientos temáticos: revisar títulos y enfoques recientes para detectar posibles canibalizaciones o duplicidad de intención.',
+        'Enlaces internos: confirmar que las piezas importantes reciben enlaces contextuales pertinentes y no quedan aisladas en el archivo.',
+        'Enlaces rotos: detectar y corregir referencias internas o externas que devuelvan error o apunten a rutas obsoletas.',
+        'Actualización de contenidos: identificar guías cuyos ejemplos, referencias o recomendaciones hayan quedado desfasados y registrar cambios de fecha solo cuando la revisión sea sustancial.',
+        'Consistencia de URLs: verificar que no existen variantes inesperadas (barra final, mayúsculas o redirecciones en cadena) ni discrepancias con la etiqueta canonical.',
+        'Estado de indexabilidad de las páginas existentes: comprobar qué URLs públicas reales deben indexarse y cuáles, como listados finos, paginaciones o archivos de etiquetas de escaso valor cuando la plataforma los cree, conviene mantener en noindex.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Al revisar la accesibilidad del archivo suele utilizarse la profundidad de clics como referencia práctica: procurar que las guías principales queden razonablemente cerca de la portada o de su categoría mejora la navegación humana y el descubrimiento interno. Conviene tener claro, sin embargo, que el número de clics es un criterio de arquitectura y usabilidad, no una regla oficial de Google ni una garantía de indexación.',
     },
     {
       type: 'heading',
@@ -243,14 +343,15 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Imaginemos un escenario puramente ilustrativo —no correspondiente a un caso real medido—: un blog de productividad independiente que ha publicado treinta y seis artículos durante un año sin mapa editorial previo.',
+      text: 'Imaginemos un escenario puramente ilustrativo —no correspondiente a un caso real medido—: un blog independiente de productividad que ha publicado treinta y seis artículos durante un año sin mapa editorial previo.',
     },
     {
       type: 'list',
       style: 'unordered',
       items: [
-        'Situación inicial: diez categorías creadas sobre la marcha (algunas con solo dos entradas), cuarenta etiquetas casi sin reutilizar, tres artículos introductorios distintos sobre gestión del tiempo y varias guías sin ningún enlace entrante desde el resto del sitio.',
-        'Reordenación gradual: se agrupan las diez categorías en cuatro bloques temáticos estables, se depuran las etiquetas que no conectan al menos varias piezas, se fusionan los tres textos solapados en una única guía pilar conservando su URL más clara con redirecciones 301 desde las otras dos, y se añaden enlaces contextuales puntuales para eliminar páginas huérfanas. Sin publicar ni una sola entrada adicional, el archivo se vuelve más fácil de recorrer, mantener y ampliar.',
+        'Situación inicial: diez categorías creadas sobre la marcha (algunas con solo dos entradas), cuarenta etiquetas casi sin reutilizar, tres artículos introductorios distintos sobre gestión del tiempo y varias guías sin enlaces entrantes desde el resto del sitio.',
+        'Acciones de reordenación: se agrupan las diez categorías en cuatro bloques estables y se depuran las etiquetas sin recorrido real. Después se fusionan los tres textos equivalentes en una única guía pilar, manteniendo la URL más clara y aplicando redirecciones 301 justificadas desde las dos retiradas. Por último, se añaden enlaces contextuales donde existía una relación natural para eliminar páginas huérfanas.',
+        'Resultado editorial: sin publicar una sola entrada nueva, el archivo resulta más fácil de recorrer, mantener y ampliar con criterio.',
       ],
     },
     {
@@ -267,7 +368,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'En la mayoría de los blogs temáticos sí. Asignar una única categoría principal obliga a definir con precisión el enfoque de cada entrada y evita que varios índices muestren exactamente las mismas combinaciones de artículos. Cuando un contenido toca un concepto secundario, las etiquetas controladas o los enlaces internos resuelven mejor esa relación transversal.',
+      text: 'Sí, en la mayoría de los blogs temáticos resulta preferible. Asignar una única categoría principal obliga a definir con precisión el enfoque de cada entrada y evita índices repetidos. Si un artículo toca un tema secundario, las etiquetas controladas o los enlaces internos resuelven mejor esa conexión transversal.',
     },
     {
       type: 'heading',
@@ -277,7 +378,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Conviene fusionarlos cuando ambos responden a la misma intención de búsqueda, comparten la mayor parte de sus apartados y ninguno aporta un enfoque claramente distinto. Si uno resuelve un nivel introductorio y otro desarrolla una fase operativa diferente, es preferible diferenciarlos con claridad y conectarlos entre sí.',
+      text: 'Conviene fusionarlos cuando responden a la misma intención de búsqueda, comparten la mayoría de sus apartados y ninguno aporta un enfoque distinto. Si uno resuelve un nivel introductorio y otro desarrolla una fase operativa diferente, es mejor diferenciarlos con claridad y conectarlos entre sí.',
     },
     {
       type: 'heading',
@@ -287,7 +388,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Para un blog independiente que publica entre dos y cuatro artículos al mes, una revisión trimestral suele bastar para comprobar enlaces internos, detectar solapamientos recientes y priorizar qué guías requieren actualización. En proyectos con mayor volumen editorial, ese control conviene integrarlo en el propio flujo previo a cada nueva publicación.',
+      text: 'En un blog independiente que publica entre dos y cuatro artículos al mes, una revisión trimestral suele bastar para comprobar enlaces, detectar solapamientos recientes y priorizar actualizaciones. Con mayor volumen editorial, conviene integrar ese control antes de publicar cada nueva entrada.',
     },
     {
       type: 'heading',
@@ -312,11 +413,11 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La ventaja real de un blog temático bien organizado no se aprecia en el primer artículo, sino en el vigésimo o el quincuagésimo. Cuando las categorías están acotadas, las etiquetas cumplen un papel preciso, las URLs permanecen limpias y los enlaces responden a relaciones auténticas, cada nueva publicación suma claridad en lugar de ruido.',
+      text: 'La ventaja real de un blog temático bien organizado no se percibe en el primer artículo, sino al llegar al vigésimo o al quincuagésimo. Cuando las categorías están acotadas, las etiquetas cumplen un papel claro, las URLs se mantienen estables y los enlaces responden a relaciones genuinas, cada publicación suma claridad en lugar de ruido.',
     },
     {
       type: 'paragraph',
-      text: 'Cuidar el orden editorial y el mantenimiento del archivo no es trabajo administrativo secundario: es la condición que transforma un conjunto de entradas sueltas en un activo de conocimiento útil, duradero y fácil de recorrer.',
+      text: 'Cuidar el orden editorial y el mantenimiento del archivo no es una tarea secundaria. Es la condición que transforma un conjunto de entradas sueltas en un activo de conocimiento útil, duradero y fácil de recorrer.',
     },
   ],
 };

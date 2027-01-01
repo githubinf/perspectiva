@@ -23,7 +23,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-31T12:34:05Z',
   publishedAt: '2026-12-31T12:34:05Z',
   reviewedAt: '2026-12-31T12:30:55Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 9,
   tags: [
     'hábitos de enfoque',

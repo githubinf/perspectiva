@@ -23,7 +23,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-31T12:07:40Z',
   publishedAt: '2026-12-31T12:07:40Z',
   reviewedAt: '2026-12-31T12:06:02Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 9,
   tags: [
     'monetización digital',

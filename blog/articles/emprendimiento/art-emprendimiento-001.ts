@@ -22,7 +22,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-30T12:18:02.887Z',
   publishedAt: '2026-12-30T12:18:02.887Z',
   reviewedAt: '2026-12-30T12:16:00.034Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 9,
   tags: [
     'mentalidad emprendedora',
@@ -47,7 +47,7 @@ const article: BlogArticle = {
   ],
   aiAssisted: true,
   seo: {
-    title: 'Mentalidad emprendedora sin fórmulas de éxito | FG Perspectiva',
+    title: 'Mentalidad emprendedora sin fórmulas | FG Perspectiva',
     description:
       'Descubre qué sostiene una mentalidad emprendedora realista, por qué fallan las recetas universales y cómo cultivar criterio y hábitos sostenibles.',
     ogImage:

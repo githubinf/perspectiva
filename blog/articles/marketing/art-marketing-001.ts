@@ -47,7 +47,7 @@ const article: BlogArticle = {
   seo: {
     title: 'Qué es el marketing digital y cómo funciona | FG Perspectiva',
     description:
-      'Comprende qué es el marketing digital, sus cuatro funciones clave, la diferencia entre medios propios, ganados y pagados, y cómo aplicarlo en un proyecto online.',
+      'Comprende qué es el marketing digital, sus cuatro funciones clave, la diferencia entre medios propios, ganados y pagados, y cómo empezar en tu proyecto.',
     ogImage:
       'https://fgperspectiva.vercel.app/images/blog/que-es-el-marketing-digital.jpg',
     ogImageAlt:

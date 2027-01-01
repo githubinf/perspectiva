@@ -64,6 +64,8 @@ export const BLOG_ARTICLE_SOURCE_FILES: Readonly<Record<string, string>> = {
   'art-contenidos-001': 'blog/articles/contenidos/art-contenidos-001.ts',
   'art-marketing-001': 'blog/articles/marketing/art-marketing-001.ts',
   'art-monetizacion-001': 'blog/articles/monetizacion/art-monetizacion-001.ts',
+  'art-ia-001': 'blog/articles/ia/art-ia-001.ts',
+  'art-emprendimiento-001': 'blog/articles/emprendimiento/art-emprendimiento-001.ts',
 };
 
 export const TAXONOMY_SUPPLEMENT: Readonly<Record<string, TaxonomySupplementEntry>> = {

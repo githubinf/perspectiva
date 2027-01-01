@@ -23,7 +23,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-31T12:19:02Z',
   publishedAt: '2026-12-31T12:19:02Z',
   reviewedAt: '2026-12-31T12:17:35Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 9,
   tags: [
     'revisión humana',

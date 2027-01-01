@@ -42,7 +42,7 @@ const article: BlogArticle = {
   relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
   aiAssisted: true,
   seo: {
-    title: 'Estrategia de contenidos para un blog desde cero | FG Perspectiva',
+    title: 'Estrategia de contenidos para un blog | FG Perspectiva',
     description:
       'Aprende a crear una estrategia de contenidos para un blog desde cero: pilares temáticos, intención de búsqueda, calendario realista y control de calidad.',
     ogImage:

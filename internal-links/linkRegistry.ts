@@ -1,7 +1,19 @@
 import { FEATURED_BOOKS, HTML_SITEMAP_PATH, LEGAL_PATHS, NAV_ITEMS } from '../constants.tsx';
 import { BLOG_CATEGORIES } from '../blog/categories.ts';
 import { BLOG_ARTICLE_INDEX } from '../blog/articles/index.ts';
-import { isArticlePublished } from '../blog/types.ts';
+import { isArticlePublished, type BlogArticle } from '../blog/types.ts';
+import pilotEstrategia001 from '../blog/articles/pilots/pilot-estrategia-001.ts';
+import pilotContenidos001 from '../blog/articles/pilots/pilot-contenidos-001.ts';
+import pilotMarketing001 from '../blog/articles/pilots/pilot-marketing-001.ts';
+import pilotMonetizacion001 from '../blog/articles/pilots/pilot-monetizacion-001.ts';
+import pilotIa001 from '../blog/articles/pilots/pilot-ia-001.ts';
+import pilotEmprendimiento001 from '../blog/articles/pilots/pilot-emprendimiento-001.ts';
+import artEstrategia001 from '../blog/articles/estrategia/art-estrategia-001.ts';
+import artContenidos001 from '../blog/articles/contenidos/art-contenidos-001.ts';
+import artMarketing001 from '../blog/articles/marketing/art-marketing-001.ts';
+import artMonetizacion001 from '../blog/articles/monetizacion/art-monetizacion-001.ts';
+import artIa001 from '../blog/articles/ia/art-ia-001.ts';
+import artEmprendimiento001 from '../blog/articles/emprendimiento/art-emprendimiento-001.ts';
 import {
   buildSiteInventory,
   getInventoryNodeByPath,
@@ -20,7 +32,39 @@ import {
   type SiteInventoryResult,
 } from './types.ts';
 
-const REGISTRY_DATE = '2026-12-29';
+const REGISTRY_DATE = '2026-12-31';
+
+const REGISTERED_ARTICLE_MODULES_BY_ID: Readonly<Record<string, BlogArticle>> = {
+  [pilotEstrategia001.id]: pilotEstrategia001,
+  [pilotContenidos001.id]: pilotContenidos001,
+  [pilotMarketing001.id]: pilotMarketing001,
+  [pilotMonetizacion001.id]: pilotMonetizacion001,
+  [pilotIa001.id]: pilotIa001,
+  [pilotEmprendimiento001.id]: pilotEmprendimiento001,
+  [artEstrategia001.id]: artEstrategia001,
+  [artContenidos001.id]: artContenidos001,
+  [artMarketing001.id]: artMarketing001,
+  [artMonetizacion001.id]: artMonetizacion001,
+  [artIa001.id]: artIa001,
+  [artEmprendimiento001.id]: artEmprendimiento001,
+};
+
+const COMMERCIAL_BRIDGE_TARGET_TYPES = new Set([
+  'book',
+  'commercial_hub',
+  'library',
+  'systems',
+]);
+
+const RELATED_ARTICLES_BLOCK_LIMIT = 3;
+
+function normalizeTagForFallback(tag: string): string {
+  return tag
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
 
 /**
  * Relaciones editoriales propuestas (pendientes de revisión/aprobación humana).
@@ -145,9 +189,12 @@ function buildGlobalNavEntries(inventory: SiteInventoryResult): GlobalNavLinkEnt
  * - La navegación global compartida vive en `globalNav` (no se multiplica por 50 páginas).
  * - Cada relación en `edges` tiene ID determinista y clave única
  *   `(sourceId, targetId, relationType, placement)`.
- * - Los enlaces aún no declarables en datos (p. ej. `sibling_book` codificados en JSX
- *   o `editorial_contextual` aún sin soporte inline) no se inventan: quedan listados
- *   en `pendingDataSources`.
+ * - Los enlaces `sibling_book` (74 pares) se derivan de `FEATURED_BOOKS` con la
+ *   misma regla determinista que aplican las 23 vistas de libros (`filter !== self`, `slice(0, 4)`).
+ * - Los enlaces `editorial_related` de auto-relleno se derivan con la misma regla
+ *   determinista que `StaticFileBlogRepository.getRelatedPublishedArticles()` dentro del
+ *   presupuesto global de 4 destinos editoriales únicos (sin tocar `blogRepository.ts`).
+ * - Los enlaces `detected` del HTML prerenderizado (3D) y `proposed` permanecen separados.
  */
 export function buildLinkRegistry(
   inventory: SiteInventoryResult = buildSiteInventory()
@@ -182,8 +229,8 @@ export function buildLinkRegistry(
     });
 
     // 2. Ruta comercial -> libros activos (structural / card_grid)
-    for (const book of category.books || []) {
-      if (book.isAvailable === false) continue;
+    const activeBooks = (category.books || []).filter((b) => b.isAvailable !== false);
+    for (const book of activeBooks) {
       const bookNode = getInventoryNodeByPath(inventory, book.path);
       if (!bookNode) continue;
 
@@ -199,6 +246,29 @@ export function buildLinkRegistry(
         createdAt: REGISTRY_DATE,
         lastValidatedAt: null,
       });
+
+      // 2b. Libros hermanos de la misma ruta comercial (sibling_book / related_block, exento del cupo de 4)
+      const siblingBooks = activeBooks
+        .filter((candidate) => candidate.slug !== book.slug)
+        .slice(0, 4);
+
+      for (const sibling of siblingBooks) {
+        const siblingNode = getInventoryNodeByPath(inventory, sibling.path);
+        if (!siblingNode || siblingNode.id === bookNode.id) continue;
+
+        pushEdge({
+          id: `edge-sibling-${bookNode.id}-to-${siblingNode.id}`,
+          sourceId: bookNode.id,
+          targetId: siblingNode.id,
+          relationType: 'sibling_book',
+          placement: 'related_block',
+          anchorText: sibling.title,
+          status: 'declared',
+          editorialReason: `Relación determinista entre libros hermanos de la ruta comercial ${category.category} (derivada de FEATURED_BOOKS, slice(0, 4)).`,
+          createdAt: REGISTRY_DATE,
+          lastValidatedAt: null,
+        });
+      }
     }
   }
 
@@ -310,6 +380,115 @@ export function buildLinkRegistry(
         lastValidatedAt: null,
       });
     }
+    // 4e. Enlaces contextuales inline y puentes comerciales declarados en BlogContentBlock (Etapa 3F)
+    const fullArticle = REGISTERED_ARTICLE_MODULES_BY_ID[article.id];
+    const inlineTargetPaths = new Set<string>();
+    if (fullArticle && isArticlePublished(fullArticle)) {
+      const selfPath = normalizeInventoryPath(fullArticle.path);
+      for (const block of fullArticle.content) {
+        if (block.type !== 'paragraph' || !Array.isArray(block.segments)) continue;
+        for (const segment of block.segments) {
+          if (segment.type !== 'link') continue;
+          const normalizedTarget = normalizeInventoryPath(segment.targetPath);
+          if (
+            !normalizedTarget ||
+            normalizedTarget === selfPath ||
+            normalizedTarget === INTERNAL_LINKING_POLICY.authorInternalPath
+          ) {
+            continue;
+          }
+          inlineTargetPaths.add(normalizedTarget);
+          const targetNode = getInventoryNodeByPath(inventory, normalizedTarget);
+          if (!targetNode || targetNode.status !== 'published') continue;
+
+          const declaredSegmentRelation = segment.relationType ?? 'editorial_contextual';
+          const canonicalRelationType: InternalLinkRelationType =
+            declaredSegmentRelation === 'commercial_bridge' ||
+            COMMERCIAL_BRIDGE_TARGET_TYPES.has(targetNode.type)
+              ? 'commercial_bridge'
+              : 'editorial_contextual';
+
+          const relationNote =
+            declaredSegmentRelation !== canonicalRelationType
+              ? `El segmento en el artículo declara "${declaredSegmentRelation}"; se registra como "${canonicalRelationType}" por destino "${targetNode.type}" para coherencia con la clasificación canónica de 3D.`
+              : undefined;
+
+          pushEdge({
+            id: `edge-inline-${artNode.id}-${segment.id}`,
+            sourceId: artNode.id,
+            targetId: targetNode.id,
+            relationType: canonicalRelationType,
+            placement: 'body',
+            anchorText: segment.anchorText,
+            status: 'declared',
+            editorialReason:
+              canonicalRelationType === 'commercial_bridge'
+                ? 'Puente comercial editorial declarado en segmento inline del artículo (Etapa 3F).'
+                : 'Enlace contextual editorial declarado en segmento inline del artículo (Etapa 3F).',
+            createdAt: REGISTRY_DATE,
+            lastValidatedAt: null,
+            ...(relationNote ? { notes: relationNote } : {}),
+          });
+        }
+      }
+    }
+
+    // 4f. Auto-relleno determinista de editorial_related (paridad con StaticFileBlogRepository.getRelatedPublishedArticles)
+    const remainingBudget = Math.max(
+      0,
+      INTERNAL_LINKING_POLICY.maxEditorialDestinationsPerArticle - inlineTargetPaths.size
+    );
+    const effectiveRelatedLimit = Math.min(RELATED_ARTICLES_BLOCK_LIMIT, remainingBudget);
+    const selectedRelatedSlugs = new Set<string>();
+    for (const relSlug of article.relatedArticleSlugs) {
+      const targetArticle = publishedBySlug.get(relSlug);
+      if (!targetArticle || targetArticle.slug === article.slug) continue;
+      if (inlineTargetPaths.has(normalizeInventoryPath(targetArticle.path))) continue;
+      selectedRelatedSlugs.add(targetArticle.slug);
+      if (selectedRelatedSlugs.size >= effectiveRelatedLimit) break;
+    }
+
+    if (selectedRelatedSlugs.size < effectiveRelatedLimit) {
+      const currentTags = new Set(article.tags.map(normalizeTagForFallback));
+      const fallbackCandidates = [...publishedBySlug.values()]
+        .filter((candidate) => {
+          if (candidate.slug === article.slug) return false;
+          if (selectedRelatedSlugs.has(candidate.slug)) return false;
+          return !inlineTargetPaths.has(normalizeInventoryPath(candidate.path));
+        })
+        .map((candidate) => {
+          const sameCategory = candidate.categorySlug === article.categorySlug ? 10 : 0;
+          const sharedTags = candidate.tags.reduce(
+            (acc, tag) => acc + (currentTags.has(normalizeTagForFallback(tag)) ? 1 : 0),
+            0
+          );
+          return { article: candidate, score: sameCategory + sharedTags };
+        })
+        .filter((entry) => entry.score > 0)
+        .sort((a, b) => b.score - a.score);
+
+      for (const entry of fallbackCandidates) {
+        const targetNode = inventory.byId[entry.article.id];
+        if (!targetNode || targetNode.status !== 'published') continue;
+        selectedRelatedSlugs.add(entry.article.slug);
+
+        pushEdge({
+          id: `edge-rel-fallback-${artNode.id}-to-${targetNode.id}`,
+          sourceId: artNode.id,
+          targetId: targetNode.id,
+          relationType: 'editorial_related',
+          placement: 'related_block',
+          anchorText: entry.article.title,
+          status: 'declared',
+          editorialReason:
+            'Auto-relleno determinista de artículos relacionados (misma categoría y etiquetas compartidas) dentro del presupuesto editorial de 4; equivalente a StaticFileBlogRepository.getRelatedPublishedArticles().',
+          createdAt: REGISTRY_DATE,
+          lastValidatedAt: null,
+        });
+
+        if (selectedRelatedSlugs.size >= effectiveRelatedLimit) break;
+      }
+    }
   }
 
   // 5. Incorporar propuestas y archivados declarados (actualmente vacíos)
@@ -327,10 +506,7 @@ export function buildLinkRegistry(
     edges,
     byId,
     pendingDataSources: [
-      'sibling_book: los enlaces entre libros hermanos viven hoy en JSX individual de las 23 vistas (*View.tsx); se contrastarán como "detected" en la Etapa 3D.',
-      'editorial_contextual: el motor BlogContentBlock aún no admite enlaces inline dentro de párrafos (previsto para Etapa 3F).',
-      'commercial_bridge: no existen todavía enlaces editoriales entre blog y libros/rutas comerciales.',
-      'detected: los enlaces extraídos del HTML prerenderizado (dist/*.html) se incorporarán en la Etapa 3D sin mezclarse con relaciones declaradas.',
+      'detected: los enlaces extraídos del HTML prerenderizado (dist/*.html) se contrastan en la Etapa 3D sin mezclarse con relaciones declaradas.',
       'proposed: sin propuestas editoriales cargadas en la Etapa 3B (requieren flujo Editorial Preflight / autorización editorial).',
     ],
   };

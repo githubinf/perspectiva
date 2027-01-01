@@ -23,7 +23,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-30T13:35:51Z',
   publishedAt: '2026-12-30T13:35:51Z',
   reviewedAt: '2026-12-30T13:33:05Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 9,
   tags: [
     'arquitectura digital',
@@ -43,7 +43,7 @@ const article: BlogArticle = {
   relatedArticleSlugs: ['modelos-de-negocio-online'],
   aiAssisted: true,
   seo: {
-    title: 'Arquitectura de un proyecto digital sostenible | FG Perspectiva',
+    title: 'Arquitectura de un proyecto digital | FG Perspectiva',
     description:
       'Conoce las cuatro capas, taxonomías, URLs estables y criterios de mantenimiento que sostienen un proyecto digital sin rehacer su base al crecer.',
     ogImage:

@@ -23,7 +23,7 @@ const article: BlogArticle = {
   updatedAt: '2026-12-31T11:44:03Z',
   publishedAt: '2026-12-31T11:44:03Z',
   reviewedAt: '2026-12-31T11:42:08Z',
-  reviewedBy: 'fjgjavier@gmail.com',
+  reviewedBy: 'Editor FG Perspectiva',
   readingTimeMinutes: 8,
   tags: [
     'audiencia editorial propia',
@@ -43,7 +43,7 @@ const article: BlogArticle = {
   relatedArticleSlugs: ['que-es-el-marketing-digital'],
   aiAssisted: true,
   seo: {
-    title: 'Audiencia editorial propia: principios clave | FG Perspectiva',
+    title: 'Audiencia editorial propia: principios | FG Perspectiva',
     description:
       'Aprende los principios para construir una audiencia editorial propia: confianza, continuidad temática, navegación clara y suscripción directa.',
     ogImage:

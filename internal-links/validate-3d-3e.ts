@@ -121,15 +121,15 @@ function main() {
   check('3D', '3D-3: Enlaces globales legítimos mantienen comportamiento exacto', () => {
     assert.equal(realAudit.summary.declaredGlobalNavFound, 15);
     assert.equal(realAudit.summary.declaredGlobalNavNotFound, 0);
-    assert.equal(realAudit.summary.headerInternalOccurrences, 550);
-    assert.equal(realAudit.summary.footerInternalOccurrences, 450);
-    return `globalNav=15/15, header=550, footer=450`;
+    assert.equal(realAudit.summary.headerInternalOccurrences, 638);
+    assert.equal(realAudit.summary.footerInternalOccurrences, 522);
+    return `globalNav=15/15, header=638, footer=522`;
   });
 
   check('3D', '3D-4: Integridad de dist/ intacta (sin cambios en HTML público)', () => {
     assert.equal(realAudit.distUnchanged, true);
-    assert.equal(realAudit.summary.htmlFilesInspected, 50);
-    return `distUnchanged=true, files=50, sha256=${realAudit.integrityAfter.combinedSha256.slice(0, 16)}...`;
+    assert.equal(realAudit.summary.htmlFilesInspected, 58);
+    return `distUnchanged=true, files=58, sha256=${realAudit.integrityAfter.combinedSha256.slice(0, 16)}...`;
   });
 
   // ---------------------------------------------------------------------------
@@ -137,22 +137,22 @@ function main() {
   // ---------------------------------------------------------------------------
   const ctx = { inventory, registry, audit3D: realAudit };
 
-  check('3E', '3E-01: Propuesta de tema completamente nuevo (categoría vacía IA)', () => {
+  check('3E', '3E-01: Propuesta de tema completamente nuevo (categoría IA poblada)', () => {
     const r = runEditorialPreflight(
       {
-        provisionalTitle: 'Cómo aplicar flujos de revisión humana al usar prompts en redacción editorial',
-        topicDescription: 'Protocolo práctico para integrar inteligencia artificial en tareas de borrador y verificación humana sin perder rigor ni voz editorial.',
+        provisionalTitle: 'Criterios de privacidad local y retención de datos al documentar procesos técnicos',
+        topicDescription: 'Cómo evaluar si una herramienta de conocimiento debe almacenar archivos en local, cifrar copias y limitar la exposición de datos personales en proyectos pequeños.',
         editorialCategory: 'inteligencia-artificial-y-productividad',
-        primaryKeyword: 'flujos de revision humana con prompts',
-        secondaryKeywords: ['productividad editorial', 'automatizacion responsable'],
-        searchIntent: 'procedural',
-        articleObjective: 'Establecer una metodología clara para revisar textos asistidos por IA antes de publicar.',
+        primaryKeyword: 'privacidad local documentacion tecnica',
+        secondaryKeywords: ['retencion de datos', 'copias locales'],
+        searchIntent: 'informational',
+        articleObjective: 'Ofrecer una guía práctica para reducir exposición de datos al usar herramientas digitales de productividad.',
         proposedContentType: 'guide',
       },
       ctx
     );
     assert.equal(r.overlapAnalysis.overallAssessment, 'new_editorial_opportunity');
-    assert.equal(r.categoryEvaluation.isEmptyCategory, true);
+    assert.equal(r.categoryEvaluation.isEmptyCategory, false);
     assert.equal(r.categoryEvaluation.recommendedCategorySlug, 'inteligencia-artificial-y-productividad');
     assert.equal(r.decision, 'ready_for_editorial_approval');
     assert.equal(r.autoApproved, false);
@@ -326,6 +326,18 @@ function main() {
   });
 
   check('3E', '3E-11: Exclusión estricta de artículos en estado draft', () => {
+    const draftPath = '/blog/articulo/piloto-flujo-de-revision-humana-con-ia/';
+    const clonedNodes = inventory.nodes.map((n) =>
+      n.path === draftPath
+        ? { ...n, status: 'draft' as const, allowsEditorialRecommendation: false, allowsStructuralLinks: false }
+        : n
+    );
+    const draftInventory: SiteInventoryResult = {
+      ...inventory,
+      nodes: clonedNodes,
+      byId: Object.fromEntries(clonedNodes.map((n) => [n.id, n])),
+      byPath: Object.fromEntries(clonedNodes.map((n) => [n.path, n])),
+    };
     const r = runEditorialPreflight(
       {
         provisionalTitle: 'Flujo de revisión humana para borradores asistidos con inteligencia artificial',
@@ -335,17 +347,17 @@ function main() {
         searchIntent: 'procedural',
         articleObjective: 'Establecer una guardia de revisión humana.',
         proposedContentType: 'guide',
-        candidateOutboundPaths: ['/blog/articulo/piloto-flujo-de-revision-humana-con-ia/'],
+        candidateOutboundPaths: [draftPath],
       },
-      ctx
+      { inventory: draftInventory, registry }
     );
     const rejectedDraft = r.outboundLinks.rejectedCandidates.find(
       (c) => c.reason === 'draft_excluded'
     );
     assert.ok(rejectedDraft, 'Debe rechazar el borrador piloto como draft_excluded');
     assert.ok(
-      !r.outboundLinks.suggestions.some((s) => s.path.includes('piloto-')),
-      'Ningún piloto draft puede aparecer en sugerencias'
+      !r.outboundLinks.suggestions.some((s) => s.path === draftPath),
+      'Ningún artículo draft simulado puede aparecer en sugerencias'
     );
     assert.ok(r.overlapAnalysis.excludedUnpublishedMatches.length >= 1);
     return `draft_excluded verificado, excluidos_de_overlap=${r.overlapAnalysis.excludedUnpublishedMatches.length}`;

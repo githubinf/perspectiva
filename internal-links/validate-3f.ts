@@ -177,6 +177,18 @@ async function main() {
 
   // 5. Destino en borrador
   await check('3F-05: Destino en borrador rechazado', () => {
+    const draftPath = '/blog/articulo/piloto-flujo-de-revision-humana-con-ia/';
+    const cloned = inventory.nodes.map((n) =>
+      n.path === draftPath
+        ? { ...n, status: 'draft' as const, allowsEditorialRecommendation: false }
+        : n
+    );
+    const draftInventory: SiteInventoryResult = {
+      ...inventory,
+      nodes: cloned,
+      byId: Object.fromEntries(cloned.map((n) => [n.id, n])),
+      byPath: Object.fromEntries(cloned.map((n) => [n.path, n])),
+    };
     const art = makeBaseArticle({
       content: [
         {
@@ -188,14 +200,14 @@ async function main() {
               type: 'link',
               id: 'lnk-draft',
               anchorText: 'piloto de IA',
-              targetPath: '/blog/articulo/piloto-flujo-de-revision-humana-con-ia/',
+              targetPath: draftPath,
             },
             { type: 'text', text: '.' },
           ],
         },
       ],
     });
-    const res = validateArticleInlineLinks(art, { inventory, registry });
+    const res = validateArticleInlineLinks(art, { inventory: draftInventory, registry });
     assert.equal(res.valid, false);
     assert.ok(res.issues.some((i) => i.code === 'DRAFT_INLINE_TARGET'));
     return 'Rechazado con DRAFT_INLINE_TARGET';
@@ -468,9 +480,10 @@ async function main() {
     return 'Detectado con DUPLICATE_BODY_AND_RELATED_TARGET y budget.duplicateTargetIds';
   });
 
-  // 14. Compatibilidad con bloques antiguos y todos los 10 artículos reales
-  await check('3F-14: Compatibilidad con bloques antiguos y los 10 artículos reales', async () => {
+  // 14. Compatibilidad con bloques antiguos y todos los 12 artículos reales
+  await check('3F-14: Compatibilidad con bloques antiguos y los 12 artículos reales', async () => {
     const slugs = Object.keys(BLOG_ARTICLE_LOADERS);
+    assert.equal(slugs.length, 12, `Esperados 12 artículos reales, encontrados ${slugs.length}`);
     for (const slug of slugs) {
       const article = await BLOG_ARTICLE_LOADERS[slug]();
       const syntax = validateBlogArticle(article);
@@ -480,7 +493,7 @@ async function main() {
       const html = renderBlocks(article.content, article.path);
       assert.ok(html.length > 100, `Render vacío en ${slug}`);
     }
-    return `${slugs.length}/10 artículos reales válidos y renderizados sin cambios editoriales`;
+    return `${slugs.length}/12 artículos reales válidos y renderizados sin cambios editoriales`;
   });
 
   // 15. Seguridad XSS / HTML inseguro

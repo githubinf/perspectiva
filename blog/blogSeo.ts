@@ -64,6 +64,13 @@ function buildArticleSchema(article: BlogArticleSummary, category: BlogCategory 
     article.updatedAt !== article.publishedAt &&
     Number.isFinite(Date.parse(article.updatedAt));
 
+  const rawAuthorUrl = article.author?.url?.trim() || '';
+  const absoluteAuthorUrl = rawAuthorUrl
+    ? /^https?:\/\//i.test(rawAuthorUrl)
+      ? rawAuthorUrl
+      : `${BLOG_BASE_URL}${normalizeBlogPath(rawAuthorUrl)}`
+    : '';
+
   const blogPosting: Record<string, any> = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -83,7 +90,7 @@ function buildArticleSchema(article: BlogArticleSummary, category: BlogCategory 
           author: {
             '@type': 'Person',
             name: article.author.name,
-            ...(article.author.url ? { url: article.author.url } : {}),
+            ...(absoluteAuthorUrl ? { url: absoluteAuthorUrl } : {}),
           },
         }
       : {}),

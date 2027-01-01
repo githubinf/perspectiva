@@ -15,6 +15,8 @@ import {
   recordPublishAuthorization,
   validateDraftArticlePackage,
 } from './aiStudioAdapter.ts';
+import { buildSiteInventory } from './siteInventory.ts';
+import type { SiteInventoryResult } from './types.ts';
 
 interface TestResult {
   id: string;
@@ -104,24 +106,26 @@ function runCli(args: string[], stdinJson?: unknown) {
 
 async function main(): Promise<void> {
   // 1. Consulta del inventario real y actualizado
-  await runTest('3G-01', 'Consulta snapshot vivo real (6 categorías, 4 publicados, 6 borradores, 23 libros, 6 rutas comerciales)', () => {
+  await runTest('3G-01', 'Consulta snapshot vivo real (6 categorías, 12 publicados, 0 borradores, 23 libros, 6 rutas comerciales)', () => {
     const snapshot = buildInventorySnapshot();
     assert.equal(snapshot.source, 'live_repository_3A_3B_3C');
     assert.equal(snapshot.editorialCategories.length, 6);
-    assert.equal(snapshot.articles.published.length, 4);
-    assert.equal(snapshot.articles.draft.length, 6);
+    assert.equal(snapshot.articles.published.length, 12);
+    assert.equal(snapshot.articles.draft.length, 0);
     assert.equal(snapshot.books.length, 23);
     assert.equal(snapshot.commercialHubs.length, 6);
     assert.equal(snapshot.policy.maxEditorialDestinationsPerArticle, 4);
     assert.equal(snapshot.rulesBaselineSummary.valid, true);
     assert.equal(snapshot.registrySummary.globalNavCount, 15);
-    assert.equal(snapshot.registrySummary.declaredEdgesCount, 52);
+    assert.equal(snapshot.registrySummary.declaredEdgesCount, 189);
     assert.ok(snapshot.nonEligibleForEditorialRecommendation.length > 0);
     assert.ok(
-      snapshot.nonEligibleForEditorialRecommendation.some((n) => n.status === 'draft'),
-      'Los borradores deben figurar como no elegibles.'
+      snapshot.nonEligibleForEditorialRecommendation.every(
+        (n) => n.type !== 'blog_article'
+      ),
+      'Con 0 borradores, ningún artículo publicado debe figurar como no elegible editorialmente.'
     );
-    assert.equal(snapshot.audit3DDigest?.htmlFilesInspected, 50);
+    assert.equal(snapshot.audit3DDigest?.htmlFilesInspected, 58);
   });
 
   // 2. Nuevo artículo con información suficiente ejecuta Editorial Preflight real (3E)
@@ -140,8 +144,8 @@ async function main(): Promise<void> {
     });
 
     assert.equal(pkg.executionSource, 'local_deterministic_3A_3B_3C_3E');
-    assert.equal(pkg.verifiedInventoryFacts.publishedArticlesCount, 4);
-    assert.equal(pkg.verifiedInventoryFacts.draftArticlesExcludedCount, 6);
+    assert.equal(pkg.verifiedInventoryFacts.publishedArticlesCount, 12);
+    assert.equal(pkg.verifiedInventoryFacts.draftArticlesExcludedCount, 0);
     assert.equal(pkg.preflightReport.requiresHumanApproval, true);
     assert.equal(pkg.preflightReport.autoApproved, false);
     assert.equal(pkg.preflightReport.overlapAnalysis.basedOnSearchConsole, false);
@@ -201,6 +205,19 @@ async function main(): Promise<void> {
 
   // 6. Destino draft rechazado
   await runTest('3G-06', 'Destino en estado draft es rechazado por validación 3F/3G', () => {
+    const draftPath = '/blog/articulo/piloto-arquitectura-de-un-proyecto-digital/';
+    const liveInventory = buildSiteInventory();
+    const clonedNodes = liveInventory.nodes.map((n) =>
+      n.path === draftPath
+        ? { ...n, status: 'draft' as const, allowsEditorialRecommendation: false, allowsStructuralLinks: false }
+        : n
+    );
+    const draftInventory: SiteInventoryResult = {
+      ...liveInventory,
+      nodes: clonedNodes,
+      byId: Object.fromEntries(clonedNodes.map((n) => [n.id, n])),
+      byPath: Object.fromEntries(clonedNodes.map((n) => [n.path, n])),
+    };
     const article = makeDraftArticle({
       content: [
         { type: 'heading', level: 2, text: 'Sección' },
@@ -213,7 +230,7 @@ async function main(): Promise<void> {
               type: 'link',
               id: 'lnk-draft',
               anchorText: 'arquitectura básica piloto',
-              targetPath: '/blog/articulo/piloto-arquitectura-de-un-proyecto-digital/',
+              targetPath: draftPath,
               relationType: 'editorial_contextual',
             },
             { type: 'text', text: '.' },
@@ -221,7 +238,7 @@ async function main(): Promise<void> {
         },
       ],
     });
-    const report = validateDraftArticlePackage(article);
+    const report = validateDraftArticlePackage(article, { inventory: draftInventory });
     assert.equal(report.inlineLinksValidation.valid, false);
     assert.ok(report.inlineLinksValidation.issues.some((i) => i.code === 'DRAFT_INLINE_TARGET'));
     assert.equal(report.overallValidForDraftReview, false);
@@ -391,15 +408,15 @@ async function main(): Promise<void> {
     assert.equal(inReviewReady.allowed, true);
   });
 
-  // 13. Validación final determinista y reproducible + compatibilidad con los 10 artículos reales
-  await runTest('3G-13', 'Validación determinista/reproducible y compatibilidad con los 10 artículos reales', async () => {
+  // 13. Validación final determinista y reproducible + compatibilidad con los 12 artículos reales
+  await runTest('3G-13', 'Validación determinista/reproducible y compatibilidad con los 12 artículos reales', async () => {
     const sample = makeDraftArticle();
     const run1 = validateDraftArticlePackage(sample);
     const run2 = validateDraftArticlePackage(sample);
     assert.equal(JSON.stringify(run1), JSON.stringify(run2));
 
     const slugs = Object.keys(BLOG_ARTICLE_LOADERS);
-    assert.equal(slugs.length, 10);
+    assert.equal(slugs.length, 12);
     for (const slug of slugs) {
       const article = await BLOG_ARTICLE_LOADERS[slug]();
       const report = validateDraftArticlePackage(article);
