@@ -57,11 +57,11 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     },
     status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-30T13:35:51Z',
+    updatedAt: '2027-01-01T14:07:00Z',
     publishedAt: '2026-12-30T13:35:51Z',
     reviewedAt: '2026-12-30T13:33:05Z',
     reviewedBy: 'Editor FG Perspectiva',
-    readingTimeMinutes: 9,
+    readingTimeMinutes: 11,
     tags: [
       'arquitectura digital',
       'arquitectura de la información',
@@ -72,25 +72,28 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     featured: false,
     coverImage: {
       url: '/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
-      alt: 'Maqueta arquitectónica minimalista en cuatro capas horizontales de piedra verde bosque, cristal esmerilado salvia, nogal con dos bandejas separadas y alabastro sostenidas por varillas de latón, representando la arquitectura sostenible de un proyecto digital',
+      alt: 'Maqueta en cuatro capas de verde bosque, salvia, nogal y alabastro con varillas de latón representando una arquitectura digital sostenible.',
       width: 1376,
       height: 768,
       caption: 'Cuatro capas alineadas y separadas: base estable para crecer sin rehacer la estructura.',
     },
-    relatedArticleSlugs: ['modelos-de-negocio-online'],
+    relatedArticleSlugs: [
+      'modelos-de-negocio-online',
+      'piloto-organizacion-editorial-de-un-blog-tematico',
+    ],
     aiAssisted: true,
     seo: {
       title: 'Arquitectura de un proyecto digital | FG Perspectiva',
       description:
-        'Conoce las cuatro capas, taxonomías, URLs estables y criterios de mantenimiento que sostienen un proyecto digital sin rehacer su base al crecer.',
+        'Guía de arquitectura para un proyecto digital sostenible: cuatro capas, taxonomías, URLs estables y revisión trimestral para crecer sin rehacerlo.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
       ogImageAlt:
-        'Maqueta arquitectónica minimalista en cuatro capas sostenidas por varillas de latón representando la arquitectura sostenible de un proyecto digital',
+        'Maqueta en cuatro capas de verde bosque, salvia, nogal y alabastro con varillas de latón representando una arquitectura digital sostenible.',
       twitterImage:
         'https://fgperspectiva.vercel.app/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
       twitterImageAlt:
-        'Maqueta arquitectónica minimalista en cuatro capas sostenidas por varillas de latón representando la arquitectura sostenible de un proyecto digital',
+        'Maqueta en cuatro capas de verde bosque, salvia, nogal y alabastro con varillas de latón representando una arquitectura digital sostenible.',
     },
   },
   {

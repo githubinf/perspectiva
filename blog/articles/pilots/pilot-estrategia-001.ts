@@ -20,11 +20,11 @@ const article: BlogArticle = {
   },
   status: 'published',
   createdAt: '2026-12-27T00:00:00Z',
-  updatedAt: '2026-12-30T13:35:51Z',
+  updatedAt: '2027-01-01T14:07:00Z',
   publishedAt: '2026-12-30T13:35:51Z',
   reviewedAt: '2026-12-30T13:33:05Z',
   reviewedBy: 'Editor FG Perspectiva',
-  readingTimeMinutes: 9,
+  readingTimeMinutes: 11,
   tags: [
     'arquitectura digital',
     'arquitectura de la información',
@@ -35,38 +35,41 @@ const article: BlogArticle = {
   featured: false,
   coverImage: {
     url: '/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
-    alt: 'Maqueta arquitectónica minimalista en cuatro capas horizontales de piedra verde bosque, cristal esmerilado salvia, nogal con dos bandejas separadas y alabastro sostenidas por varillas de latón, representando la arquitectura sostenible de un proyecto digital',
+    alt: 'Maqueta en cuatro capas de verde bosque, salvia, nogal y alabastro con varillas de latón representando una arquitectura digital sostenible.',
     width: 1376,
     height: 768,
     caption: 'Cuatro capas alineadas y separadas: base estable para crecer sin rehacer la estructura.',
   },
-  relatedArticleSlugs: ['modelos-de-negocio-online'],
+  relatedArticleSlugs: [
+    'modelos-de-negocio-online',
+    'piloto-organizacion-editorial-de-un-blog-tematico',
+  ],
   aiAssisted: true,
   seo: {
     title: 'Arquitectura de un proyecto digital | FG Perspectiva',
     description:
-      'Conoce las cuatro capas, taxonomías, URLs estables y criterios de mantenimiento que sostienen un proyecto digital sin rehacer su base al crecer.',
+      'Guía de arquitectura para un proyecto digital sostenible: cuatro capas, taxonomías, URLs estables y revisión trimestral para crecer sin rehacerlo.',
     ogImage:
       'https://fgperspectiva.vercel.app/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
     ogImageAlt:
-      'Maqueta arquitectónica minimalista en cuatro capas sostenidas por varillas de latón representando la arquitectura sostenible de un proyecto digital',
+      'Maqueta en cuatro capas de verde bosque, salvia, nogal y alabastro con varillas de latón representando una arquitectura digital sostenible.',
     twitterImage:
       'https://fgperspectiva.vercel.app/images/blog/piloto-arquitectura-de-un-proyecto-digital.jpg',
     twitterImageAlt:
-      'Maqueta arquitectónica minimalista en cuatro capas sostenidas por varillas de latón representando la arquitectura sostenible de un proyecto digital',
+      'Maqueta en cuatro capas de verde bosque, salvia, nogal y alabastro con varillas de latón representando una arquitectura digital sostenible.',
   },
   content: [
     {
       type: 'paragraph',
-      text: 'Superada la etapa inicial de definir qué problema resolver y a quién dirigirse, muchos proyectos digitales descubren un obstáculo distinto: no falla la idea, falla la forma en que las piezas conviven cuando el archivo empieza a crecer. Aparecen categorías repetidas, páginas que nadie recuerda por qué existen, enlaces internos contradictorios y cambios técnicos que obligan a reorganizar todo cada semestre.',
+      text: 'Superada la etapa inicial de definir qué problema resolver y a quién dirigirse, muchos proyectos digitales topan con un obstáculo distinto. No falla la idea, sino cómo conviven las piezas cuando el archivo empieza a crecer. Aparecen categorías repetidas, páginas que nadie recuerda por qué existen, enlaces internos contradictorios y cambios técnicos que obligan a reorganizar todo cada semestre.',
     },
     {
       type: 'paragraph',
-      text: 'Si el punto de partida consiste en diseñar un proyecto digital desde cero tomando las cinco decisiones fundacionales previas al lanzamiento, la arquitectura sostenible aborda el tramo siguiente: cómo organizar ese espacio para que admita nuevos contenidos, recursos y líneas de trabajo sin perder claridad ni acumular deuda estructural.',
+      text: 'El punto de partida es diseñar un proyecto digital desde cero tomando las cinco decisiones fundacionales previas al lanzamiento. La arquitectura sostenible aborda el tramo siguiente. Explica cómo organizar ese espacio para admitir nuevos contenidos, recursos y líneas de trabajo sin perder claridad ni acumular deuda estructural.',
       segments: [
         {
           type: 'text',
-          text: 'Si el punto de partida consiste en ',
+          text: 'El punto de partida es ',
         },
         {
           type: 'link',
@@ -77,7 +80,7 @@ const article: BlogArticle = {
         },
         {
           type: 'text',
-          text: ' tomando las cinco decisiones fundacionales previas al lanzamiento, la arquitectura sostenible aborda el tramo siguiente: cómo organizar ese espacio para que admita nuevos contenidos, recursos y líneas de trabajo sin perder claridad ni acumular deuda estructural.',
+          text: ' tomando las cinco decisiones fundacionales previas al lanzamiento. La arquitectura sostenible aborda el tramo siguiente. Explica cómo organizar ese espacio para admitir nuevos contenidos, recursos y líneas de trabajo sin perder claridad ni acumular deuda estructural.',
         },
       ],
     },
@@ -93,7 +96,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La arquitectura sostenible, en cambio, gobierna la estructura viva del proyecto a lo largo del tiempo: qué capas lo componen, cómo se nombran y agrupan sus secciones, qué direcciones deben permanecer estables, dónde acaba lo editorial y dónde empieza lo comercial, y qué rutinas impiden que el orden se degrade cuando el catálogo pasa de seis piezas a sesenta o más.',
+      text: 'La arquitectura sostenible gobierna la estructura viva del proyecto a lo largo del tiempo. Define qué capas lo componen, cómo se nombran sus secciones y qué direcciones deben permanecer estables. También traza dónde acaba lo editorial, dónde empieza lo comercial y qué rutinas sostienen el orden al pasar de seis piezas a sesenta o más.',
     },
     {
       type: 'callout',
@@ -122,7 +125,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'En la práctica, conviene mantener una página de presentación o sobre el proyecto actualizada y coherente con el resto del sitio, además de un breve documento interno de criterios editoriales: tono, grado de profundidad esperado, política sobre fuentes verificables y reglas para actualizar piezas antiguas.',
+      text: 'En la práctica, conviene mantener una página de presentación actualizada y coherente con el resto del sitio. A ello se suma un documento breve de criterios editoriales. Debe recoger el tono, la profundidad esperada, la política de fuentes verificables y las reglas para actualizar piezas antiguas.',
     },
     {
       type: 'heading',
@@ -132,7 +135,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Aquí se decide cómo descubre, recorre y comprende el lector todo lo que contiene el proyecto. En Information Architecture: For the Web and Beyond (O’Reilly Media, cuarta edición, 2015), Louis Rosenfeld, Peter Morville y Jorge Arango plantean que la arquitectura de la información articula sistemas interdependientes —organización, etiquetado, navegación, búsqueda y metadatos— dentro de ecosistemas digitales que van más allá de una página suelta.',
+      text: 'Aquí se decide cómo descubre, recorre y comprende el lector todo lo que contiene el proyecto. En Information Architecture: For the Web and Beyond (O’Reilly Media, cuarta edición, 2015), Louis Rosenfeld, Peter Morville y Jorge Arango ofrecen un marco de referencia claro. La arquitectura de la información articula sistemas interdependientes —organización, etiquetado, navegación, búsqueda y metadatos— dentro de ecosistemas digitales amplios.',
     },
     {
       type: 'paragraph',
@@ -143,17 +146,21 @@ const article: BlogArticle = {
       style: 'unordered',
       items: [
         'Categorías claras y no solapadas: cada sección debe responder a una necesidad concreta del lector, con nombres descriptivos y comprensibles sin jerga interna.',
-        'Navegación predecible y poco profunda: las páginas clave del proyecto deberían quedar a pocos clics de distancia desde la portada o el índice principal, sin menús sobrecargados.',
+        'Profundidad de clics razonable y navegación predecible: las páginas clave deben quedar accesibles mediante una navegación sencilla desde la portada o el índice principal. No existe una cifra universal de clics, pero evitar anidamientos innecesarios mejora la orientación y la profundidad de rastreo.',
         'Etiquetado coherente en el tiempo: usar el mismo término para designar un concepto en el menú, en los encabezados, en las rutas internas y en los datos estructurados evita fricción cognitiva.',
       ],
     },
     {
       type: 'paragraph',
-      text: 'Junto a la navegación, las direcciones web (URLs) actúan como cimiento de la memoria del proyecto. En el documento clásico Cool URIs don’t change (W3C, 1998), Tim Berners-Lee ya advertía que las rutas pierden estabilidad cuando incorporan detalles volátiles de implementación —como extensiones de archivo, nombres de tecnologías, fechas innecesarias o reorganizaciones internas—. Cuando una URL cambia sin necesidad, se rompen referencias externas, enlaces internos y confianza acumulada.',
+      text: 'Junto a la navegación, las direcciones web (URLs) actúan como cimiento de la memoria del proyecto. En Cool URIs don’t change (W3C, 1998), Tim Berners-Lee ya advertía que las rutas pierden estabilidad cuando incorporan detalles volátiles de implementación. Extensiones de archivo, nombres de tecnologías, fechas innecesarias o reorganizaciones internas rompen referencias externas, enlaces internos y confianza acumulada.',
     },
     {
       type: 'paragraph',
-      text: 'En la misma línea, la documentación de Google Search Central sobre estructura de URLs recomienda emplear palabras simples y descriptivas en el idioma del lector, separar términos con guiones en lugar de guiones bajos, mantener coherencia en el uso de minúsculas, limitar parámetros innecesarios, evitar fragmentos para diferenciar páginas distintas y utilizar enlaces internos consistentes. Adoptar estas convenciones desde el principio ahorra migraciones y redirecciones futuras.',
+      text: 'En la misma línea, la documentación de Google Search Central sobre estructura de URLs recomienda emplear palabras simples, descriptivas y en el idioma del lector. Conviene separar términos con guiones en lugar de guiones bajos y mantener el uso coherente de minúsculas. También pide limitar parámetros innecesarios, evitar fragmentos para diferenciar páginas y usar enlaces internos consistentes.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Dos piezas técnicas complementan esta capa. La etiqueta canonical señala cuál es la URL preferida cuando existen páginas iguales o muy similares. El sitemap XML, por su parte, facilita descubrir las URLs importantes declaradas para rastreo. Ninguna sustituye una arquitectura coherente, enlaces internos útiles ni una correcta gestión de URLs.',
     },
     {
       type: 'heading',
@@ -177,11 +184,21 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Un proyecto sin capa operativa envejece incluso aunque siga publicando. Esta capa reúne las rutinas mínimas que mantienen viva y fiable la estructura: estados editoriales diferenciados (borrador, en revisión, publicado y archivado), comprobación periódica de enlaces internos, actualización de artículos cuando cambian prácticas o referencias, y registro de qué páginas cumplen una función estratégica.',
+      text: 'Un proyecto sin capa operativa envejece incluso aunque siga publicando. Esta capa reúne las rutinas mínimas que sostienen la fiabilidad de la estructura. Incluye estados editoriales diferenciados (borrador, en revisión, publicado y archivado), comprobación de enlaces internos y actualización periódica de artículos clave.',
     },
     {
       type: 'paragraph',
-      text: 'También incluye las decisiones tecnológicas básicas: copias de seguridad periódicas, formatos abiertos o portables para el contenido —como texto estructurado o módulos independientes— y la mínima dependencia posible de complementos prescindibles que dificulten migrar o mantener el sitio años después.',
+      text: 'También abarca decisiones tecnológicas básicas como copias de seguridad periódicas y formatos abiertos o portables para el contenido. Conviene reducir además la dependencia de complementos prescindibles que dificulten migrar o mantener el sitio años después.',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Capa 1 — Propósito e identidad: delimita enfoque y criterios editoriales (ej.: página de presentación y guía de estilo). Ritmo de cambio: muy bajo.',
+        'Capa 2 — Información y URLs: ordena navegación, taxonomía y rutas estables (ej.: categorías, sitemap XML y canonical). Ritmo de cambio: bajo.',
+        'Capa 3 — Activos y canales: separa el valor propio de la distribución externa (ej.: archivo del blog y lista directa). Ritmo de cambio: medio.',
+        'Capa 4 — Operación y mantenimiento: sostiene calidad, enlaces y portabilidad (ej.: estados editoriales y revisiones). Ritmo de cambio: continuo.',
+      ],
     },
     {
       type: 'heading',
@@ -216,7 +233,16 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La taxonomía comercial, en cambio, organiza las propuestas de valor, recursos propios, libros, servicios o líneas de monetización. Responde a otra intención y sigue un ritmo de cambio distinto: una oferta puede retirarse, renombrarse o replantearse sin alterar las categorías informativas del blog. Separar ambas capas permite conectarlas mediante enlaces contextuales sobrios cuando realmente ayudan al lector, en lugar de entrelazarlas de forma rígida.',
+      text: 'La taxonomía comercial, en cambio, organiza las propuestas de valor, recursos propios, libros, servicios o líneas de monetización. Responde a otra intención y sigue un ritmo de cambio distinto: una oferta puede retirarse, renombrarse o replantearse sin alterar las categorías informativas del blog. Para conectar ambas capas con sobriedad bastan tres criterios sencillos:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Pertinencia real: el destino comercial debe resolver una necesidad directamente relacionada con el tema del artículo.',
+        'Contexto útil: el enlace debe aparecer en el punto exacto donde ayuda al lector a profundizar, no al margen del argumento.',
+        'Independencia editorial: la recomendación comercial no debe alterar el criterio informativo ni forzar la navegación.',
+      ],
     },
     {
       type: 'heading',
@@ -226,14 +252,18 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Para visualizar cómo operan estas decisiones en la práctica, consideremos un escenario puramente ilustrativo —no correspondiente a un caso real medido—: un blog especializado en productividad independiente que publica un artículo semanal durante un año y medio.',
+      text: 'Conviene diferenciar además dos problemas cercanos. La deuda técnica nace de decisiones de implementación que acumulan complejidad en código, herramientas o formatos difíciles de mantener. La deuda estructural procede de decisiones organizativas —como taxonomías confusas o rutas volátiles— que complican el crecimiento aunque la tecnología funcione bien.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Para visualizar estas decisiones en la práctica, consideremos un escenario puramente ilustrativo, no correspondiente a un caso real medido. Imagina un blog de productividad independiente que publica un artículo semanal durante un año y medio.',
     },
     {
       type: 'list',
       style: 'unordered',
       items: [
-        'Escenario con deuda estructural: los artículos se publican en rutas que incluyen año y mes, se crean dieciocho etiquetas sin criterio fijo, dos páginas distintas abordan casi la misma guía básica con nombres parecidos y las páginas de recursos propios se mezclan dentro de las categorías del blog. Al intentar lanzar un nuevo proyecto editorial o actualizar las guías antiguas, cada cambio obliga a rastrear enlaces rotos, fusionar URLs y rediseñar el menú.',
-        'Escenario con arquitectura mantenible: las URLs omiten fechas y tecnologías, las categorías se mantienen acotadas a cuatro pilares temáticos estables, cada nuevo tema se comprueba antes de redactar para evitar solapamientos y las páginas de oferta viven en rutas propias separadas del árbol editorial. Cuando el archivo supera las setenta piezas, el crecimiento exige añadir artículos y mejorar enlaces puntuales, pero no rehacer los cimientos.',
+        'Escenario con deuda estructural: las rutas incluyen año y mes, conviven dieciocho etiquetas sin criterio fijo y dos páginas repiten la misma guía. Además, los recursos comerciales se mezclan dentro del blog. Al lanzar una línea nueva o actualizar artículos antiguos, cada ajuste obliga a rastrear enlaces rotos, fusionar URLs y rediseñar el menú.',
+        'Escenario con arquitectura mantenible: las URLs omiten fechas y tecnologías, y las categorías se acotan a cuatro pilares estables. Cada tema se revisa antes de redactar para evitar solapamientos, y las ofertas viven en rutas separadas. Al superar las setenta piezas, crecer exige añadir contenidos y enlaces puntuales, no rehacer los cimientos.',
       ],
     },
     {
@@ -301,7 +331,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Solo cuando exista un problema real de claridad, duplicidad o migración inevitable, y siempre manteniendo redirecciones permanentes limpias hacia la nueva ruta equivalente. Si una dirección ya funciona, es legible y tiene enlaces o historial, la estabilidad suele aportar más valor que una mejora cosmética.',
+      text: 'Solo cuando exista un problema real de claridad, duplicidad o migración inevitable. En esos casos procede aplicar una redirección 301 (permanente) hacia la página equivalente: conserva la continuidad cuando una URL cambia definitivamente o se reorganiza el árbol. No conviene abusar de redirecciones indiscriminadas; si una dirección funciona y tiene historial, mantenerla suele valer más que un retoque cosmético.',
     },
     {
       type: 'heading',
@@ -311,7 +341,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'No suele hacer falta empezar de cero. El primer paso es inventariar qué páginas existen y qué función cumple cada una; el segundo, fijar las cuatro capas y la taxonomía objetivo; y el tercero, corregir de forma gradual —empezando por la navegación principal, las piezas más visitadas o importantes y los enlaces internos— sin romper de golpe las rutas vigentes.',
+      text: 'No suele hacer falta empezar de cero. Primero inventaria qué páginas existen y qué función cumple cada una; después, fija las cuatro capas y la taxonomía objetivo. Por último, corrige de forma gradual —empezando por la navegación principal, las páginas clave y los enlaces internos— sin romper de golpe las rutas vigentes.',
     },
     {
       type: 'heading',
