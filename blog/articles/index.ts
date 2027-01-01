@@ -389,7 +389,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     subtitle:
       'Antes de elegir dominio, herramientas o calendario de publicación, conviene responder cinco decisiones que convierten una intuición en un activo operable.',
     excerpt:
-      'Un marco en cinco decisiones para transformar una idea amplia en una estructura digital coherente, operable y preparada para crecer sin dispersión.',
+      'Marco práctico para diseñar un proyecto digital desde cero: propuesta de valor, validación previa, MVP, hoja de ruta de 90 días y estructura viable.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
@@ -398,11 +398,11 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     },
     status: 'published',
     createdAt: '2026-12-27T21:09:05Z',
-    updatedAt: '2026-12-27T21:17:53Z',
+    updatedAt: '2027-01-01T14:21:00Z',
     publishedAt: '2026-12-27T21:17:53Z',
     reviewedAt: '2026-12-27T21:17:53Z',
     reviewedBy: 'Editor FG Perspectiva',
-    readingTimeMinutes: 8,
+    readingTimeMinutes: 14,
     tags: [
       'estrategia digital',
       'diseño de proyectos digitales',
@@ -413,17 +413,17 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     featured: false,
     coverImage: {
       url: '/images/blog/como-disenar-un-proyecto-digital-desde-cero.jpg',
-      alt: 'Composición arquitectónica minimalista con bloques modulares en verde bosque y madera conectados por varillas de latón sobre planos translúcidos, representando cómo estructurar un proyecto digital desde cero',
+      alt: 'Estructura modular de bloques conectados sobre planos arquitectónicos representando el diseño de un proyecto digital',
       width: 1376,
       height: 768,
       caption: 'De piezas sueltas a una estructura conectada: diseño por capas de un proyecto digital.',
     },
-    relatedArticleSlugs: ['que-es-el-marketing-digital'],
+    relatedArticleSlugs: ['piloto-arquitectura-de-un-proyecto-digital'],
     aiAssisted: true,
     seo: {
       title: 'Cómo diseñar un proyecto digital desde cero | FG Perspectiva',
       description:
-        'Aprende a diseñar un proyecto digital desde cero con un marco práctico en capas: problema, activo central, audiencia y arquitectura mínima viable.',
+        'Diseña un proyecto digital desde cero: propuesta de valor, validación previa, MVP, hoja de ruta y arquitectura mínima viable sin dispersión.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/como-disenar-un-proyecto-digital-desde-cero.jpg',
       ogImageAlt:
