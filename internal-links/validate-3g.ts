@@ -117,7 +117,7 @@ async function main(): Promise<void> {
     assert.equal(snapshot.policy.maxEditorialDestinationsPerArticle, 4);
     assert.equal(snapshot.rulesBaselineSummary.valid, true);
     assert.equal(snapshot.registrySummary.globalNavCount, 15);
-    assert.equal(snapshot.registrySummary.declaredEdgesCount, 189);
+    assert.equal(snapshot.registrySummary.declaredEdgesCount, 190);
     assert.ok(snapshot.nonEligibleForEditorialRecommendation.length > 0);
     assert.ok(
       snapshot.nonEligibleForEditorialRecommendation.every(

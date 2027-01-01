@@ -339,11 +339,11 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     },
     status: 'published',
     createdAt: '2026-12-27T00:00:00Z',
-    updatedAt: '2026-12-31T12:34:05Z',
+    updatedAt: '2027-01-01T13:35:00Z',
     publishedAt: '2026-12-31T12:34:05Z',
     reviewedAt: '2026-12-31T12:30:55Z',
     reviewedBy: 'Editor FG Perspectiva',
-    readingTimeMinutes: 9,
+    readingTimeMinutes: 10,
     tags: [
       'hábitos de enfoque',
       'gestión de la atención',
@@ -355,7 +355,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     featured: false,
     coverImage: {
       url: '/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
-      alt: 'Cuaderno de lino salvia cerrado con lápiz de nogal, reloj de arena de latón satinado y cubo verde bosque mate sobre mesa de roble claro bajo luz matinal, separados por una franja de travertino de tres pequeños guijarros desenfocados al fondo, representando hábitos de enfoque y protección de la atención',
+      alt: 'Cuaderno salvia con lápiz de nogal, reloj de arena de latón y cubo verde sobre mesa de roble frente a tres guijarros.',
       width: 1376,
       height: 768,
       caption: 'Proteger un único bloque de atención real dejando las distracciones fuera del espacio de trabajo.',
@@ -363,17 +363,17 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
     aiAssisted: true,
     seo: {
-      title: 'Hábitos de enfoque para proyectos digitales | FG Perspectiva',
+      title: 'Hábitos de enfoque: atención y energía | FG Perspectiva',
       description:
-        'Aprende hábitos de enfoque sostenibles para proyectos digitales independientes: reduce el residuo de atención, limita frentes abiertos y protege tu energía.',
+        'Guía práctica de hábitos de enfoque para proyectos digitales: reduce el residuo de atención, gestiona tu energía y trabaja en bloques sostenibles.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
       ogImageAlt:
-        'Cuaderno de lino salvia, lápiz de nogal, reloj de arena de latón y cubo verde bosque separados de distracciones por una franja de travertino',
+        'Cuaderno salvia con lápiz de nogal, reloj de arena de latón y cubo verde sobre mesa de roble frente a tres guijarros.',
       twitterImage:
         'https://fgperspectiva.vercel.app/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
       twitterImageAlt:
-        'Cuaderno de lino salvia, lápiz de nogal, reloj de arena de latón y cubo verde bosque separados de distracciones por una franja de travertino',
+        'Cuaderno salvia con lápiz de nogal, reloj de arena de latón y cubo verde sobre mesa de roble frente a tres guijarros.',
     },
   },
   {

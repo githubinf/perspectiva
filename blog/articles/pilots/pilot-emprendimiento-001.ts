@@ -20,11 +20,11 @@ const article: BlogArticle = {
   },
   status: 'published',
   createdAt: '2026-12-27T00:00:00Z',
-  updatedAt: '2026-12-31T12:34:05Z',
+  updatedAt: '2027-01-01T13:35:00Z',
   publishedAt: '2026-12-31T12:34:05Z',
   reviewedAt: '2026-12-31T12:30:55Z',
   reviewedBy: 'Editor FG Perspectiva',
-  readingTimeMinutes: 9,
+  readingTimeMinutes: 10,
   tags: [
     'hábitos de enfoque',
     'gestión de la atención',
@@ -36,7 +36,7 @@ const article: BlogArticle = {
   featured: false,
   coverImage: {
     url: '/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
-    alt: 'Cuaderno de lino salvia cerrado con lápiz de nogal, reloj de arena de latón satinado y cubo verde bosque mate sobre mesa de roble claro bajo luz matinal, separados por una franja de travertino de tres pequeños guijarros desenfocados al fondo, representando hábitos de enfoque y protección de la atención',
+    alt: 'Cuaderno salvia con lápiz de nogal, reloj de arena de latón y cubo verde sobre mesa de roble frente a tres guijarros.',
     width: 1376,
     height: 768,
     caption: 'Proteger un único bloque de atención real dejando las distracciones fuera del espacio de trabajo.',
@@ -44,22 +44,22 @@ const article: BlogArticle = {
   relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
   aiAssisted: true,
   seo: {
-    title: 'Hábitos de enfoque para proyectos digitales | FG Perspectiva',
+    title: 'Hábitos de enfoque: atención y energía | FG Perspectiva',
     description:
-      'Aprende hábitos de enfoque sostenibles para proyectos digitales independientes: reduce el residuo de atención, limita frentes abiertos y protege tu energía.',
+      'Guía práctica de hábitos de enfoque para proyectos digitales: reduce el residuo de atención, gestiona tu energía y trabaja en bloques sostenibles.',
     ogImage:
       'https://fgperspectiva.vercel.app/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
     ogImageAlt:
-      'Cuaderno de lino salvia, lápiz de nogal, reloj de arena de latón y cubo verde bosque separados de distracciones por una franja de travertino',
+      'Cuaderno salvia con lápiz de nogal, reloj de arena de latón y cubo verde sobre mesa de roble frente a tres guijarros.',
     twitterImage:
       'https://fgperspectiva.vercel.app/images/blog/piloto-habitos-de-enfoque-para-proyectos-digitales.jpg',
     twitterImageAlt:
-      'Cuaderno de lino salvia, lápiz de nogal, reloj de arena de latón y cubo verde bosque separados de distracciones por una franja de travertino',
+      'Cuaderno salvia con lápiz de nogal, reloj de arena de latón y cubo verde sobre mesa de roble frente a tres guijarros.',
   },
   content: [
     {
       type: 'paragraph',
-      text: 'Quien impulsa un proyecto digital por su cuenta rara vez fracasa por no trabajar suficientes horas. El desgaste suele aparecer cuando esas horas se rompen en decenas de microtareas: responder un mensaje mientras se redacta un texto, revisar estadísticas en mitad de una decisión estratégica, abrir tres pestañas para investigar una herramienta y terminar la jornada agotado sin haber completado nada relevante.',
+      text: 'Quien impulsa un proyecto digital por su cuenta rara vez fracasa por no trabajar suficientes horas. El desgaste suele aparecer cuando esas horas se rompen en decenas de microtareas. Responder un mensaje mientras se redacta un texto, revisar estadísticas en plena decisión estratégica o abrir tres pestañas para probar una herramienta consume la jornada sin completar nada relevante.',
     },
     {
       type: 'paragraph',
@@ -92,22 +92,22 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La sensación de haber estado ocupado todo el día sin avanzar tiene una explicación psicológica documentada. En su síntesis sobre multitarea y costes de cambio (Multitasking: Switching costs), la American Psychological Association (APA) recoge la investigación de Joshua Rubinstein, Jeffrey Evans y David Meyer: cada salto de una tarea a otra exige dos pasos ejecutivos —cambiar de objetivo y reactivar las reglas mentales de la nueva actividad—. Repetidos de forma constante, esos pequeños bloqueos pueden llegar a consumir hasta un 40 % del tiempo productivo en tareas complejas o poco rutinarias, además de elevar la tasa de errores.',
+      text: 'La sensación de haber estado ocupado todo el día sin avanzar tiene una explicación psicológica documentada. La síntesis Multitasking: Switching costs de la American Psychological Association (APA, 2006) recoge los trabajos de Joshua Rubinstein, David Meyer y Jeffrey Evans (2001). Cada cambio de contexto exige dos pasos ejecutivos: cambiar de objetivo y reactivar las reglas mentales de la nueva tarea. Repetidos de forma constante, esos pequeños bloqueos pueden llegar a consumir hasta un 40 % del tiempo productivo en tareas complejas, además de elevar los errores.',
     },
     {
       type: 'paragraph',
-      text: 'A ese peaje inmediato se suma el fenómeno que la investigadora Sophie Leroy describió en 2009 en Organizational Behavior and Human Decision Processes bajo el nombre de residuo de atención (attention residue): cuando abandonas una tarea inconclusa para empezar otra, una parte de tu memoria de trabajo sigue atrapada en el asunto anterior, reduciendo la profundidad con la que piensas en el siguiente.',
+      text: 'A ese peaje inmediato se suma el residuo de atención (attention residue), descrito por Sophie Leroy en 2009 en Organizational Behavior and Human Decision Processes. Ocurre cuando abandonas una tarea inconclusa para empezar otra. Una parte de tu memoria de trabajo sigue atrapada en el asunto anterior, lo que reduce la profundidad con la que piensas en el siguiente.',
     },
     {
       type: 'paragraph',
-      text: 'En el plano digital, los estudios observacionales y de laboratorio de Gloria Mark (Universidad de California en Irvine), reunidos también en su libro Attention Span, añaden dos matices incómodos para cualquier profesional independiente:',
+      text: 'En el plano digital, los estudios observacionales y de laboratorio de Gloria Mark (Universidad de California en Irvine), reunidos también en su libro Attention Span (2023), añaden dos matices incómodos para cualquier profesional independiente:',
     },
     {
       type: 'list',
       style: 'unordered',
       items: [
         'Recuperación lenta: tras una interrupción en el trabajo de conocimiento, los participantes tardaban una media de 23 minutos y 15 segundos en retomar la tarea original con profundidad, a menudo tras desviarse por otros asuntos menores.',
-        'Velocidad a costa de estrés: en sus experimentos sobre trabajo interrumpido, quienes sufrían cortes lograban terminar igual de rápido compensando con un ritmo acelerado, pero pagaban el precio en mayor estrés, frustración y esfuerzo mental percibido.',
+        'Velocidad a costa de estrés: en sus experimentos sobre trabajo interrumpido (Mark, Gudith y Klocke, 2008), quienes sufrían cortes lograban terminar igual de rápido compensando con un ritmo acelerado, pero pagaban el precio en mayor estrés, frustración y esfuerzo mental percibido.',
         'Autointerrupciones frecuentes: cerca de la mitad de las interrupciones registradas en sus estudios no venían de notificaciones externas ni de otras personas, sino de hábitos propios como consultar correo o redes en busca de alivio rápido.',
       ],
     },
@@ -153,11 +153,11 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Leer tutoriales, redactar una pieza y auditar su calidad son actividades incompatibles en la misma pasada. Agruparlas invita a la dispersión y al sesgo de urgencia. Separarlas —incluso cuando apoyas el borrador con herramientas de automatización— libera atención: igual que un flujo de revisión humana funciona mejor cuando se distingue la preparación del borrador de su verificación final, un proyecto independiente rinde más cuando cada sesión tiene una única función clara.',
+      text: 'Leer tutoriales, redactar una pieza y auditar su calidad son actividades incompatibles en la misma pasada. Agruparlas invita a la dispersión y al sesgo de urgencia. Separarlas libera atención, incluso cuando utilizas borradores automatizados. Igual que un flujo de revisión humana distingue la preparación del borrador de su verificación final, un proyecto independiente rinde más cuando cada sesión tiene una única función clara.',
       segments: [
         {
           type: 'text',
-          text: 'Leer tutoriales, redactar una pieza y auditar su calidad son actividades incompatibles en la misma pasada. Agruparlas invita a la dispersión y al sesgo de urgencia. Separarlas —incluso cuando apoyas el borrador con herramientas de automatización— libera atención: igual que un ',
+          text: 'Leer tutoriales, redactar una pieza y auditar su calidad son actividades incompatibles en la misma pasada. Agruparlas invita a la dispersión y al sesgo de urgencia. Separarlas libera atención, incluso cuando utilizas borradores automatizados. Igual que un ',
         },
         {
           type: 'link',
@@ -170,7 +170,7 @@ const article: BlogArticle = {
         },
         {
           type: 'text',
-          text: ' funciona mejor cuando se distingue la preparación del borrador de su verificación final, un proyecto independiente rinde más cuando cada sesión tiene una única función clara.',
+          text: ' distingue la preparación del borrador de su verificación final, un proyecto independiente rinde más cuando cada sesión tiene una única función clara.',
         },
       ],
     },
@@ -182,7 +182,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Dado que buena parte de los cortes son autogenerados, depender únicamente de la fuerza de voluntad sale caro. Bastan ajustes sencillos: trabajar a pantalla completa en una sola pestaña, silenciar notificaciones no urgentes, dejar el teléfono fuera del alcance visual durante el bloque y mantener un archivo o nota abierta donde volcar cualquier idea ajena a la tarea actual sin saltar a buscarla.',
+      text: 'Dado que buena parte de los cortes son autogenerados, depender únicamente de la fuerza de voluntad sale caro. Bastan ajustes sencillos: trabaja a pantalla completa en una sola pestaña y silencia las notificaciones no urgentes. Deja también el teléfono fuera de la vista durante el bloque y mantén una nota abierta para volcar cualquier idea ajena sin saltar a buscarla.',
     },
     {
       type: 'heading',
@@ -192,7 +192,32 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Una de las aportaciones prácticas del trabajo de Leroy sobre residuo de atención es que dejar tareas abiertas sin horizonte de cierre mantiene ocupada la mente fuera del horario de trabajo. Dedicar tres minutos al final de la jornada a escribir qué quedó completado y cuál será exactamente la primera acción de la siguiente sesión reduce la rumiación, facilita desconectar de verdad y elimina la indecisión al volver a sentarse.',
+      text: 'Una de las aportaciones prácticas del trabajo de Leroy sobre residuo de atención es que dejar tareas abiertas sin horizonte de cierre mantiene ocupada la mente fuera del horario de trabajo. Reserva tres minutos al final de la jornada para anotar qué quedó completado y cuál será la primera acción de la siguiente sesión. Ese cierre breve reduce la rumiación, facilita desconectar y elimina la indecisión al volver.',
+    },
+    {
+      type: 'heading',
+      level: 2,
+      id: 'como-proteger-tambien-la-energia-cognitiva',
+      text: 'Cómo proteger también la energía cognitiva',
+    },
+    {
+      type: 'paragraph',
+      text: 'Proteger la atención resuelve dónde pones el foco; gestionar la energía decide con qué calidad sostienes ese esfuerzo a lo largo de la semana. En un proyecto independiente, dos horas con lucidez suelen valer más que una tarde entera empujando contra el cansancio mental.',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Adapta las tareas a tus franjas de mayor lucidez: observa durante una o dos semanas en qué momentos piensas con mayor claridad y cuándo te cuesta más concentrarte. No todos rendimos igual a primera hora; reserva tu mejor franja para crear, investigar o decidir y deja las tareas mecánicas para los momentos de menor energía.',
+        'Trabaja en ciclos con pausas de recuperación: alternar bloques de concentración de unos 90 a 120 minutos con descansos breves suele ayudar a evitar la saturación. Tómalo como una referencia orientativa, no como una regla biológica universal; si notas fatiga antes, conviene acortar el bloque a 45 o 60 minutos y ajustar sobre la marcha.',
+        'Prioriza pausas sin pantalla: cambiar el editor por el móvil o las redes sociales mantiene activa la misma estimulación visual y añade nuevo ruido mental. Cuando cierres un bloque, levántate, estira, bebe agua, mira un punto lejano o camina unos minutos para facilitar un descanso cognitivo real.',
+        'Reduce la fatiga de decisión cotidiana: como solopreneur debes alternar entre estrategia, contenido, técnica y administración. Acotar las decisiones repetitivas —decidir los objetivos el domingo o el lunes, agrupar trámites en una única ventana semanal y trabajar con criterios claros— libera energía para los asuntos que realmente mueven el proyecto.',
+        'Establece un apagado digital al cerrar la jornada: cuando el trabajo ocurre en el mismo dispositivo y espacio donde descansas, la mente rara vez recibe una señal clara de final. Cerrar pestañas, silenciar avisos laborales y apartar el proyecto a una hora razonable protege el descanso y prepara la concentración del día siguiente.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Esta gestión energética no sustituye el descanso nocturno ni pretende ofrecer recomendaciones médicas. Su propósito es práctico: diseñar jornadas sostenibles para que el avance del proyecto no dependa de agotar tus reservas semana tras semana. Si al revisar la semana notas que terminas sistemáticamente agotado, prueba primero a recortar una reunión o un bloque tardío antes de buscar nuevas herramientas de productividad.',
     },
     {
       type: 'heading',
@@ -205,9 +230,40 @@ const article: BlogArticle = {
       text: 'Muchos consejos de productividad dan por supuesto que dispones de ocho horas libres sin interrupciones. En la práctica, buena parte de los proyectos digitales independientes se construyen junto a un empleo, clientes o responsabilidades familiares. La clave no es imitar un horario ajeno, sino asignar un rol sencillo a cada bloque disponible.',
     },
     {
-      type: 'callout',
-      title: 'Ejemplo ilustrativo de ritmo semanal (no representa datos reales)',
-      text: 'Supongamos que una persona dispone de diez horas semanales para su proyecto propio repartidas en cinco sesiones de dos horas. En lugar de intentar avanzar un poco en todo cada día, asigna dos sesiones a producción profunda (escribir o construir el activo principal), una a investigación acotada y contraste de fuentes, una a edición, revisión de calidad y preparación de publicación, y una final a mantenimiento, respuesta de mensajes y planificación de la semana siguiente. Al reducir el cambio de modo dentro de cada bloque, esas diez horas rinden de forma mucho más predecible y sin trasladar fatiga constante al resto de su vida.',
+      type: 'paragraph',
+      text: 'Ejemplo ilustrativo (no representa datos reales): supongamos que una persona dispone de diez horas semanales para su proyecto propio, repartidas en cinco sesiones de dos horas. En lugar de intentar avanzar un poco en todo cada día, distribuye las sesiones por función:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Sesiones 1 y 2 — Producción profunda (4 h): escribir, diseñar o construir el activo principal sin abrir correo ni paneles de métricas.',
+        'Sesión 3 — Investigación acotada (2 h): consultar fuentes, contrastar datos y ordenar referencias con un objetivo concreto.',
+        'Sesión 4 — Edición y calidad (2 h): revisar el borrador, ajustar claridad, comprobar enlaces internos y preparar la publicación.',
+        'Sesión 5 — Mantenimiento y cierre (2 h): responder mensajes, actualizar tareas pendientes y definir la prioridad única de la semana siguiente.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Al reducir el cambio de modo dentro de cada bloque, esas diez horas rinden de forma mucho más predecible y sin trasladar fatiga constante al resto de tu vida. Si además buscas una guía más amplia sobre cómo organizar un proyecto unipersonal con foco y criterios sostenibles, puedes consultar El Manual del Solopreneur Moderno en la Biblioteca de FG Perspectiva.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Al reducir el cambio de modo dentro de cada bloque, esas diez horas rinden de forma mucho más predecible y sin trasladar fatiga constante al resto de tu vida. Si además buscas una guía más amplia sobre cómo organizar un proyecto unipersonal con foco y criterios sostenibles, puedes consultar ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-pilot-emp-solopreneur-01',
+          anchorText: 'El Manual del Solopreneur Moderno',
+          targetPath: '/el-manual-del-solopreneur-moderno/',
+          relationType: 'commercial_bridge',
+          ariaLabel: 'Ir al libro El Manual del Solopreneur Moderno en la Biblioteca de FG Perspectiva',
+        },
+        {
+          type: 'text',
+          text: ' en la Biblioteca de FG Perspectiva.',
+        },
+      ],
     },
     {
       type: 'heading',
@@ -244,7 +300,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'No. Lo relevante es alinear la tarea más exigente con la franja del día en la que tienes mayor lucidez y menor probabilidad de interrupciones, sea primera hora de la mañana, un tramo del mediodía o un bloque tranquilo de tarde. Imponer un horario incompatible con tu descanso suele destruir la concentración en pocos días.',
+      text: 'No. Lo relevante es alinear la tarea más exigente con la franja del día en la que tienes mayor lucidez y menos interrupciones. Puede ser primera hora de la mañana, un tramo del mediodía o un bloque tranquilo de tarde. Imponer un horario incompatible con tu descanso suele destruir la concentración en pocos días.',
     },
     {
       type: 'heading',
@@ -278,7 +334,24 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Como prueba concreta para los próximos siete días, elige una sola tarea importante de tu proyecto, define en qué dos franjas semanales trabajarás en ella sin notificaciones ni pestañas adicionales y anota al terminar cada bloque qué quedó listo. Observar cuánto avanza una pieza cuando nadie interrumpe su curso cambia la forma de planificar todo lo demás.',
+      text: 'Como prueba concreta para los próximos siete días, elige una sola tarea importante de tu proyecto. Define en qué dos franjas semanales trabajarás en ella sin notificaciones ni pestañas adicionales, y anota al terminar cada bloque qué quedó listo. Observar cuánto avanza una pieza cuando nadie interrumpe su curso cambia la forma de planificar todo lo demás.',
+    },
+    {
+      type: 'heading',
+      level: 2,
+      id: 'referencias-consultadas',
+      text: 'Referencias consultadas',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'American Psychological Association (2006). Multitasking: Switching costs. APA.',
+        'Rubinstein, J. S., Meyer, D. E., y Evans, J. E. (2001). Executive control of cognitive processes in task switching. Journal of Experimental Psychology: Human Perception and Performance, 27(4), 763–797.',
+        'Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes, 109(2), 168–181.',
+        'Mark, G., Gudith, D., y Klocke, U. (2008). The cost of interrupted work: More speed and stress. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2008), ACM.',
+        'Mark, G. (2023). Attention Span. Hanover Square Press / HarperCollins.',
+      ],
     },
   ],
 };
