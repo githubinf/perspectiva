@@ -10,7 +10,7 @@ const article: BlogArticle = {
   subtitle:
     'Más allá de las rutinas virales y las promesas rápidas, emprender con solidez consiste en cultivar criterio propio, calibrar el riesgo y avanzar con hábitos que puedas sostener en el tiempo.',
   excerpt:
-    'Análisis práctico sobre qué sostiene una mentalidad emprendedora realista —apoyado en los marcos EntreComp y de efectuación— para tomar mejores decisiones sin caer en recetas universales.',
+    'Análisis práctico sobre cómo desarrollar una mentalidad emprendedora realista —con EntreComp, efectuación y sesgo de supervivencia— sin depender de fórmulas universales.',
   author: {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
@@ -19,11 +19,11 @@ const article: BlogArticle = {
   },
   status: 'published',
   createdAt: '2026-12-30T12:14:00.000Z',
-  updatedAt: '2026-12-30T12:18:02.887Z',
+  updatedAt: '2027-01-01T13:50:00.000Z',
   publishedAt: '2026-12-30T12:18:02.887Z',
   reviewedAt: '2026-12-30T12:16:00.034Z',
   reviewedBy: 'Editor FG Perspectiva',
-  readingTimeMinutes: 9,
+  readingTimeMinutes: 10,
   tags: [
     'mentalidad emprendedora',
     'pensamiento emprendedor',
@@ -36,7 +36,7 @@ const article: BlogArticle = {
   featured: false,
   coverImage: {
     url: '/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
-    alt: 'Composición minimalista sobre mesa de roble claro con un canto de travertino, una cuña de nogal y bloques progresivos de piedra marfil, cerámica salvia y piedra verde bosque alineados junto a una varilla vertical de latón satinado, representando una mentalidad emprendedora construida con criterio propio',
+    alt: 'Bloques de nogal, marfil, salvia y verde bosque con varilla de latón que representan una mentalidad emprendedora realista.',
     width: 1376,
     height: 768,
     caption: 'Partir de los medios disponibles y avanzar con pasos deliberados frente a las recetas universales.',
@@ -49,24 +49,24 @@ const article: BlogArticle = {
   seo: {
     title: 'Mentalidad emprendedora sin fórmulas | FG Perspectiva',
     description:
-      'Descubre qué sostiene una mentalidad emprendedora realista, por qué fallan las recetas universales y cómo cultivar criterio y hábitos sostenibles.',
+      'Desarrolla una mentalidad emprendedora realista sin fórmulas mágicas: marcos EntreComp y efectuación, 5 rasgos clave y 4 hábitos aplicables.',
     ogImage:
       'https://fgperspectiva.vercel.app/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
     ogImageAlt:
-      'Bloques arquitectónicos en nogal, marfil, salvia y verde bosque junto a una varilla de latón representando la mentalidad emprendedora',
+      'Bloques de nogal, marfil, salvia y verde bosque con varilla de latón que representan una mentalidad emprendedora realista.',
     twitterImage:
       'https://fgperspectiva.vercel.app/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
     twitterImageAlt:
-      'Bloques arquitectónicos en nogal, marfil, salvia y verde bosque junto a una varilla de latón representando la mentalidad emprendedora',
+      'Bloques de nogal, marfil, salvia y verde bosque con varilla de latón que representan una mentalidad emprendedora realista.',
   },
   content: [
     {
       type: 'paragraph',
-      text: 'Cada semana aparece una nueva fórmula que promete el camino exacto hacia un proyecto rentable: madrugar a una hora concreta, repetir un guion de ventas idéntico o copiar paso a paso la estrategia de alguien que ya triunfó. El atractivo es evidente porque reduce la ansiedad de empezar desde cero, pero el resultado suele ser decepcionante. Cuando las condiciones reales no coinciden con el molde —y casi nunca lo hacen—, la receta deja de servir y se confunde la falta de encaje con falta de capacidad personal.',
+      text: 'Cada semana aparece una nueva fórmula que promete el camino exacto hacia un proyecto rentable. A veces consiste en madrugar a una hora concreta; otras, en repetir un guion de ventas o copiar la estrategia de alguien que ya triunfó. El atractivo es evidente porque reduce la ansiedad de empezar desde cero, pero el resultado suele ser decepcionante. Cuando las condiciones reales no coinciden con el molde —y casi nunca lo hacen—, la receta deja de servir y se confunde la falta de encaje con falta de capacidad personal.',
     },
     {
       type: 'paragraph',
-      text: 'Desarrollar una mentalidad emprendedora sólida exige justo el movimiento contrario: sustituir la obediencia a recetas ajenas por un criterio operativo propio capaz de analizar recursos, asumir incertidumbres medibles y aprender de la realidad sin necesidad de autoengaño ni motivación artificial.',
+      text: 'Desarrollar una mentalidad emprendedora sólida exige justo el movimiento contrario. Implica sustituir la obediencia a recetas ajenas por un criterio operativo propio. Ese criterio permite analizar recursos, asumir incertidumbres medibles y aprender de la realidad sin autoengaño ni motivación artificial.',
     },
     {
       type: 'heading',
@@ -80,11 +80,19 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Una referencia útil para aterrizar este concepto es el marco europeo EntreComp (EntreComp: The Entrepreneurship Competence Framework, publicado en 2016 por el Joint Research Centre de la Comisión Europea, EUR 27939 EN). Sus autores —Margherita Bacigalupo, Panagiotis Kampylis, Yves Punie y Godelieve Van den Brande— definen el emprendimiento en un sentido amplio: actuar sobre oportunidades e ideas para transformarlas en valor para otras personas, ya sea financiero, cultural o social.',
+      text: 'Una referencia útil para aterrizar este concepto es el marco europeo EntreComp (2016), publicado por el Joint Research Centre de la Comisión Europea (EUR 27939 EN). Sus autores —Margherita Bacigalupo, Panagiotis Kampylis, Yves Punie y Godelieve Van den Brande— proponen una definición amplia del emprendimiento. Según ese marco, emprender consiste en actuar sobre oportunidades e ideas para transformarlas en valor financiero, cultural o social para otras personas.',
     },
     {
       type: 'paragraph',
-      text: 'Ese marco ordena la competencia emprendedora en tres áreas interconectadas: detectar y valorar ideas y oportunidades; movilizar recursos propios y externos (incluyendo autoconocimiento, perseverancia y alfabetización económica); y pasar a la acción tomando iniciativa, planificando, conviviendo con la ambigüedad y aprendiendo de la experiencia. Ninguna de esas capacidades exige fórmulas milagrosas, pero todas requieren práctica deliberada.',
+      text: 'EntreComp ordena esta competencia en tres áreas interconectadas: detectar y valorar ideas y oportunidades; movilizar recursos propios y externos; y pasar a la acción. Entre esas capacidades figuran el autoconocimiento, la perseverancia, la alfabetización económica, la planificación, la gestión de la ambigüedad y el aprendizaje a partir de la experiencia. Ninguna exige fórmulas milagrosas, pero todas requieren práctica deliberada.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Conviene distinguir también entre mentalidad de crecimiento y pensamiento positivo superficial. Una mentalidad de crecimiento sostiene que las habilidades se entrenan mediante esfuerzo deliberado, revisión de errores y aprendizaje continuo. No implica negar restricciones reales de tiempo, capital o mercado, ni asumir que cualquier resultado depende solo de la actitud.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Además, este criterio no se limita a fundar una empresa independiente. En el ámbito del intraemprendimiento, un profesional puede aplicar esas mismas competencias dentro de una organización existente: detectar problemas sin resolver, proponer mejoras viables, cuidar recursos limitados y validar soluciones con autonomía responsable.',
     },
     {
       type: 'heading',
@@ -94,11 +102,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Las recetas cerradas suelen fallar por una razón estructural: nacen de mirar hacia atrás. Cuando alguien describe «los cinco pasos que me llevaron a crecer», describe lo que ocurrió bajo una combinación irrepetible de momento de mercado, capital disponible, habilidades acumuladas, red de contactos y costes de oportunidad. Repetir únicamente los gestos visibles no reproduce el contexto que los hizo funcionar.',
+      text: 'Las recetas cerradas suelen fallar por una razón estructural: nacen de mirar hacia atrás. Cuando alguien describe «los cinco pasos que me llevaron a crecer», relata lo que ocurrió bajo una combinación irrepetible de momento de mercado, capital, habilidades, red de contactos y costes de oportunidad. Repetir únicamente los gestos visibles no reproduce el contexto que los hizo funcionar.',
     },
     {
       type: 'paragraph',
-      text: 'Además, los entornos de creación digital están marcados por la incertidumbre. Planificar un proyecto como si pudiera predecirse con exactitud cuánto tiempo, audiencia o ingresos producirá cada acción conduce a dos extremos improductivos: invertir meses en un plan rígido que el mercado desmiente en dos días o saltar impulsivamente de una táctica a otra cada vez que un resultado tarda en aparecer.',
+      text: 'Aquí interviene además el sesgo de supervivencia: observamos con facilidad los proyectos que destacaron y casi nunca los cientos que siguieron pasos parecidos y no prosperaron. Extraer reglas universales solo desde los casos ganadores oculta errores silenciosos, factores contextuales y decisiones que funcionaron en un escenario concreto pero resultan frágiles en otro.',
+    },
+    {
+      type: 'paragraph',
+      text: 'A ello se suma la incertidumbre propia de la creación digital. Planificar como si pudiera predecirse con exactitud cuánto tiempo, audiencia o ingresos producirá cada acción suele empujar hacia dos extremos improductivos. O se invierten meses en un plan rígido que el mercado desmiente pronto, o se salta de una táctica a otra cuando el resultado tarda.',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Punto de partida — Fórmula cerrada: imita pasos pensados para el escenario ideal de otra persona. Criterio adaptable: analiza recursos, contexto y restricciones propias.',
+        'Gestión del riesgo — Fórmula cerrada: promete ganancias elevadas sin acotar el desgaste. Criterio adaptable: define de antemano una pérdida asumible en tiempo y dinero.',
+        'Relación con el cambio — Fórmula cerrada: se rompe cuando cambian el canal o el mercado. Criterio adaptable: trata cada desviación como dato para ajustar la hipótesis.',
+        'Medición del progreso — Fórmula cerrada: persigue señales visibles de éxito ajeno. Criterio adaptable: contrasta evidencia propia, errores y proyectos que no prosperaron.',
+      ],
     },
     {
       type: 'quote',
@@ -112,7 +134,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'En sus investigaciones sobre cómo toman decisiones los emprendedores experimentados bajo incertidumbre, la profesora Saras D. Sarasvathy (University of Virginia Darden School of Business) distinguió el razonamiento causal —fijar un objetivo cerrado y buscar medios para predecir el camino— de la lógica de efectuación, que parte del control real sobre el presente. Combinando esa perspectiva con el marco EntreComp, el pensamiento emprendedor se manifiesta en cinco comportamientos concretos.',
+      text: 'Saras D. Sarasvathy (2001) estudió cómo deciden los emprendedores experimentados bajo incertidumbre y diferenció dos lógicas. El razonamiento causal fija un objetivo cerrado y busca medios para predecir el camino. La lógica de efectuación, en cambio, parte de lo que se controla en el presente. Al cruzar esta perspectiva con EntreComp, emergen cinco comportamientos observables.',
     },
     {
       type: 'heading',
@@ -122,7 +144,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'El principio que Sarasvathy denomina bird-in-hand («pájaro en mano») propone arrancar analizando tres inventarios inmediatos: quién eres (habilidades e intereses), qué sabes (experiencia y formación acumulada) y a quién conoces. En lugar de postergar el arranque hasta reunir condiciones perfectas, este hábito empuja a construir una primera versión viable con los medios que ya están bajo tu control.',
+      text: 'El principio que Sarasvathy denomina bird-in-hand («pájaro en mano») propone arrancar analizando tres inventarios inmediatos: quién eres, qué sabes y a quién conoces. En lugar de postergar el arranque hasta reunir condiciones perfectas, este hábito empuja a construir una primera versión viable con los medios que ya están bajo tu control.',
     },
     {
       type: 'heading',
@@ -132,7 +154,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Las narrativas de éxito suelen animar a «apostar todo» por una gran ganancia proyectada. El principio de affordable loss («pérdida asumible») invierte la pregunta: ¿cuánto tiempo, dinero y energía puedes comprometer en este paso sin poner en riesgo tu estabilidad? Acotar el daño máximo posible permite actuar con serenidad, probar hipótesis reales y corregir el rumbo sin necesidad de heroicidades innecesarias.',
+      text: 'Las narrativas de éxito suelen animar a «apostar todo» por una gran ganancia proyectada. El principio de affordable loss («pérdida asumible») invierte la pregunta: ¿cuánto tiempo, dinero y energía puedes comprometer en este paso sin poner en riesgo tu estabilidad? Acotar el daño máximo posible permite actuar con serenidad y corregir el rumbo sin heroicidades innecesarias.',
     },
     {
       type: 'heading',
@@ -142,7 +164,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'EntreComp señala explícitamente la capacidad de afrontar la incertidumbre, la ambigüedad y el riesgo como una competencia clave. Cuando no existe certeza absoluta —y en proyectos propios rara vez la hay—, el objetivo no es eliminar la duda antes de moverse, sino distinguir qué decisiones son reversibles (conviene probarlas pronto) y cuáles comprometen recursos importantes (exigen mayor contraste previo).',
+      text: 'EntreComp señala explícitamente la capacidad de afrontar la incertidumbre, la ambigüedad y el riesgo como una competencia clave. En proyectos propios rara vez existe certeza absoluta, así que el objetivo no es eliminar la duda antes de moverse. Conviene distinguir qué decisiones son reversibles y admiten pruebas tempranas, y cuáles comprometen recursos relevantes y exigen mayor contraste previo.',
     },
     {
       type: 'heading',
@@ -152,7 +174,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Equivocarse no enseña nada por sí solo si no se registra qué se esperaba, qué ocurrió y qué factor explica la diferencia. Una mentalidad emprendedora madura convierte los tropiezos en información utilizable: anota hipótesis breves antes de ejecutar, observa la respuesta real de lectores o clientes y evita racionalizar un resultado pobre con excusas o cambios apresurados de rumbo.',
+      text: 'Equivocarse no enseña nada por sí solo si no se registra qué se esperaba, qué ocurrió y qué factor explica la diferencia. Una mentalidad emprendedora madura convierte los tropiezos en información utilizable. Anota hipótesis breves antes de ejecutar, observa la respuesta real de lectores o clientes y evita racionalizar un resultado pobre con excusas o bandazos apresurados.',
     },
     {
       type: 'heading',
@@ -162,7 +184,45 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La cultura emprendedora más ruidosa suele idealizar las jornadas interminables como prueba de compromiso. Sin embargo, en proyectos digitales independientes que requieren meses o años de acumulación, la sostenibilidad energética importa más que los picos de intensidad. Un ritmo realista que puedes mantener durante cuarenta semanas produce mejores activos que una carrera frenética que se abandona en la quinta.',
+      text: 'La cultura emprendedora más ruidosa suele idealizar las jornadas interminables como prueba de compromiso. Sin embargo, en proyectos digitales independientes que requieren meses o años de acumulación, la sostenibilidad energética importa más que los picos de intensidad. Un ritmo realista sostenido durante cuarenta semanas —apoyado en hábitos de enfoque y recuperación— produce mejores activos que una carrera frenética abandonada en la quinta.',
+      segments: [
+        {
+          type: 'text',
+          text: 'La cultura emprendedora más ruidosa suele idealizar las jornadas interminables como prueba de compromiso. Sin embargo, en proyectos digitales independientes que requieren meses o años de acumulación, la sostenibilidad energética importa más que los picos de intensidad. Un ritmo realista sostenido durante cuarenta semanas —apoyado en ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-habitos-enfoque-01',
+          anchorText: 'hábitos de enfoque',
+          targetPath: '/blog/articulo/piloto-habitos-de-enfoque-para-proyectos-digitales/',
+          relationType: 'editorial_contextual',
+          ariaLabel:
+            'Ir al artículo Hábitos de enfoque para proyectos digitales independientes: cómo proteger la atención y la energía',
+        },
+        {
+          type: 'text',
+          text: ' y recuperación— produce mejores activos que una carrera frenética abandonada en la quinta.',
+        },
+      ],
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'otros-principios-efectuacion',
+      text: 'Otros tres principios del marco de efectuación',
+    },
+    {
+      type: 'paragraph',
+      text: 'Además de partir de los medios disponibles y acotar la pérdida asumible, el modelo de Sarasvathy completa el cuadro con otros tres principios que refuerzan el criterio adaptable frente a la predicción rígida:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Crazy Quilt (alianzas y compromisos): en lugar de competir a ciegas, construir relaciones y precompromisos con personas interesadas en aportar valor conjunto desde el inicio.',
+        'Lemonade (aprovechar las sorpresas): aceptar que aparecerán contingencias no previstas e integrar los acontecimientos inesperados como insumos para explorar nuevas opciones.',
+        'Pilot in the Plane (control sobre lo accionable): concentrar el esfuerzo en las decisiones y acciones que dependen directamente de ti, sin intentar predecir fuerzas fuera de tu alcance.',
+      ],
     },
     {
       type: 'heading',
@@ -178,24 +238,24 @@ const article: BlogArticle = {
       type: 'list',
       style: 'ordered',
       items: [
-        'Sustituir metas difusas por experimentos acotados: en lugar de plantearte «vivir de Internet este año», define una prueba concreta de cuatro semanas con un entregable claro y un criterio simple para evaluar si aportó valor real.',
-        'Escribir antes de decidir: dedica diez minutos a anotar qué estás intentando resolver, cuál es la pérdida máxima asumible si sale mal y qué señal te indicaría que conviene ajustar o descartar la idea.',
-        'Proteger bloques de construcción frente al consumo pasivo: lee e investiga para responder dudas reales de tu ejecución, pero evita encadenar cursos, hilos y tutoriales que retrasan la creación de activos propios.',
-        'Realizar una revisión periódica de hechos, no de emociones: cada quince o treinta días repasa qué se completó, qué aprendiste de la respuesta real y qué tarea debes eliminar para no dispersarte.',
+        'Sustituir metas difusas por experimentos acotados: en lugar de «vivir de Internet este año», define una prueba de cuatro semanas con un entregable claro y un criterio simple de evaluación.',
+        'Escribir antes de decidir: dedica diez minutos a anotar qué problema resuelves, cuál es la pérdida máxima asumible si sale mal y qué señal te indicará ajustar o descartar la idea.',
+        'Proteger bloques de construcción frente al consumo pasivo: investiga para resolver dudas reales de ejecución, pero evita encadenar cursos, hilos y tutoriales que retrasan la creación de activos propios.',
+        'Realizar una revisión periódica de hechos, no de emociones: cada quince o treinta días repasa qué se completó, qué aprendiste de la respuesta real y qué tarea conviene eliminar.',
       ],
     },
     {
       type: 'callout',
       title: 'Escenario ilustrativo: dos formas de afrontar una misma idea',
-      text: 'Supongamos (como ejemplo ilustrativo, no correspondiente a un caso real documentado) a una persona con experiencia laboral en organización documental que desea lanzar un proyecto digital propio. Bajo la lógica de fórmula, podría comprar una plantilla cara, copiar el calendario de publicación de un referente masivo y comprometer meses de trabajo antes de hablar con un solo usuario potencial. Bajo una mentalidad emprendedora realista, empieza con lo que ya domina y el tiempo semanal que puede dedicar sin desequilibrar su economía; publica dos guías útiles para resolver problemas concretos, conversa con quienes las consultan y ajusta el siguiente paso según la evidencia recogida.',
+      text: 'Supongamos (ejemplo ilustrativo, no un caso real documentado) a una persona con experiencia en organización documental que desea lanzar un proyecto digital propio. Bajo una fórmula rígida, compraría una plantilla cara, copiaría un calendario ajeno y trabajaría meses sin hablar con un usuario potencial. Con criterio realista, parte de lo que domina y de su tiempo semanal disponible. Publica dos guías útiles, conversa con quienes las leen y decide el siguiente paso según la evidencia recogida.',
     },
     {
       type: 'paragraph',
-      text: 'Si trabajas de forma independiente y buscas ordenar cómo crear, organizar y hacer crecer un negocio digital sin depender de estructuras pesadas ni improvisación constante, puedes ampliar este enfoque en El Manual del Solopreneur Moderno, dentro de la biblioteca de FG Perspectiva.',
+      text: 'Si trabajas de forma independiente y buscas ordenar cómo crear un negocio digital sin estructuras pesadas, puedes ampliar este enfoque en El Manual del Solopreneur Moderno. Está disponible dentro de la biblioteca de FG Perspectiva.',
       segments: [
         {
           type: 'text',
-          text: 'Si trabajas de forma independiente y buscas ordenar cómo crear, organizar y hacer crecer un negocio digital sin depender de estructuras pesadas ni improvisación constante, puedes ampliar este enfoque en ',
+          text: 'Si trabajas de forma independiente y buscas ordenar cómo crear un negocio digital sin estructuras pesadas, puedes ampliar este enfoque en ',
         },
         {
           type: 'link',
@@ -207,7 +267,7 @@ const article: BlogArticle = {
         },
         {
           type: 'text',
-          text: ', dentro de la biblioteca de FG Perspectiva.',
+          text: '. Está disponible dentro de la biblioteca de FG Perspectiva.',
         },
       ],
     },
@@ -219,7 +279,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'La obsesión por «tener la mentalidad adecuada» también tiene sus propias trampas. Conviene detenerse a revisar el rumbo cuando aparecen alguno de estos patrones:',
+      text: 'La obsesión por «tener la mentalidad adecuada» también tiene sus propias trampas. Conviene detenerse a revisar el rumbo cuando aparece alguno de estos patrones:',
     },
     {
       type: 'list',
@@ -245,7 +305,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Se desarrolla mediante práctica y experiencia. Tanto el marco europeo EntreComp como la investigación de Sarasvathy sobre efectuación tratan el pensamiento emprendedor como un conjunto de competencias y hábitos de decisión que se refinan con el tiempo, no como un rasgo genético reservado a unas pocas personas.',
+      text: 'Se desarrolla mediante práctica y experiencia. Tanto el marco europeo EntreComp como la teoría de la efectuación de Sarasvathy la entienden como un conjunto de competencias y hábitos de decisión entrenables. No es un rasgo genético reservado a unas pocas personas.',
     },
     {
       type: 'heading',
@@ -275,11 +335,25 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Renunciar a las fórmulas universales no te deja desarmado; te devuelve la responsabilidad sobre lo único que realmente puedes gobernar: tus recursos actuales, la calidad de tus decisiones y la constancia con la que conviertes aprendizaje en activos concretos. Cuando un consejo externo no encaja con tu situación, no hace falta forzarte a encajar en él.',
+      text: 'Renunciar a las fórmulas universales no te deja desarmado. Te devuelve el control sobre lo único que realmente puedes gobernar: tus recursos actuales, la calidad de tus decisiones y la constancia con la que transformas aprendizaje en activos. Cuando un consejo externo no encaja con tu situación, no hace falta forzarte a seguirlo.',
     },
     {
       type: 'paragraph',
-      text: 'Un ejercicio directo para ponerlo en práctica esta misma semana consiste en elegir una sola decisión pendiente de tu proyecto y escribir tres líneas: qué medios ya tienes hoy para probarla, qué límite de tiempo o dinero estás dispuesto a asumir y qué evidencia concreta usarás para decidir si merece continuar. Ese hábito sencillo vale más que cualquier decálogo de éxito rápido.',
+      text: 'Puedes ponerlo en práctica esta semana con un ejercicio directo. Elige una decisión pendiente y escribe tres líneas: qué medios tienes hoy para probarla, qué límite de tiempo o dinero asumes y qué evidencia usarás para evaluar si continúa. Ese hábito sencillo vale más que cualquier decálogo de éxito rápido.',
+    },
+    {
+      type: 'heading',
+      level: 2,
+      id: 'referencias-consultadas',
+      text: 'Referencias consultadas',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Bacigalupo, M., Kampylis, P., Punie, Y. y Van den Brande, G. (2016). EntreComp: The Entrepreneurship Competence Framework. Publications Office of the European Union. EUR 27939 EN. DOI: 10.2791/593884.',
+        'Sarasvathy, S. D. (2001). Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency. Academy of Management Review, 26(2), 243–263.',
+      ],
     },
   ],
 };

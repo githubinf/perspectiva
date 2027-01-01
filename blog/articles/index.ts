@@ -671,7 +671,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     subtitle:
       'Más allá de las rutinas virales y las promesas rápidas, emprender con solidez consiste en cultivar criterio propio, calibrar el riesgo y avanzar con hábitos que puedas sostener en el tiempo.',
     excerpt:
-      'Análisis práctico sobre qué sostiene una mentalidad emprendedora realista —apoyado en los marcos EntreComp y de efectuación— para tomar mejores decisiones sin caer en recetas universales.',
+      'Análisis práctico sobre cómo desarrollar una mentalidad emprendedora realista —con EntreComp, efectuación y sesgo de supervivencia— sin depender de fórmulas universales.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
@@ -680,11 +680,11 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     },
     status: 'published',
     createdAt: '2026-12-30T12:14:00.000Z',
-    updatedAt: '2026-12-30T12:18:02.887Z',
+    updatedAt: '2027-01-01T13:50:00.000Z',
     publishedAt: '2026-12-30T12:18:02.887Z',
     reviewedAt: '2026-12-30T12:16:00.034Z',
     reviewedBy: 'Editor FG Perspectiva',
-    readingTimeMinutes: 9,
+    readingTimeMinutes: 10,
     tags: [
       'mentalidad emprendedora',
       'pensamiento emprendedor',
@@ -697,7 +697,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     featured: false,
     coverImage: {
       url: '/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
-      alt: 'Composición minimalista sobre mesa de roble claro con un canto de travertino, una cuña de nogal y bloques progresivos de piedra marfil, cerámica salvia y piedra verde bosque alineados junto a una varilla vertical de latón satinado, representando una mentalidad emprendedora construida con criterio propio',
+      alt: 'Bloques de nogal, marfil, salvia y verde bosque con varilla de latón que representan una mentalidad emprendedora realista.',
       width: 1376,
       height: 768,
       caption: 'Partir de los medios disponibles y avanzar con pasos deliberados frente a las recetas universales.',
@@ -710,15 +710,15 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     seo: {
       title: 'Mentalidad emprendedora sin fórmulas | FG Perspectiva',
       description:
-        'Descubre qué sostiene una mentalidad emprendedora realista, por qué fallan las recetas universales y cómo cultivar criterio y hábitos sostenibles.',
+        'Desarrolla una mentalidad emprendedora realista sin fórmulas mágicas: marcos EntreComp y efectuación, 5 rasgos clave y 4 hábitos aplicables.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
       ogImageAlt:
-        'Bloques arquitectónicos en nogal, marfil, salvia y verde bosque junto a una varilla de latón representando la mentalidad emprendedora',
+        'Bloques de nogal, marfil, salvia y verde bosque con varilla de latón que representan una mentalidad emprendedora realista.',
       twitterImage:
         'https://fgperspectiva.vercel.app/images/blog/mentalidad-emprendedora-sin-formulas-de-exito.jpg',
       twitterImageAlt:
-        'Bloques arquitectónicos en nogal, marfil, salvia y verde bosque junto a una varilla de latón representando la mentalidad emprendedora',
+        'Bloques de nogal, marfil, salvia y verde bosque con varilla de latón que representan una mentalidad emprendedora realista.',
     },
   },
 ];
