@@ -10,7 +10,7 @@ const article: BlogArticle = {
   subtitle:
     'Organiza pilares temáticos, intención de búsqueda y ritmo de publicación para convertir artículos sueltos en un archivo útil y coherente.',
   excerpt:
-    'Un método paso a paso para definir qué publicar en un blog nuevo, estructurar temas sin solapamientos y sostener un calendario realista con criterio editorial y SEO.',
+    'Guía práctica para crear una estrategia de contenidos para un blog desde cero: investigación gratuita de temas, pilares, calendario editorial, distribución y revisión.',
   author: {
     id: 'francisco-gonzalez',
     name: 'Francisco González',
@@ -19,11 +19,11 @@ const article: BlogArticle = {
   },
   status: 'published',
   createdAt: '2026-12-27T21:25:45Z',
-  updatedAt: '2026-12-27T21:31:42Z',
+  updatedAt: '2027-01-01T13:15:00Z',
   publishedAt: '2026-12-27T21:31:42Z',
   reviewedAt: '2026-12-27T21:31:42Z',
   reviewedBy: 'Editor FG Perspectiva',
-  readingTimeMinutes: 9,
+  readingTimeMinutes: 15,
   tags: [
     'estrategia de contenidos',
     'blogging',
@@ -34,7 +34,7 @@ const article: BlogArticle = {
   featured: false,
   coverImage: {
     url: '/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
-    alt: 'Tres carpetas encuadernadas en verde bosque, salvia y nogal conectadas mediante hilos de lino y alfileres de latón a tarjetas de archivo sobre mesa de lino claro, representando los pilares de una estrategia de contenidos para un blog',
+    alt: 'Tres cuadernos en verde oscuro, salvia y nogal unidos con hilos y alfileres a fichas crema sobre mesa de lino.',
     width: 1376,
     height: 768,
     caption: 'Pilares temáticos conectados a piezas de apoyo: base de una estrategia editorial ordenada.',
@@ -42,26 +42,26 @@ const article: BlogArticle = {
   relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
   aiAssisted: true,
   seo: {
-    title: 'Estrategia de contenidos para un blog | FG Perspectiva',
+    title: 'Estrategia de contenidos: blog desde cero | FG Perspectiva',
     description:
-      'Aprende a crear una estrategia de contenidos para un blog desde cero: pilares temáticos, intención de búsqueda, calendario realista y control de calidad.',
+      'Guía práctica para crear una estrategia de contenidos para un blog desde cero: pilares temáticos, intención de búsqueda, SEO, calendario y mantenimiento.',
     ogImage:
       'https://fgperspectiva.vercel.app/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
     ogImageAlt:
-      'Tres pilares editoriales en verde bosque, salvia y nogal conectados con tarjetas de contenido sobre mesa de lino',
+      'Tres cuadernos en verde oscuro, salvia y nogal unidos con hilos y alfileres a fichas crema sobre mesa de lino.',
     twitterImage:
       'https://fgperspectiva.vercel.app/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
     twitterImageAlt:
-      'Tres pilares editoriales en verde bosque, salvia y nogal conectados con tarjetas de contenido sobre mesa de lino',
+      'Tres cuadernos en verde oscuro, salvia y nogal unidos con hilos y alfileres a fichas crema sobre mesa de lino.',
   },
   content: [
     {
       type: 'paragraph',
-      text: 'Abrir un blog y redactar los primeros artículos suele resultar más sencillo que sostenerlo seis meses después. Cuando el impulso inicial se agota, muchos proyectos se reducen a una lista de temas improvisados que no se refuerzan entre sí, repiten ideas parecidas y dejan al lector sin un camino claro para seguir leyendo. Una estrategia de contenidos para blog resuelve exactamente ese problema antes de empezar a llenar el archivo.',
+      text: 'Abrir un blog desde cero y publicar los primeros artículos suele resultar más sencillo que sostenerlo seis meses después. Cuando el impulso inicial se agota, muchos proyectos se reducen a temas improvisados que no se refuerzan entre sí, repiten ideas y dejan al lector sin un camino claro. Una estrategia de contenidos resuelve ese problema antes de llenar el archivo.',
     },
     {
       type: 'paragraph',
-      text: 'Partimos de que la base general del proyecto digital ya está definida: qué problema aborda y cuál es su activo principal. Aquí bajamos directamente a la capa editorial para decidir qué temas cubrir, en qué orden publicarlos, qué intención responde cada artículo y cómo mantener el archivo con criterio a lo largo del tiempo.',
+      text: 'Partimos de que la base general del proyecto digital ya está definida: qué problema aborda y cuál es su activo principal. Aquí bajamos a la capa editorial para decidir qué temas cubrir, en qué orden publicarlos, qué intención responde cada artículo y cómo mantener, distribuir y evaluar el archivo a lo largo del tiempo.',
     },
     {
       type: 'heading',
@@ -84,7 +84,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Invertir ese orden sale caro. Un calendario sin estrategia obliga a inventar un tema nuevo cada semana; un calendario apoyado en un plan editorial claro convierte cada artículo en una pieza más de un conjunto reconocible.',
+      text: 'Invertir ese orden sale caro. Un calendario sin estrategia obliga a inventar un tema nuevo cada semana. En cambio, un calendario apoyado en un plan editorial claro convierte cada artículo en una pieza más de un conjunto reconocible.',
     },
     {
       type: 'heading',
@@ -100,7 +100,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'No todos los blogs existen para lo mismo. Algunos actúan como biblioteca de referencia para captar búsquedas orgánicas y demostrar criterio técnico; otros educan al lector antes de presentar un libro, una consultoría o un producto digital; otros combinan análisis propio con seguimiento de un sector concreto. Decidir esa función principal evita mezclar piezas sin coherencia.',
+      text: 'No todos los blogs existen para lo mismo. Algunos actúan como biblioteca de referencia para captar búsquedas orgánicas y demostrar criterio técnico. Otros educan al lector antes de presentar un libro, una consultoría o un producto digital, y otros combinan análisis propio con seguimiento de un sector concreto. Decidir esa función principal evita mezclar piezas sin coherencia.',
     },
     {
       type: 'paragraph',
@@ -132,7 +132,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'En lugar de describir un lector genérico mediante edad o datos demográficos, resulta más útil responder tres preguntas concretas: qué intenta resolver cuando llega al blog, qué nivel de experiencia previa trae y qué obstáculos le impiden avanzar. Una misma temática cambia por completo según el punto de partida del lector.',
+      text: 'Describir un lector genérico mediante edad o datos demográficos suele aportar poco en blogging. Resulta más útil responder tres preguntas concretas: qué intenta resolver al llegar al artículo, qué experiencia previa trae y qué obstáculos le impiden avanzar. Una misma temática cambia por completo según ese punto de partida.',
     },
     {
       type: 'paragraph',
@@ -160,7 +160,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Un buen pilar cumple dos requisitos: puede sostener al menos diez o doce artículos distintos sin repetirse y responde a una preocupación real y estable del lector. Cuando una idea no encaja con claridad en ninguno de los pilares definidos, suele ser señal de que conviene descartarla o guardarla para una etapa futura.',
+      text: 'Un buen pilar cumple dos requisitos: puede sostener al menos diez o doce artículos distintos sin repetirse y responde a una preocupación real y estable del lector. Cuando una idea no encaja con claridad en ninguno de los pilares definidos, conviene descartarla o guardarla para una etapa futura.',
     },
     {
       type: 'heading',
@@ -170,7 +170,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Dentro de cada pilar no todos los textos desempeñan el mismo papel. Una guía pilar ofrece la vista panorámica del tema y sirve como puerta de entrada principal; los artículos de desarrollo profundizan en subtemas específicos que merecen explicación propia; y las piezas de apoyo resuelven comparaciones concretas, dudas puntuales o listas de verificación.',
+      text: 'Dentro de cada pilar no todos los textos desempeñan el mismo papel. Una guía pilar ofrece la vista panorámica del tema y sirve como puerta de entrada principal. Los artículos de desarrollo profundizan en subtemas concretos que merecen explicación propia, mientras que las piezas de apoyo resuelven comparaciones, dudas puntuales o listas de verificación.',
     },
     {
       type: 'quote',
@@ -178,17 +178,65 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Pensar en relaciones desde el inicio —en lugar de en publicaciones aisladas— facilita el enlazado interno natural y evita escribir dos artículos distintos que terminan respondiendo la misma pregunta con otro título.',
+      text: 'Pensar en relaciones desde el inicio —en lugar de en publicaciones aisladas— facilita el enlazado interno natural y permite agrupar contenidos en clústeres temáticos. Además, evita escribir dos artículos distintos que terminan respondiendo la misma pregunta con otro título.',
+      segments: [
+        {
+          type: 'text',
+          text: 'Pensar en relaciones desde el inicio —en lugar de en publicaciones aisladas— facilita el enlazado interno natural y permite ',
+        },
+        {
+          type: 'link',
+          id: 'lnk-contenidos-organizacion-01',
+          anchorText: 'agrupar contenidos en clústeres temáticos',
+          targetPath: '/blog/articulo/piloto-organizacion-editorial-de-un-blog-tematico/',
+          relationType: 'editorial_contextual',
+          ariaLabel: 'Ir al artículo Organización editorial de un blog temático orientado a SEO: taxonomías, clústeres y mantenimiento del archivo',
+        },
+        {
+          type: 'text',
+          text: '. Además, evita escribir dos artículos distintos que terminan respondiendo la misma pregunta con otro título.',
+        },
+      ],
     },
     {
       type: 'heading',
       level: 2,
       id: 'investigar-intenciones-de-busqueda',
-      text: 'Investigar intenciones de búsqueda antes de redactar',
+      text: 'Investigar temas, palabras clave e intención de búsqueda',
     },
     {
       type: 'paragraph',
-      text: 'La documentación oficial de Google Search Central sobre creación de contenido útil, fiable y pensado para las personas insiste en un principio claro: priorizar lo que resuelve de verdad la necesidad del lector frente a los textos creados solo para atraer clics desde el buscador. En la práctica, eso empieza por identificar correctamente la intención detrás de cada tema.',
+      text: 'La documentación oficial de Google Search Central sobre creación de contenido útil, fiable y pensado para las personas insiste en un principio claro. Lo prioritario es resolver de verdad la necesidad del lector, no redactar páginas concebidas solo para atraer clics desde el buscador. En la práctica, ese criterio empieza por identificar qué busca exactamente quien hace una consulta.',
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'investigacion-gratuita-de-temas-y-palabras-clave',
+      text: 'Cómo hacer una investigación inicial sin herramientas de pago',
+    },
+    {
+      type: 'paragraph',
+      text: 'Al empezar un blog todavía no dispones de datos propios en Google Search Console, pero tampoco necesitas suscripciones de pago para construir un primer mapa sólido. Un procedimiento sencillo y gratuito permite reunir temas con sentido real antes de escribir:',
+    },
+    {
+      type: 'list',
+      style: 'ordered',
+      items: [
+        'Parte de las dudas reales del lector: anota preguntas frecuentes, bloqueos concretos y errores habituales relacionados con el propósito del blog.',
+        'Consulta el autocompletado de Google: introduce expresiones semilla de tu tema y observa qué formulaciones completas sugiere el propio buscador.',
+        'Revisa las búsquedas relacionadas cuando aparezcan: ayudan a detectar subtemas vecinos, dudas secundarias y términos alternativos empleados por los usuarios.',
+        'Analiza los resultados visibles para cada consulta: comprueba si predominan guías extensas, comparativas, definiciones breves o páginas comerciales, y decide si puedes aportar un enfoque claro y útil.',
+        'Agrupa consultas parecidas en un solo tema editorial: si dos frases esperan prácticamente la misma respuesta, deben resolverse en un único artículo en lugar de duplicar esfuerzos.',
+        'Separa ideas interesantes de oportunidades viables: una idea atractiva solo entra en el plan si encaja en un pilar, responde una necesidad estable y aporta valor práctico comprobable.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Como recurso complementario gratuito, Google Trends resulta útil para comparar el interés relativo entre dos términos o detectar si un tema es estacional o constante. Sus límites conviene tenerlos presentes: no muestra volúmenes exactos de búsqueda y pierde precisión con consultas muy específicas o de nicho.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Estos métodos tampoco ofrecen dificultad exacta de posicionamiento ni cifras fiables de tráfico potencial. Por eso, en la fase de arranque conviene tratar cada palabra clave seleccionada como una hipótesis editorial razonable. Cuando el blog empiece a registrar impresiones y consultas reales, podrás confirmar, ajustar o descartar esas hipótesis con datos propios.',
     },
     {
       type: 'heading',
@@ -208,7 +256,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Antes de escribir un artículo, formula en una sola frase qué espera haber resuelto el lector al terminarlo. Si el propio enfoque del texto contradice esa intención —por ejemplo, convertir una guía práctica en un discurso de venta—, el lector abandonará la página aunque el título haya conseguido el clic.',
+      text: 'Antes de escribir un artículo, formula en una sola frase qué espera haber resuelto el lector al terminarlo. Si el enfoque del texto contradice esa intención —por ejemplo, convertir una guía práctica en un discurso de venta—, el lector abandonará la página aunque el título haya conseguido el clic.',
     },
     {
       type: 'heading',
@@ -218,30 +266,81 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'En un blog que arranca, perseguir solo términos con mucho volumen suele ser una mala apuesta: generan competencia alta y no siempre atraen al lector adecuado. Resulta más eficaz evaluar cada tema con cuatro criterios sencillos: afinidad con el propósito del blog, utilidad práctica para el lector, posibilidad de aportar una perspectiva propia o un ejemplo bien trabajado, y encaje natural dentro de uno de los pilares.',
+      text: 'En un blog que arranca, perseguir solo términos amplios con mucha competencia suele dar malos resultados y no siempre atrae al lector adecuado. Resulta más eficaz evaluar cada propuesta con cuatro criterios sencillos:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Afinidad directa con el propósito del blog y el problema principal que aborda.',
+        'Utilidad práctica para el lector prioritario definido en la estrategia.',
+        'Posibilidad real de aportar claridad, criterio propio o un ejemplo bien trabajado.',
+        'Encaje natural dentro de uno de los pilares temáticos del archivo.',
+      ],
     },
     {
       type: 'paragraph',
-      text: 'Si además no dispones todavía de datos propios en Google Search Console, asume las palabras clave iniciales como hipótesis editoriales que irás contrastando con impresiones, consultas reales y preguntas de los lectores.',
+      text: 'Priorizar de este modo protege el foco editorial y reduce la tentación de cubrir temas ajenos simplemente porque parecen populares. Al principio pesa mucho más la coherencia temática que intentar abarcar demasiadas consultas a la vez.',
     },
     {
       type: 'heading',
       level: 2,
       id: 'ejemplo-ilustrativo-arquitectura',
-      text: 'Ejemplo ilustrativo: mapa inicial de contenidos para un blog nuevo',
+      text: 'Ejemplo ilustrativo: pilares y clústeres para un blog nuevo',
     },
     {
       type: 'paragraph',
       text: 'Para aterrizar estos conceptos, veamos un escenario ilustrativo (no corresponde a un caso real documentado). Supongamos un blog independiente dedicado a la organización del trabajo para profesionales autónomos que deciden dejar de improvisar sus semanas.',
     },
     {
-      type: 'callout',
-      title: 'Tres pilares y diez piezas iniciales sin solapamiento',
-      text: 'Pilar 1 — Sistemas de tareas y foco: (1) Guía pilar sobre cómo organizar la semana sin saturar el calendario; (2) Diferencia entre gestión de proyectos y listas diarias; (3) Cómo diseñar una revisión semanal de treinta minutos. Pilar 2 — Archivo y gestión del conocimiento: (4) Guía pilar sobre estructura de carpetas y notas reutilizables; (5) Criterios para decidir qué información guardar y qué descartar; (6) Cómo documentar procesos repetitivos para no empezar de cero. Pilar 3 — Operativa con clientes y entregas: (7) Guía pilar sobre flujo de trabajo desde la propuesta hasta la entrega; (8) Cómo preparar un resumen de alcance que evite malentendidos; (9) Control sencillo de plazos sin herramientas complejas; (10) Revisión trimestral del sistema para detectar cuellos de botella.',
+      type: 'heading',
+      level: 3,
+      id: 'ejemplo-pilar-1-sistemas-tareas',
+      text: 'Pilar 1 — Sistemas de tareas y foco',
+    },
+    {
+      type: 'list',
+      style: 'ordered',
+      items: [
+        'Guía pilar sobre cómo organizar la semana sin saturar el calendario.',
+        'Diferencia entre gestión de proyectos y listas diarias.',
+        'Cómo diseñar una revisión semanal de treinta minutos.',
+      ],
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'ejemplo-pilar-2-archivo-conocimiento',
+      text: 'Pilar 2 — Archivo y gestión del conocimiento',
+    },
+    {
+      type: 'list',
+      style: 'ordered',
+      items: [
+        'Guía pilar sobre estructura de carpetas y notas reutilizables.',
+        'Criterios para decidir qué información guardar y qué descartar.',
+        'Cómo documentar procesos repetitivos para no empezar de cero.',
+      ],
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'ejemplo-pilar-3-operativa-clientes',
+      text: 'Pilar 3 — Operativa con clientes y entregas',
+    },
+    {
+      type: 'list',
+      style: 'ordered',
+      items: [
+        'Guía pilar sobre flujo de trabajo desde la propuesta hasta la entrega.',
+        'Cómo preparar un resumen de alcance que evite malentendidos.',
+        'Control sencillo de plazos sin herramientas complejas.',
+        'Revisión trimestral del sistema para detectar cuellos de botella.',
+      ],
     },
     {
       type: 'paragraph',
-      text: 'Fíjate en dos detalles de ese mapa. Primero, ninguna pieza compite con otra por la misma intención: cada título responde una pregunta distinta. Segundo, todas las guías pilar pueden enlazar hacia sus artículos de desarrollo y conectar también de forma transversal con piezas vecinas, formando una red comprensible desde el primer trimestre.',
+      text: 'En este mapa cada pilar funciona como un clúster temático independiente. Ninguna pieza compite con otra por la misma intención de búsqueda, porque cada título responde una pregunta distinta. Además, las guías pilar enlazan hacia sus artículos de desarrollo y estos devuelven contexto hacia la guía central y hacia piezas vecinas cuando aporta ayuda real al lector.',
     },
     {
       type: 'heading',
@@ -257,11 +356,50 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Publicar cuatro veces por semana suena ambicioso hasta que el resto del trabajo reclama atención y la calidad cae en picado. Para una persona que investiga, redacta, edita y maqueta en solitario, un artículo bien trabajado cada semana o dos piezas sólidas al mes suelen producir un archivo mucho más valioso que veinte textos apresurados.',
+      text: 'Publicar cuatro veces por semana suena ambicioso hasta que el resto del trabajo reclama atención y la calidad cae. Para quien investiga, redacta, edita y maqueta en solitario, un artículo bien trabajado cada semana o dos piezas sólidas al mes suelen construir un archivo mucho más valioso que veinte textos apresurados.',
     },
     {
       type: 'paragraph',
       text: 'El criterio práctico es elegir una cadencia que puedas cumplir incluso en una semana complicada. La constancia con buen estándar editorial construye confianza; las rachas intensas seguidas de meses de silencio dificultan el mantenimiento del proyecto.',
+    },
+    {
+      type: 'heading',
+      level: 3,
+      id: 'modelo-practico-de-calendario-editorial',
+      text: 'Campos útiles para un calendario editorial aplicable',
+    },
+    {
+      type: 'paragraph',
+      text: 'No hace falta una herramienta compleja para gestionar el calendario editorial: una hoja de cálculo o un documento estructurado basta al principio. Conviene incluir diez campos sencillos que realmente ayuden a decidir y ejecutar:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Fecha prevista: orienta la cadencia sin convertir el calendario en una camisa de fuerza.',
+        'Pilar temático: confirma que el contenido se reparte con equilibrio entre las líneas editoriales.',
+        'Tema o título provisional: resume el enfoque concreto antes de cerrar el titular definitivo.',
+        'Palabra clave principal o hipótesis de búsqueda: registra la consulta principal que esperas responder.',
+        'Intención de búsqueda: asegura coherencia entre lo que busca el lector y el formato elegido.',
+        'Formato o tipo de artículo: distingue guía pilar, tutorial paso a paso, comparativa o lista de verificación.',
+        'Estado editorial: muestra en qué fase real se encuentra cada pieza (idea, borrador, revisión o publicada).',
+        'Canal de distribución previsto: define dónde se compartirá una vez publicada si el proyecto utiliza canales adicionales.',
+        'Fecha de publicación: conserva la referencia exacta del lanzamiento para futuras evaluaciones.',
+        'Fecha de revisión o actualización: recuerda cuándo volver sobre el artículo para comprobar su vigencia.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Aplicado al ejemplo ilustrativo anterior, tres entradas consecutivas podrían verse de forma tan directa como esta:',
+    },
+    {
+      type: 'list',
+      style: 'ordered',
+      items: [
+        'Semana 1 — Pilar: Sistemas de tareas y foco. Título provisional: Cómo organizar la semana sin saturar el calendario. Hipótesis: organizar semana laboral. Intención: informativa. Formato: guía pilar. Estado: publicada. Distribución: enlace desde inicio del blog. Revisión: a los 6 meses.',
+        'Semana 3 — Pilar: Archivo y gestión del conocimiento. Título provisional: Estructura de carpetas y notas reutilizables. Hipótesis: organizar carpetas trabajo. Intención: informativa. Formato: guía pilar. Estado: en revisión. Distribución: pendiente de canales disponibles. Revisión: a los 6 meses.',
+        'Semana 5 — Pilar: Sistemas de tareas y foco. Título provisional: Diferencia entre gestión de proyectos y listas diarias. Hipótesis: gestion proyectos vs lista tareas. Intención: comparativa. Formato: artículo de desarrollo. Estado: borrador. Distribución: enlace desde la guía pilar de la semana 1. Revisión: a los 6 meses.',
+      ],
     },
     {
       type: 'heading',
@@ -271,25 +409,7 @@ const article: BlogArticle = {
     },
     {
       type: 'paragraph',
-      text: 'Separar la producción en etapas —incluso cuando se utiliza inteligencia artificial generativa con revisión humana para esquemas o borradores de trabajo— evita bloquearse frente a la pantalla en blanco y mantiene un estándar homogéneo en todo el archivo:',
-      segments: [
-        {
-          type: 'text',
-          text: 'Separar la producción en etapas —incluso cuando se utiliza ',
-        },
-        {
-          type: 'link',
-          id: 'lnk-contenidos-ia-01',
-          anchorText: 'inteligencia artificial generativa con revisión humana',
-          targetPath: '/blog/articulo/que-es-la-inteligencia-artificial-generativa/',
-          relationType: 'editorial_contextual',
-          ariaLabel: 'Ir al artículo Qué es la inteligencia artificial generativa y cómo está transformando el trabajo digital',
-        },
-        {
-          type: 'text',
-          text: ' para esquemas o borradores de trabajo— evita bloquearse frente a la pantalla en blanco y mantiene un estándar homogéneo en todo el archivo:',
-        },
-      ],
+      text: 'Separar la producción en etapas evita bloquearse frente a la pantalla en blanco y ayuda a mantener un estándar homogéneo. Ese orden resulta igualmente necesario cuando se emplea inteligencia artificial generativa con revisión humana para esquemas o borradores de trabajo:',
     },
     {
       type: 'list',
@@ -305,12 +425,69 @@ const article: BlogArticle = {
     {
       type: 'heading',
       level: 2,
+      id: 'distribucion-y-reutilizacion-de-contenidos',
+      text: 'Distribución y reutilización después de publicar',
+    },
+    {
+      type: 'paragraph',
+      text: 'Publicar un artículo y distribuirlo son tareas distintas. Publicar significa ponerlo en línea con estructura y metadatos correctos; distribuir consiste en acercar esa pieza a lectores que todavía no saben que existe. En un blog nuevo, confiar únicamente en la llegada orgánica inmediata suele alargar demasiado los primeros aprendizajes.',
+    },
+    {
+      type: 'paragraph',
+      text: 'La buena noticia es que no hace falta producir material completamente nuevo para cada canal. Un artículo evergreen bien resuelto puede compartirse, referenciarse y adaptarse con distintos formatos según los canales de los que disponga realmente cada proyecto:',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Canales propios del sitio: enlazar la pieza desde páginas índice, categorías y artículos relacionados cuando ayude al recorrido de lectura.',
+        'Newsletter o boletín por correo (si el proyecto cuenta con uno): resumir la idea principal y remitir al artículo completo para profundizar.',
+        'Publicaciones sociales (como opción): extraer una pregunta concreta, una lista de criterios o un esquema práctico sin obligarse a estar presente en redes que no se pueden sostener.',
+        'Reutilización en otros formatos: transformar secciones clave en guías descargables, presentaciones, esquemas visuales o notas breves que complementen la pieza original.',
+        'Recuperación de contenidos evergreen: volver a compartir y enlazar un artículo atemporal cada vez que se actualiza o cuando otro tema nuevo dialoga directamente con él.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Conviene priorizar pocos canales que puedas mantener con regularidad frente a dispersar esfuerzos en plataformas que luego quedan abandonadas. Un enlace bien situado dentro de tu propio archivo editorial sigue trabajando mucho tiempo después de la publicación inicial.',
+    },
+    {
+      type: 'heading',
+      level: 2,
+      id: 'metricas-y-revision-en-etapas-tempranas',
+      text: 'Métricas de contenido y evaluación en las primeras etapas',
+    },
+    {
+      type: 'paragraph',
+      text: 'Un blog reciente necesita tiempo para acumular señales en los buscadores y entre sus lectores. Juzgar una estrategia de contenidos únicamente por las visitas del primer mes suele conducir a cambios precipitados que rompen la continuidad temática.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Cuando el proyecto dispone de acceso a Google Search Console, conviene observar seis indicadores concretos. Empieza por impresiones, consultas de búsqueda que activan el sitio, clics y CTR (porcentaje de clics respecto a impresiones). Completa esa lectura con el rendimiento de páginas concretas y la evolución de sus consultas con el paso de las semanas. Si además existe analítica configurada, ayuda comprobar cómo navega el lector de un artículo a otro.',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Indicadores de visibilidad: impresiones y variedad de consultas reales por las que Google muestra el artículo, incluso antes de recibir clics frecuentes.',
+        'Indicadores de tráfico: clics orgánicos y entradas directas hacia páginas concretas, observados siempre como tendencia y no como cifra aislada de un solo día.',
+        'Indicadores de interacción: recorrido hacia otros artículos o recursos del sitio cuando la herramienta de analítica permite medirlo.',
+        'Indicadores de utilidad editorial: preguntas que el artículo resuelve sin rodeos, vigencia de sus recomendaciones y ausencia de duplicidades dentro del archivo.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      text: 'Interpretar estas métricas por bloques evita dos errores habituales. Un artículo con impresiones pero pocos clics puede necesitar revisar el enfoque del título o la meta descripción. En cambio, una pieza recién publicada sin impresiones suele requerir margen temporal o mejor integración en el enlazado interno. No existe una fórmula que garantice resultados SEO inmediatos, pero sí un método ordenado para detectar qué merece reforzarse.',
+    },
+    {
+      type: 'heading',
+      level: 2,
       id: 'enlazado-interno-y-mantenimiento',
       text: 'Enlazado interno, control de calidad y mantenimiento del archivo',
     },
     {
       type: 'paragraph',
-      text: 'Una estrategia de contenidos no termina el día de publicación. La misma guía de Google Search Central recuerda que la evaluación de utilidad tiene alcance global sobre el sitio: acumular muchos artículos superficiales o duplicados puede perjudicar la percepción general del dominio, incluso si algunas piezas están bien resueltas.',
+      text: 'Una estrategia de contenidos no termina el día de publicación. La misma guía de Google Search Central recuerda que la evaluación de utilidad tiene alcance global sobre el sitio. Acumular muchos artículos superficiales o duplicados puede perjudicar la percepción general del dominio, incluso si algunas piezas están bien resueltas.',
     },
     {
       type: 'paragraph',
@@ -365,15 +542,30 @@ const article: BlogArticle = {
       type: 'heading',
       level: 2,
       id: 'conclusion-archivo-que-gana-utilidad',
-      text: 'Construir un archivo que gane utilidad con el tiempo',
+      text: 'Construir un sistema editorial que mejora con el tiempo',
     },
     {
       type: 'paragraph',
-      text: 'Una estrategia de contenidos para un blog no necesita plantillas complejas ni previsiones a dos años vista. Necesita unos límites claros, pocos pilares bien definidos, respeto por la intención real del lector y un ritmo de publicación que permita cuidar cada texto antes de sacarlo a la luz.',
+      text: 'Una estrategia de contenidos para un blog desde cero no necesita plantillas complejas ni previsiones rígidas a dos años vista. Necesita límites claros, pocos pilares bien definidos, investigación honesta de la intención de búsqueda y una cadencia sostenible que permita cuidar cada texto antes de publicarlo.',
     },
     {
       type: 'paragraph',
-      text: 'Si estás empezando, el paso más práctico es redactar una sola página de criterios: propósito del blog, perfil del lector, tres pilares temáticos y los primeros nueve temas sin solapamiento. A partir de ahí, cada artículo deja de ser un esfuerzo aislado y empieza a sumar dentro de un archivo editorial con valor propio.',
+      text: 'Piénsala como un sistema vivo que se revisa con datos reales. Defines criterios en una sola página y construyes tus primeros clústeres sin solapamientos. Luego distribuyes cada pieza en los canales disponibles y vuelves periódicamente sobre el archivo para actualizar lo que ya funciona. Así cada artículo deja de ser un esfuerzo aislado y empieza a sumar dentro de un activo editorial coherente.',
+    },
+    {
+      type: 'heading',
+      level: 2,
+      id: 'referencias-consultadas',
+      text: 'Referencias consultadas',
+    },
+    {
+      type: 'list',
+      style: 'unordered',
+      items: [
+        'Google Search Central — Creating helpful, reliable, people-first content (documentación oficial en developers.google.com/search).',
+        'Google Search Central — Search Engine Optimization (SEO) Starter Guide (documentación oficial en developers.google.com/search).',
+        'Google Trends — Herramienta gratuita de consulta de interés relativo en búsquedas (trends.google.com).',
+      ],
     },
   ],
 };

@@ -441,7 +441,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     subtitle:
       'Organiza pilares temáticos, intención de búsqueda y ritmo de publicación para convertir artículos sueltos en un archivo útil y coherente.',
     excerpt:
-      'Un método paso a paso para definir qué publicar en un blog nuevo, estructurar temas sin solapamientos y sostener un calendario realista con criterio editorial y SEO.',
+      'Guía práctica para crear una estrategia de contenidos para un blog desde cero: investigación gratuita de temas, pilares, calendario editorial, distribución y revisión.',
     author: {
       id: 'francisco-gonzalez',
       name: 'Francisco González',
@@ -450,11 +450,11 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     },
     status: 'published',
     createdAt: '2026-12-27T21:25:45Z',
-    updatedAt: '2026-12-27T21:31:42Z',
+    updatedAt: '2027-01-01T13:15:00Z',
     publishedAt: '2026-12-27T21:31:42Z',
     reviewedAt: '2026-12-27T21:31:42Z',
     reviewedBy: 'Editor FG Perspectiva',
-    readingTimeMinutes: 9,
+    readingTimeMinutes: 15,
     tags: [
       'estrategia de contenidos',
       'blogging',
@@ -465,7 +465,7 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     featured: false,
     coverImage: {
       url: '/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
-      alt: 'Tres carpetas encuadernadas en verde bosque, salvia y nogal conectadas mediante hilos de lino y alfileres de latón a tarjetas de archivo sobre mesa de lino claro, representando los pilares de una estrategia de contenidos para un blog',
+      alt: 'Tres cuadernos en verde oscuro, salvia y nogal unidos con hilos y alfileres a fichas crema sobre mesa de lino.',
       width: 1376,
       height: 768,
       caption: 'Pilares temáticos conectados a piezas de apoyo: base de una estrategia editorial ordenada.',
@@ -473,17 +473,17 @@ export const BLOG_ARTICLE_INDEX: readonly BlogArticleSummary[] = [
     relatedArticleSlugs: ['como-disenar-un-proyecto-digital-desde-cero'],
     aiAssisted: true,
     seo: {
-      title: 'Estrategia de contenidos para un blog | FG Perspectiva',
+      title: 'Estrategia de contenidos: blog desde cero | FG Perspectiva',
       description:
-        'Aprende a crear una estrategia de contenidos para un blog desde cero: pilares temáticos, intención de búsqueda, calendario realista y control de calidad.',
+        'Guía práctica para crear una estrategia de contenidos para un blog desde cero: pilares temáticos, intención de búsqueda, SEO, calendario y mantenimiento.',
       ogImage:
         'https://fgperspectiva.vercel.app/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
       ogImageAlt:
-        'Tres pilares editoriales en verde bosque, salvia y nogal conectados con tarjetas de contenido sobre mesa de lino',
+        'Tres cuadernos en verde oscuro, salvia y nogal unidos con hilos y alfileres a fichas crema sobre mesa de lino.',
       twitterImage:
         'https://fgperspectiva.vercel.app/images/blog/estrategia-de-contenidos-para-un-blog-desde-cero.jpg',
       twitterImageAlt:
-        'Tres pilares editoriales en verde bosque, salvia y nogal conectados con tarjetas de contenido sobre mesa de lino',
+        'Tres cuadernos en verde oscuro, salvia y nogal unidos con hilos y alfileres a fichas crema sobre mesa de lino.',
     },
   },
   {

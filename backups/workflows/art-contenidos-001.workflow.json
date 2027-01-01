@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "proposalTitle": "Cómo crear una estrategia de contenidos para un blog desde cero: guía práctica y editorial",
+  "preflightApproval": {
+    "approved": true,
+    "approvedBy": "fjgjavier@gmail.com",
+    "approvedAt": "2027-01-01T13:26:50.416Z",
+    "notes": "Aprobación Humana 1 expresa (regularización 3G) del Editorial Preflight 3E para art-contenidos-001: decision=ready_for_editorial_approval, categoría contenidos-blogging-y-seo, 4/4 destinos editoriales verificados."
+  },
+  "draftApproval": {
+    "approved": true,
+    "approvedBy": "fjgjavier@gmail.com",
+    "approvedAt": "2027-01-01T13:26:50.418Z",
+    "notes": "Aprobación Humana 2 expresa (regularización 3G) del artículo terminado art-contenidos-001. Hashes aprobados: ts=e2b00fa2d56c930866123db4bd35c55b, index.ts=33954247971f675cc2ba52075e560a41, img=21b10110196d4e531495f720a14a209b."
+  },
+  "publishAuthorization": {
+    "approved": true,
+    "approvedBy": "fjgjavier@gmail.com",
+    "approvedAt": "2027-01-01T13:26:50.419Z",
+    "notes": "Aprobación Humana 3 expresa (renovada tras Compuertas 1 y 2) para publicación en producción de art-contenidos-001 y su imagen optimizada. No incluye modificación adicional de contenido ni otros archivos."
+  }
+}
